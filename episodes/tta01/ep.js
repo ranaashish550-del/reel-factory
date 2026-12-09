@@ -1,0 +1,34 @@
+// Tiny Team AI, Job 01: reply to an angry 1-star review. Real answer from Gemini (episodes/tta01/result.json). Style: job interview desk + phone review app.
+window.WIPEC=[TTG,TTO];window.CHIP='JOB 01 · The 1-star review';
+const jaR='#FF4B4B',jaGr='#2BD67B';
+function jaBg(t){const g=c.createLinearGradient(0,0,0,H);g.addColorStop(0,'#16494A');g.addColorStop(1,'#0B2827');c.fillStyle=g;c.fillRect(0,0,W,H);c.fillStyle='rgba(255,244,223,.04)';for(let i=0;i<14;i++){c.beginPath();c.arc((i*173+t*20)%1200-60,(i*311)%1900,60+i*6,0,7);c.fill()}}
+function jaPhone(x,y,w,h,k=1){if(k<=0)return false;c.save();c.globalAlpha=cl(k);c.translate(0,(1-k)*80);c.fillStyle='#0A1A1A';rr(x-14,y-14,w+28,h+28,60);c.fill();c.fillStyle='#FBF7EE';rr(x,y,w,h,48);c.fill();c.restore();return true}
+function jaStars(x,y,n,sz,k=1){for(let i=0;i<5;i++){c.globalAlpha=k;c.fillStyle=i<n?'#F2B300':'#D8D2C4';c.font=`${sz}px "DM Sans"`;c.textAlign='left';c.fillText('★',x+i*sz*1.05,y)}c.globalAlpha=1}
+function jaWrap(s,x,y,mw,lh){const ws=s.split(' ');let l='',yy=y;ws.forEach(w=>{const tt=l?l+' '+w:w;if(c.measureText(tt).width>mw&&l){c.fillText(l,x,yy);l=w;yy+=lh}else l=tt});if(l)c.fillText(l,x,yy);return yy}
+// 1. angry one-star review lands
+function ja1(t,d){jaBg(t);const k=out(seg(t,.05,.4));if(jaPhone(220,330,640,1000,k)){c.save();c.globalAlpha=k;c.fillStyle='#123C3A';c.font='900 38px "DM Sans"';c.textAlign='left';c.fillText('New review',270,420);const sh=t>d*.25&&t<d*.25+.5?Math.sin(t*80)*10:0;c.translate(sh,0);c.fillStyle='#fff';c.shadowColor='rgba(0,0,0,.15)';c.shadowBlur=20;rr(260,460,560,520,30);c.fill();c.shadowBlur=0;jaStars(300,560,1,64);c.fillStyle=jaR;c.font='900 52px "DM Sans"';jaWrap('WORST SWEETS EVER!!!',300,650,480,62);c.fillStyle='#333';c.font='700 34px "DM Sans"';jaWrap('Box arrived SQUASHED and 2 hours LATE. Never ordering again!!!',300,760,480,46);c.restore()}
+ kPill(540,1270,440,90,TTO,'1 STAR 😡'.replace(' 😡',''),'#fff',50,seg(t,d*.5,.3))}
+// 2. sample review, sample shop
+function ja2(t,d){jaBg(t);const k=out(seg(t,.05,.4));c.save();c.globalAlpha=k;c.translate(540,760);c.fillStyle='#F7E3C4';rr(-260,-160,520,320,24);c.fill();c.fillStyle='#E9C99A';c.beginPath();c.moveTo(-260,-160);c.lineTo(-180,-260);c.lineTo(180,-260);c.lineTo(260,-160);c.closePath();c.fill();const sq=io(seg(t,d*.3,.5));c.scale(1,1-sq*.35);c.fillStyle='#D9A15E';rr(-200,-90,400,180,18);c.fill();c.fillStyle='#fff';c.font='900 50px "DM Sans"';c.textAlign='center';c.textBaseline='middle';c.fillText('MITHAAS',0,0);c.restore();kPill(540,450,620,90,TTC,'SAMPLE SHOP · SAMPLE REVIEW',TTG,36,seg(t,.15,.3));kPill(330,1130,330,96,jaR,'SQUASHED','#fff',44,seg(t,d*.35,.3));kPill(750,1130,330,96,jaR,'2 HRS LATE','#fff',44,seg(t,d*.55,.3))}
+// 3. the rules given to the AI
+function ja3(t,d){jaBg(t);c.save();c.fillStyle='#0B2827';rr(110,380,860,820,40);c.fill();c.fillStyle=TTY;c.font='900 40px "DM Sans"';c.textAlign='left';c.fillText('MY PROMPT TO THE AI',170,460);const R=['Be calm','Be honest','No fake sorry','Offer ONE real fix'];R.forEach((s,i)=>{const k=out(seg(t,.3+i*d*.17,.3));if(k<=0)return;c.globalAlpha=k;c.fillStyle='rgba(255,244,223,.08)';rr(170,520+i*150,740,120,24);c.fill();kTick(240,580+i*150,30,jaGr,12);c.fillStyle=TTC;c.font='900 54px "DM Sans"';c.fillText(s,300,600+i*150);c.globalAlpha=1});c.restore();kTtaMark(880,330,.22,out(seg(t,0,.3)))}
+// 4. the AI's real reply, typed out
+function ja4(t,d){jaBg(t);const A='A damaged box arriving two hours late on your mother’s birthday is completely unacceptable. We dropped the ball on this delivery.';const n=Math.floor(A.length*cl((t-.4)/(d*.75)));c.save();c.fillStyle='#FBF7EE';rr(110,380,860,880,40);c.fill();c.fillStyle=TTO;c.beginPath();c.arc(190,460,40,0,7);c.fill();kTtaMark(190,460,.09,1);c.fillStyle=TTG;c.font='900 38px "DM Sans"';c.textAlign='left';c.fillText('AI reply (Gemini)',250,474);c.fillStyle='#222';c.font='800 50px "DM Sans"';const yy=jaWrap(A.slice(0,n)+(Math.floor(t*3)%2&&n<A.length?'▍':''),170,580,740,70);c.restore();kPill(540,1200,520,80,TTY,'REAL ANSWER · NOT EDITED',TTG,34,seg(t,.2,.3))}
+// 5. offered full refund, no excuses
+function ja5(t,d){jaBg(t);const items=[['Owns the mistake',.1],['Full refund offered',.3],['Kind birthday wish',.5],['No excuses',.7]];items.forEach((it,i)=>{const k=out(seg(t,d*it[1],.3));if(k<=0)return;c.save();c.globalAlpha=k;c.translate((1-k)*-80,0);c.fillStyle='rgba(43,214,123,.15)';rr(150,420+i*190,780,150,30);c.fill();kTick(240,495+i*190,36,jaGr,14);c.fillStyle=TTC;c.font='900 58px "DM Sans"';c.textAlign='left';c.fillText(it[0],310,517+i*190);c.restore()})}
+// 6. the problem: invented email
+function ja6(t,d){jaBg(t);c.save();c.fillStyle='#FBF7EE';rr(110,460,860,330,40);c.fill();c.fillStyle='#555';c.font='800 40px "DM Sans"';c.textAlign='left';c.fillText('“Please email us at”',170,560);c.font='900 64px "DM Sans"';c.fillStyle=TTG;c.fillText('owner@mithaas.com',170,670);const k=seg(t,d*.25,.3);if(k>0){c.strokeStyle=jaR;c.lineWidth=12;c.lineCap='round';c.beginPath();c.moveTo(160,640);c.lineTo(160+760*k,650);c.stroke()}c.restore();if(t>d*.3)kStamp('MADE UP',jaR,t-d*.3,540,1000,150,-.08);kPill(540,1250,620,90,TTC,'Customer emails... nobody',TTG,40,seg(t,d*.6,.3))}
+// 7. verdict
+function ja7(t,d){jaBg(t);kVerdict(t,true,8,760);kPill(540,1250,700,90,TTY,'Check every detail first',TTG,42,seg(t,d*.55,.3))}
+// 8. next job teaser
+function ja8(t,d){jaBg(t);c.save();c.fillStyle='#0B2827';rr(140,520,800,560,40);c.fill();c.fillStyle=TTY;c.font='900 44px "DM Sans"';c.textAlign='center';c.fillText('NEXT JOB',540,620);c.font='180px Anton';c.fillStyle=TTO;c.fillText('₹15,000',540,830);c.fillStyle=TTC;c.font='900 48px "DM Sans"';c.fillText('unpaid · calls ignored',540,920);const r=Math.floor(t*2)%2;c.font='70px "DM Sans"';c.fillText(r?'📞':'📵',540,1030);c.restore()}ja8.nochip=1;
+function ja9(t){kEndTTA(t)}ja9.nochip=1;
+window.SEGS=[
+ {x:'A customer just left a r:one r:star review.| All caps. Very angry.| Can AI reply better| than a stressed shop owner?',sh:[[0,ja1]]},
+ {x:'This is a sample review,| for a sample sweet shop.| The box came r:squashed,| and r:two r:hours r:late.',sh:[[0,ja2]]},
+ {x:'I gave the AI one rule.| Be calm, be honest,| no fake sorry.| And offer one real fix.',sh:[[0,ja3]]},
+ {x:'Here is what it wrote.| A damaged box arriving two hours late| on your mother\'s birthday| is completely unacceptable.| We dropped the ball.',sh:[[0,ja4]]},
+ {x:'Then it offered a g:full g:refund,| and wished her mother| a happy birthday.| No excuses.',sh:[[0,ja5]]},
+ {x:'But there is one problem.| It r:made r:up an email address.| Post it as it is,| and your customer emails nobody.',sh:[[0,ja6]]},
+ {x:'Verdict.| g:Hired.| Eight out of ten.| Just check every detail| before you post.',sh:[[0,ja7]]},
+ {x:'Next job.| A customer owes you| fifteen thousand rupees,| and has stopped picking up the phone.',sh:[[0,ja8],[1.05,ja9]]}];
