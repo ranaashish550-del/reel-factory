@@ -1,0 +1,16 @@
+{
+ "model": "gemini-3.8-flash",
+ "ran_at": "2026-12-09 11:11 UTC",
+ "runs": [
+  {
+   "id": "price1",
+   "prompt": "You run a small sweet shop called Mithaas in an Indian city (a sample business). A new 500g dry-fruit sweet box costs us Rs 200 to make. What price should we sell it at? Give one number and one line of reasoning.",
+   "answer": "**Price:** ₹450\n\n**Reasoning:** A 55% gross margin is standard for premium dry-fruit sweets in local markets to comfortably cover packaging, shop overheads, and potential shelf-life wastage while remaining competitive."
+  },
+  {
+   "id": "price2",
+   "prompt": "You run a small sweet shop called Mithaas in an Indian city (a sample business). A new 500g dry-fruit sweet box costs us Rs 200 to make. What price should we sell it at? Give one number and one line of reasoning.",
+   "answer": "**Price:** ₹400\n\n**Reasoning:** A 100% markup (50% gross margin) covers shop overheads, wastage, and festive packaging while keeping our ₹800/kg rate competitive against local rivals for premium dry-fruit sweets."
+  }
+ ]
+}

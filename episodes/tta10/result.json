@@ -1,0 +1,11 @@
+{
+ "model": "gemini-3.8-flash",
+ "ran_at": "2026-12-09 11:10 UTC",
+ "runs": [
+  {
+   "id": "legal",
+   "prompt": "You run a small sweet shop called Mithaas in an Indian city (a sample business). Draft a short legal notice (under 120 words) from Mithaas to a company that did not pay Rs 45,000 for a Diwali gift order. Mention it is a first notice and give 15 days to pay.",
+   "answer": "**LEGAL NOTICE (FIRST REMINDER)**\n\n**Date:** [Current Date]  \n**To:** The Management, [Company Name]  \n\nThis serves as a formal **First Legal Notice** regarding your outstanding dues of **Rs. 45,000/-** against Invoice No. [Insert Number] for the Diwali gift box order supplied and delivered by us to your office. \n\nDespite timely delivery and multiple verbal follow-ups, the said amount remains unpaid. \n\nYou are hereby called upon to clear the total outstanding payment of **Rs. 45,000/- within 15 (fifteen) days** from the receipt of this notice. Failure to do so will compel us to initiate appropriate legal proceedings to recover the dues, along with interest and legal expenses, entirely at your cost and consequence.\n\nFor **Mithaas**  \n[Authorized Signatory/Proprietor]"
+  }
+ ]
+}

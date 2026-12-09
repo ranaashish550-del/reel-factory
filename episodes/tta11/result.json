@@ -1,0 +1,11 @@
+{
+ "model": "gemini-3.8-flash",
+ "ran_at": "2026-12-09 11:11 UTC",
+ "runs": [
+  {
+   "id": "day",
+   "prompt": "You run a small sweet shop called Mithaas in an Indian city (a sample business). You are my only employee today. Make a time-by-time plan from 9 am to 9 pm for running Mithaas: opening, stock check, Instagram post, replying to orders, a delivery at 4 pm, cash closing. Keep it under 15 lines.",
+   "answer": "Here is the operational plan for running Mithaas today:\n\n* **09:00 AM – 10:00 AM:** Open shop, morning sweep/puja, counter setup, and full stock check of fresh sweets.  \n* **10:00 AM – 11:00 AM:** Arrange display trays, click fresh batch photos, and publish the daily Instagram post/reel.  \n* **11:00 AM – 01:00 PM:** Attend morning walk-ins; check and reply to WhatsApp, Swiggy, and phone orders.  \n* **01:00 PM – 02:00 PM:** Lunch break, restock packaging boxes, and log morning sales.  \n* **02:00 PM – 03:45 PM:** Pack afternoon pickups and carefully prepare and box the 4:00 PM delivery order.  \n* **03:45 PM – 04:30 PM:** Dispatch/coordinate the 4:00 PM delivery and follow up for customer confirmation.  \n* **04:30 PM – 06:00 PM:** Reply to new online order inquiries; prep fresh samosas/savories and refill display trays.  \n* **06:00 PM – 08:00 PM:** Manage peak evening walk-in rush, customer billing, and live counter service.  \n* **08:00 PM – 08:30 PM:** End-of-day stock audit, record leftover sweets and wastage, and wipe down counters.  \n* **08:30 PM – 09:00 PM:** Cash closing, tally UPI/card totals with the register, secure the locker, and shutter down."
+  }
+ ]
+}

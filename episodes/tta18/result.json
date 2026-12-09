@@ -1,0 +1,11 @@
+{
+ "model": "gemini-3.8-flash",
+ "ran_at": "2026-12-09 11:12 UTC",
+ "runs": [
+  {
+   "id": "gmb",
+   "prompt": "You run a small sweet shop called Mithaas in an Indian city (a sample business). Write a Google Business description for Mithaas, a 25-year-old family sweet shop known for kaju katli and fresh jalebi every morning. Under 60 words.",
+   "answer": "Serving happiness for over 25 years, Mithaas is your trusted family-run sweet shop. Wake up to our crispy, piping-hot morning jalebis, or treat your celebrations to our signature melt-in-the-mouth kaju katli. Crafted with pure ingredients and timeless recipes, we bring you the authentic taste of tradition every day. Visit us for pure delight!"
+  }
+ ]
+}

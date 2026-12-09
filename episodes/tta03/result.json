@@ -1,0 +1,11 @@
+{
+ "model": "gemini-3.8-flash",
+ "ran_at": "2026-12-09 11:09 UTC",
+ "runs": [
+  {
+   "id": "ideas",
+   "prompt": "You run a small sweet shop called Mithaas in an Indian city (a sample business). The shop next door cut prices by 20% and customers are leaving. Give exactly 3 ideas to win customers back WITHOUT cutting prices. One line each, practical, low budget.",
+   "answer": "1. Set up a tasting counter at the entrance offering warm, bite-sized samples of our signature pure-ghee sweets to instantly prove our superior quality over the competitor's cheaper ingredients.\n\n2. Give a free mini-pouch of freshly fried, spicy *namkeen* (savory mix) with every sweet purchase to add unique value at a negligible cost.\n\n3. Introduce a simple paper punch card offering 250g of sweets free after every five purchases to incentivize loyalty and lock in repeat footfall."
+  }
+ ]
+}

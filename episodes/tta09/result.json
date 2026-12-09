@@ -1,0 +1,11 @@
+{
+ "model": "gemini-3.8-flash",
+ "ran_at": "2026-12-09 11:10 UTC",
+ "runs": [
+  {
+   "id": "sheet",
+   "prompt": "You run a small sweet shop called Mithaas in an Indian city (a sample business). Here are daily sales totals for one week and the weekly total written by the cashier. Find any mistake and say exactly how much is missing.\nMon 8,450\nTue 7,920\nWed 9,310\nThu 8,040\nFri 11,280\nSat 14,650\nSun 13,900\nWeekly total written: 63,550",
+   "answer": "Here is the calculation to verify the cashier's total:\n\n* **Monday:** ₹8,450\n* **Tuesday:** ₹7,920\n* **Wednesday:** ₹9,310\n* **Thursday:** ₹8,040\n* **Friday:** ₹11,280\n* **Saturday:** ₹14,650\n* **Sunday:** ₹13,900\n\n---\n* **Actual Total:** **₹73,550**\n* **Cashier's Written Total:** **₹63,550**\n\n### The Mistake:\nThe cashier underreported the weekly sales by entering ₹63,550 instead of ₹73,550. \n\n**Exactly ₹10,000 is missing** from the written total."
+  }
+ ]
+}

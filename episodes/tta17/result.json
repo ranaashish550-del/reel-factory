@@ -1,0 +1,11 @@
+{
+ "model": "gemini-3.8-flash",
+ "ran_at": "2026-12-09 11:12 UTC",
+ "runs": [
+  {
+   "id": "sale",
+   "prompt": "You run a small sweet shop called Mithaas in an Indian city (a sample business). Write a WhatsApp festival sale message for Mithaas for Diwali. Under 40 words. Hinglish (Roman script).",
+   "answer": "🪔 Happy Diwali! Iss festive season, Mithaas ke saath manaiye meethi Diwali. \n\nPure Desi Ghee mithai aur special gift hampers par paayein **Flat 20% OFF!** 🎁\n\nAbhi order karein WhatsApp par ya shop visit karein. ✨"
+  }
+ ]
+}

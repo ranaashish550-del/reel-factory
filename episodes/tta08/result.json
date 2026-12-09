@@ -1,0 +1,11 @@
+{
+ "model": "gemini-3.8-flash",
+ "ran_at": "2026-12-09 11:10 UTC",
+ "runs": [
+  {
+   "id": "tamil",
+   "prompt": "You run a small sweet shop called Mithaas in an Indian city (a sample business). A customer messaged in Tamil: 'உங்கள் கடையில் சர்க்கரை இல்லாத இனிப்புகள் இருக்கிறதா? நாளை 2 கிலோ வேண்டும்.' First translate it to English. Then write a friendly reply in Tamil saying yes, we have sugar-free kaju katli at Rs 1200 per kg, and ask for their delivery time. Then give the English meaning of your reply.",
+   "answer": "**1. English Translation of the Customer's Message:**  \n\"Do you have sugar-free sweets in your shop? I need 2 kg tomorrow.\"\n\n---\n\n**2. Reply in Tamil:**  \nவணக்கம்! மித்தாஸ் (Mithaas) இனிப்பகத்திற்கு உங்களை அன்புடன் வரவேற்கிறோம். \n\nஆம், எங்களிடம் சர்க்கரை இல்லாத சுவையான காஜு கத்லி (Sugar-free Kaju Katli) இருப்பு உள்ளது. இதன் விலை ஒரு கிலோவிற்கு ரூ. 1,200 ஆகும். \n\nநாளை உங்களுக்கு 2 கிலோ காஜு கத்லி நிச்சயமாகக் கிடைக்கும். உங்களுக்கு இது நாளை எந்த நேரத்திற்கு டெலிவரி செய்ய வேண்டும் (டெலிவரி நேரம்) என்று கூற முடியுமா? நன்றி!\n\n---\n\n**3. English Meaning of the Reply:**  \n\"Hello! A warm welcome to Mithaas sweets. \n\nYes, we have delicious sugar-free Kaju Katli available with us. The price is Rs. 1,200 per kg. \n\nWe can certainly arrange 2 kg for you tomorrow. Could you please let us know your preferred delivery time? Thank you!\""
+  }
+ ]
+}

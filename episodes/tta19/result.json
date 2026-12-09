@@ -1,0 +1,11 @@
+{
+ "model": "gemini-3.8-flash",
+ "ran_at": "2026-12-09 11:12 UTC",
+ "runs": [
+  {
+   "id": "budget",
+   "prompt": "You run a small sweet shop called Mithaas in an Indian city (a sample business). Monthly sales are Rs 3,20,000. Costs: raw material Rs 1,40,000, rent Rs 35,000, salaries Rs 60,000, electricity Rs 12,000, packaging Rs 18,000, delivery app fees Rs 22,000. Make a simple budget table with profit, and suggest the 2 easiest costs to cut.",
+   "answer": "Here is the monthly budget and profit breakdown for **Mithaas**:\n\n### **Monthly Budget: Mithaas**\n\n| Category | Particulars | Amount (₹) |\n| :--- | :--- | :--- |\n| **Revenue** | Total Monthly Sales | **3,20,000** |\n| **Expenses** | Raw Material | 1,40,000 |\n| | Staff Salaries | 60,000 |\n| | Shop Rent | 35,000 |\n| | Delivery App Commissions | 22,000 |\n| | Packaging Material | 18,000 |\n| | Electricity Bill | 12,000 |\n| **Total Expenses**| | **2,87,000** |\n| **Net Profit** | *(Sales − Total Expenses)* | **₹33,000** |\n\n* **Profit Margin:** ~10.3%\n\n---\n\n### **The 2 Easiest Costs to Cut**\n\n1. **Packaging Material (₹18,000)**\n   * **Why it's easy:** Unlike raw ingredients, packaging doesn't affect taste or product quality. \n   * **How to cut it:** Reserve premium rigid/laminated gift boxes only for festive gifting or special orders at an extra charge. For everyday counter sales, switch to standardized, plain food-grade paper bags and simple bio-boxes bought in bulk. You can realistically reduce this bill by **15%–25% (saving ₹2,700–₹4,500/month)**.\n\n2. **Delivery App Fees (₹22,000)**\n   * **Why it's easy:** Aggregators (Swiggy/Zomato) take heavy commissions (often 18%–25%). You can offset or bypass these fees without renegotiating leases or cutting staff.\n   * **How to cut it:** \n     * **Dynamic pricing:** Mark up menu prices slightly on delivery apps to absorb the commission cost (standard industry practice).\n     * **Direct ordering:** Add a small flyer to delivery orders offering a 5%–10% discount if customers call the shop directly or order via WhatsApp for neighborhood pickup. Shifting even 20% of orders to direct walk-ins/pickups saves **₹3,000–₹5,000/month**."
+  }
+ ]
+}

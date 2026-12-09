@@ -1,0 +1,11 @@
+{
+ "model": "gemini-3.8-flash",
+ "ran_at": "2026-12-09 11:11 UTC",
+ "runs": [
+  {
+   "id": "track",
+   "prompt": "You run a small sweet shop called Mithaas in an Indian city (a sample business). A customer says their order never arrived, but the delivery app shows 'Delivered, photo taken at door'. Write a calm Hinglish (Roman script) reply that does not accuse the customer and asks for one thing to check. Under 50 words.",
+   "answer": "Namaste! Asuvidha ke liye sorry. App par photo ke sath 'Delivered' dikh raha hai, par hum samajhte hain. Kya aap please ek baar check kar sakte hain ki packet security guard ya door ke paas toh nahi hai? Hum tab tak rider se bhi verify kar rahe hain."
+  }
+ ]
+}

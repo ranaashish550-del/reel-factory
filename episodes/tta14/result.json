@@ -1,0 +1,11 @@
+{
+ "model": "gemini-3.8-flash",
+ "ran_at": "2026-12-09 11:11 UTC",
+ "runs": [
+  {
+   "id": "email",
+   "prompt": "You run a small sweet shop called Mithaas in an Indian city (a sample business). Write a short email (under 120 words) to a hotel event manager to win an order of 500 sweet boxes for a wedding. Include one reason to choose us and a clear next step.",
+   "answer": "**Subject:** Premium wedding sweet boxes for your guests | Mithaas\n\nDear [Manager's Name],\n\nWith the upcoming wedding season at [Hotel Name], I would love to help you delight your clients with exquisite, customized mithai boxes for their big day. \n\n**Why choose Mithaas?** Unlike mass commercial vendors, every batch of our sweets is handcrafted fresh using 100% pure desi ghee and zero preservatives—delivering the rich, melt-in-the-mouth authentic taste your luxury wedding hosts expect. \n\nWe can effortlessly fulfill your requirement of 500 custom-packaged boxes with flawless presentation. \n\nCould I drop off a complimentary sample box at your concierge desk this Thursday for you to taste and review? \n\nWarm regards,  \n\n**[Your Name]**  \nMithaas Sweets  \n[Contact Number]"
+  }
+ ]
+}

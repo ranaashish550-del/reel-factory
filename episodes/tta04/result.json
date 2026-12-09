@@ -1,0 +1,11 @@
+{
+ "model": "gemini-3.8-flash",
+ "ran_at": "2026-12-09 11:09 UTC",
+ "runs": [
+  {
+   "id": "logo",
+   "prompt": "You run a small sweet shop called Mithaas in an Indian city (a sample business). Describe a simple logo for Mithaas in 4 short bullet points: shape, colours (with hex codes), font style, and one-line reason. Then write the exact one-line prompt you would give an image generator to make it.",
+   "answer": "**Logo Concept for Mithaas:**\n\n* **Shape:** A minimalist circular emblem enclosing a stylized, warm *laddu* topped with a small, elegant pistachio leaf.\n* **Colours:** Saffron Orange (`#E85D04`) for warmth and traditional sweets, accented by Pistachio Green (`#588157`) on a warm Cream Ivory (`#FFF8F0`) backdrop.\n* **Font style:** A clean, modern serif font with soft rounded terminals inspired by subtle Devanagari stroke curves.\n* **One-line reason:** It instantly evokes the handcrafted purity of traditional *mithai* while maintaining a clean, premium look for sweet boxes and signage.\n\n**Image Generator Prompt:**\n> A minimalist vector emblem logo for an Indian sweet shop named \"Mithaas\", featuring a stylized saffron laddu with a delicate pistachio leaf inside a neat circular border, flat vector design, saffron orange and pistachio green on a warm ivory background, clean and modern typography."
+  }
+ ]
+}

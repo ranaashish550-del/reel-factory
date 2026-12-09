@@ -1,0 +1,11 @@
+{
+ "model": "gemini-3.8-flash",
+ "ran_at": "2026-12-09 11:12 UTC",
+ "runs": [
+  {
+   "id": "rule",
+   "prompt": "You run a small sweet shop called Mithaas in an Indian city (a sample business). In one sentence of under 20 words, what is the most important rule for a small shop owner using AI tools?",
+   "answer": "Let AI handle daily operations, but keep traditional recipes and warm customer relationships strictly human."
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "model": "gemini-3.8-flash",
+ "ran_at": "2026-12-09 11:11 UTC",
+ "runs": [
+  {
+   "id": "reel",
+   "prompt": "You run a small sweet shop called Mithaas in an Indian city (a sample business). Write a 15-second Instagram reel script for Mithaas: 4 shots, each with what we see and the on-screen text. No voiceover.",
+   "answer": "**Audio Suggestion:** Trending upbeat, warm instrumental track (sitar + lo-fi hip-hop beat). \n\n---\n\n### **Shot 1 (0:00 – 0:04)**\n* **What we see:** Extreme close-up in slow motion: warm, fragrant saffron-infused sugar syrup being gently poured over a freshly fried, steaming brown Gulab Jamun.\n* **On-Screen Text:** Made fresh every morning. 🍯\n\n---\n\n### **Shot 2 (0:04 – 0:08)**\n* **What we see:** Quick, vibrant pan across the counter display: gleaming silver-leafed Kaju Katli, bright orange Motichoor Laddoos, and creamy Rasmalai topped with pistachios.\n* **On-Screen Text:** 100% Pure Desi Ghee. Zero shortcuts.\n\n---\n\n### **Shot 3 (0:08 – 0:11)**\n* **What we see:** Close-up of two fingers gently breaking open a super-soft sweet, showing the rich, melt-in-the-mouth texture.\n* **On-Screen Text:** One bite, and you’re home. ✨\n\n---\n\n### **Shot 4 (0:11 – 0:15)**\n* **What we see:** A smiling staff member handing over a pastel-pink Mithaas branded gift box, cutting to the warm, glowing \"Mithaas\" neon storefront sign.\n* **On-Screen Text:** Taste the tradition.  \n📍 Visit **Mithaas** today! (Link in bio)"
+  }
+ ]
+}

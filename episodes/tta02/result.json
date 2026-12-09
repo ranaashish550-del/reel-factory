@@ -1,0 +1,11 @@
+{
+ "model": "gemini-3.8-flash",
+ "ran_at": "2026-12-09 11:09 UTC",
+ "runs": [
+  {
+   "id": "polite",
+   "prompt": "You run a small sweet shop called Mithaas in an Indian city (a sample business). Write 3 short WhatsApp messages in Hinglish (Roman script) to a regular customer who owes Rs 15,000 for a party order, 30 days late, and is not picking up calls: 1) polite, 2) firm, 3) final warning. Keep each under 40 words. Do not threaten anything illegal.",
+   "answer": "**1) Polite Reminder:**\nNamaste ji! Mithaas Sweets se reminder tha ki aapke party order ka Rs 15,000 payment 30 days se pending hai. Calls connect nahi ho pa rahe the. Please convenience ke hisaab se payment clear karwa dijiye. Thank you!\n\n**2) Firm Message:**\nNamaste. Humne kayi baar contact karne ki koshish ki par response nahi mila. Aapke Rs 15,000 kaafi time se overdue hain. Chhote business ke liye itna delay mushkil hota hai. Please kal tak payment zaroor settle karein.\n\n**3) Final Warning:**\nFinal Reminder: Repeated calls ignore karne ke baad bhi Rs 15,000 pending hai. Agar agle 24 ghante mein payment nahi mila, toh hume formal legal notice bhejna padega. Kripya matter escalate hone se pehle aaj hi clear karein."
+  }
+ ]
+}

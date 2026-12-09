@@ -1,0 +1,11 @@
+{
+ "model": "gemini-3.8-flash",
+ "ran_at": "2026-12-09 11:10 UTC",
+ "runs": [
+  {
+   "id": "cv",
+   "prompt": "You run a small sweet shop called Mithaas in an Indian city (a sample business). I am hiring a shop assistant. Here are 5 short CV summaries. Which ones look fake or copied, and why? Answer in under 80 words.\nA) Riya, 22, 2 years at a bakery counter, handles UPI and cash, references from owner.\nB) Aman, 24, 'Managed global operations for Fortune 500 sweet brands', 15 years experience.\nC) Pooja, 30, 4 years at a grocery store, can do billing on Tally.\nD) Sahil, 21, 'Expert in leveraging synergies to optimise mithai paradigms'.\nE) Neha, 26, 1 year at a cafe, opens shop at 7 am, lives nearby.",
+   "answer": "**B and D look fake:**\n\n* **B (Aman):** Impossible timeline—he claims 15 years of experience at just 24 years old. \"Global Fortune 500 operations\" is absurd for a local sweet shop counter role.\n* **D (Sahil):** Obvious copy-paste job using generic corporate buzzwords. Phrases like \"leveraging synergies to optimise mithai paradigms\" are nonsensical filler. \n\nCandidates **A, C, and E** are realistic and credible."
+  }
+ ]
+}
