@@ -1,0 +1,7 @@
+{
+ "job": "Reply to an angry 1-star review",
+ "model": "gemini-2.5-flash",
+ "prompts": [
+  {"id": "reply", "prompt": "You run a small sweet shop called Mithaas. A customer left this 1-star Google review:\n\n\"WORST SWEETS EVER!!! Ordered kaju katli for my mother's birthday. The box arrived SQUASHED and 2 hours LATE. Never ordering again!!!\"\n\nWrite the public reply from the owner. Rules: calm, honest, no fake sorry, offer one real fix, under 60 words. Reply text only."}
+ ]
+}

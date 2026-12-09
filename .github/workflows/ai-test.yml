@@ -1,0 +1,30 @@
+name: ai-test
+# Runs the Tiny Team AI test prompts (episodes/ttaNN/test.json) through Gemini and commits the exact answers as result.json.
+on:
+  push:
+    branches: [main]
+    paths: ['episodes/**/test.json']
+  workflow_dispatch:
+    inputs:
+      episodes:
+        description: 'Folders, space separated (e.g. tta01 tta02)'
+        required: true
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - name: Run tests
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ -n "${{ github.event.inputs.episodes }}" ]; then L="${{ github.event.inputs.episodes }}"
+          else L=$(git diff-tree --no-commit-id --name-only -r HEAD -- episodes | grep '/test.json$' | cut -d/ -f2 | sort -u); fi
+          for e in $L; do python3 tools/aitest.py "episodes/$e"; done
+      - name: Save answers
+        run: |
+          git config user.name "reel-factory bot"; git config user.email "actions@github.com"
+          git add episodes/*/result.json && git commit -m "AI test answers" && git push || echo "nothing new"
