@@ -1,0 +1,12 @@
+# Standing rules from Ashish (never forget)
+
+- Every channel posts TWICE a day: one in the morning, one in the evening. Never leave a morning or evening slot empty.
+  - Rupee to Pip: 8:30 AM and 7:30 PM
+  - Nifty Graph: 9:00 AM and 5:30 PM (Instagram + Facebook; YouTube once connected)
+  - Tiny Team AI: 11:00 AM and 6:30 PM
+- Episodes go out in order. Never post one brand's video on another brand's channel.
+- Ask permission before starting any new request.
+- Same Hinglish, Gemini voice Charon, plain voice (no style). No "shh"/whoosh sounds. Every video looks different.
+- Every video has a designed cover (no blank thumbnails), a hook in the first 2 seconds, 25-35 s, and a share line.
+- Tiny Team AI ends with several different tools.
+- Education only; RBI/SEBI/FEMA compliance; disclaimers in captions.
