@@ -1,0 +1,62 @@
+name: make-reel
+# Builds every episode folder changed in the pushed commit (or the one typed in "Run workflow"),
+# then publishes each video as a public release named epNN, so Buffer can fetch it by link:
+# https://github.com/<owner>/reel-factory/releases/download/epNN/episode-NN.mp4
+on:
+  push:
+    branches: [main]
+    paths: ['episodes/**']
+  workflow_dispatch:
+    inputs:
+      episodes:
+        description: 'Episode numbers, space separated (e.g. 09 10)'
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: make-reel
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - name: Which episodes
+        id: eps
+        run: |
+          if [ -n "${{ github.event.inputs.episodes }}" ]; then L="${{ github.event.inputs.episodes }}"
+          else L=$(git diff-tree --root --no-commit-id --name-only -r HEAD -- episodes | cut -d/ -f2 | sort -u | tr '\n' ' '); fi
+          echo "list=$L" >> "$GITHUB_OUTPUT"; echo "Episodes: $L"
+      - name: Check voice key
+        id: key
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ -n "$GEMINI_API_KEY" ]; then echo "ok=1" >> "$GITHUB_OUTPUT"; else
+            echo "::warning::GEMINI_API_KEY secret is missing. Add it in Settings > Secrets and variables > Actions, then run this workflow again."; echo "ok=0" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/setup-python@v5
+        if: steps.key.outputs.ok == '1'
+        with: { python-version: '3.12' }
+      - name: Install tools
+        if: steps.key.outputs.ok == '1'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q playwright numpy scipy
+          python -m playwright install --with-deps chromium
+          mkdir -p ~/.fonts && cp fonts/* ~/.fonts/ && fc-cache -f
+      - name: Make videos
+        if: steps.key.outputs.ok == '1'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: for e in ${{ steps.eps.outputs.list }}; do bash tools/make.sh "$e"; done
+      - name: Publish
+        if: steps.key.outputs.ok == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for e in ${{ steps.eps.outputs.list }}; do
+            gh release delete "ep$e" -y --cleanup-tag || true
+            gh release create "ep$e" "out/episode-$e.mp4" "out/episode-$e-sheet.jpg" --title "Episode $e" --notes "Built from episodes/$e" --target "$GITHUB_SHA"
+          done
