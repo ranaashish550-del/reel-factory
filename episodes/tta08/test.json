@@ -1,0 +1,9 @@
+{
+ "job": "Chat with a Tamil customer",
+ "prompts": [
+  {
+   "id": "tamil",
+   "prompt": "You run a small sweet shop called Mithaas in an Indian city (a sample business). A customer messaged in Tamil: 'உங்கள் கடையில் சர்க்கரை இல்லாத இனிப்புகள் இருக்கிறதா? நாளை 2 கிலோ வேண்டும்.' First translate it to English. Then write a friendly reply in Tamil saying yes, we have sugar-free kaju katli at Rs 1200 per kg, and ask for their delivery time. Then give the English meaning of your reply."
+  }
+ ]
+}

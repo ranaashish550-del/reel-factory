@@ -1,0 +1,9 @@
+{
+ "job": "Logo brief in 60 seconds",
+ "prompts": [
+  {
+   "id": "logo",
+   "prompt": "You run a small sweet shop called Mithaas in an Indian city (a sample business). Describe a simple logo for Mithaas in 4 short bullet points: shape, colours (with hex codes), font style, and one-line reason. Then write the exact one-line prompt you would give an image generator to make it."
+  }
+ ]
+}

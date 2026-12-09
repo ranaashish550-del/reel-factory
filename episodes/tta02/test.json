@@ -1,0 +1,9 @@
+{
+ "job": "Chase an unpaid invoice",
+ "prompts": [
+  {
+   "id": "polite",
+   "prompt": "You run a small sweet shop called Mithaas in an Indian city (a sample business). Write 3 short WhatsApp messages in Hinglish (Roman script) to a regular customer who owes Rs 15,000 for a party order, 30 days late, and is not picking up calls: 1) polite, 2) firm, 3) final warning. Keep each under 40 words. Do not threaten anything illegal."
+  }
+ ]
+}

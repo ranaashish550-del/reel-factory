@@ -1,0 +1,9 @@
+{
+ "job": "Draft a legal notice",
+ "prompts": [
+  {
+   "id": "legal",
+   "prompt": "You run a small sweet shop called Mithaas in an Indian city (a sample business). Draft a short legal notice (under 120 words) from Mithaas to a company that did not pay Rs 45,000 for a Diwali gift order. Mention it is a first notice and give 15 days to pay."
+  }
+ ]
+}

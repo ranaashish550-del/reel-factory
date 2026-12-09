@@ -1,0 +1,9 @@
+{
+ "job": "Script a 15-second reel ad",
+ "prompts": [
+  {
+   "id": "reel",
+   "prompt": "You run a small sweet shop called Mithaas in an Indian city (a sample business). Write a 15-second Instagram reel script for Mithaas: 4 shots, each with what we see and the on-screen text. No voiceover."
+  }
+ ]
+}

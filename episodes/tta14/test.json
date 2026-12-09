@@ -1,0 +1,9 @@
+{
+ "job": "Win a 500-box wedding order",
+ "prompts": [
+  {
+   "id": "email",
+   "prompt": "You run a small sweet shop called Mithaas in an Indian city (a sample business). Write a short email (under 120 words) to a hotel event manager to win an order of 500 sweet boxes for a wedding. Include one reason to choose us and a clear next step."
+  }
+ ]
+}

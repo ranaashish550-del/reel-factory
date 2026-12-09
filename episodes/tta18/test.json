@@ -1,0 +1,9 @@
+{
+ "job": "Write the shop's Google description",
+ "prompts": [
+  {
+   "id": "gmb",
+   "prompt": "You run a small sweet shop called Mithaas in an Indian city (a sample business). Write a Google Business description for Mithaas, a 25-year-old family sweet shop known for kaju katli and fresh jalebi every morning. Under 60 words."
+  }
+ ]
+}

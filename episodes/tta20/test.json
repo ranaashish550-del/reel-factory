@@ -1,0 +1,9 @@
+{
+ "job": "Season finale: one-line AI rule",
+ "prompts": [
+  {
+   "id": "rule",
+   "prompt": "You run a small sweet shop called Mithaas in an Indian city (a sample business). In one sentence of under 20 words, what is the most important rule for a small shop owner using AI tools?"
+  }
+ ]
+}

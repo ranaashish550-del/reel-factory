@@ -1,0 +1,9 @@
+{
+ "job": "Beat a price war without discounts",
+ "prompts": [
+  {
+   "id": "ideas",
+   "prompt": "You run a small sweet shop called Mithaas in an Indian city (a sample business). The shop next door cut prices by 20% and customers are leaving. Give exactly 3 ideas to win customers back WITHOUT cutting prices. One line each, practical, low budget."
+  }
+ ]
+}

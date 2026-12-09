@@ -1,0 +1,9 @@
+{
+ "job": "AI vs AI: festival sale message",
+ "prompts": [
+  {
+   "id": "sale",
+   "prompt": "You run a small sweet shop called Mithaas in an Indian city (a sample business). Write a WhatsApp festival sale message for Mithaas for Diwali. Under 40 words. Hinglish (Roman script)."
+  }
+ ]
+}

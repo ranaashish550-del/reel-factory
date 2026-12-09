@@ -1,0 +1,9 @@
+{
+ "job": "Run the shop for one full day",
+ "prompts": [
+  {
+   "id": "day",
+   "prompt": "You run a small sweet shop called Mithaas in an Indian city (a sample business). You are my only employee today. Make a time-by-time plan from 9 am to 9 pm for running Mithaas: opening, stock check, Instagram post, replying to orders, a delivery at 4 pm, cash closing. Keep it under 15 lines."
+  }
+ ]
+}

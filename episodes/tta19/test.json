@@ -1,0 +1,9 @@
+{
+ "job": "Make a monthly budget",
+ "prompts": [
+  {
+   "id": "budget",
+   "prompt": "You run a small sweet shop called Mithaas in an Indian city (a sample business). Monthly sales are Rs 3,20,000. Costs: raw material Rs 1,40,000, rent Rs 35,000, salaries Rs 60,000, electricity Rs 12,000, packaging Rs 18,000, delivery app fees Rs 22,000. Make a simple budget table with profit, and suggest the 2 easiest costs to cut."
+  }
+ ]
+}

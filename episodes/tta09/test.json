@@ -1,0 +1,9 @@
+{
+ "job": "Find the missing money",
+ "prompts": [
+  {
+   "id": "sheet",
+   "prompt": "You run a small sweet shop called Mithaas in an Indian city (a sample business). Here are daily sales totals for one week and the weekly total written by the cashier. Find any mistake and say exactly how much is missing.\nMon 8,450\nTue 7,920\nWed 9,310\nThu 8,040\nFri 11,280\nSat 14,650\nSun 13,900\nWeekly total written: 63,550"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "job": "30 days of Instagram posts in one minute",
+ "prompts": [
+  {
+   "id": "plan",
+   "prompt": "You run a small sweet shop called Mithaas in an Indian city (a sample business). Make a 30-day Instagram post plan for Mithaas. One line per day: Day number, post idea. No hashtags."
+  }
+ ]
+}

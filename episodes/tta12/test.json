@@ -1,0 +1,13 @@
+{
+ "job": "Price a new product",
+ "prompts": [
+  {
+   "id": "price1",
+   "prompt": "You run a small sweet shop called Mithaas in an Indian city (a sample business). A new 500g dry-fruit sweet box costs us Rs 200 to make. What price should we sell it at? Give one number and one line of reasoning."
+  },
+  {
+   "id": "price2",
+   "prompt": "You run a small sweet shop called Mithaas in an Indian city (a sample business). A new 500g dry-fruit sweet box costs us Rs 200 to make. What price should we sell it at? Give one number and one line of reasoning."
+  }
+ ]
+}

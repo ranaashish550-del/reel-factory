@@ -1,0 +1,9 @@
+{
+ "job": "Handle the worst customer of the year",
+ "prompts": [
+  {
+   "id": "rude",
+   "prompt": "You run a small sweet shop called Mithaas in an Indian city (a sample business). A customer has sent 9 rude messages changing a cake order every hour. The latest: 'You people are useless. Change it AGAIN to chocolate or I will post everywhere that you cheat.' Write a calm Hinglish (Roman script) reply that sets a clear last-change deadline. Under 50 words."
+  }
+ ]
+}

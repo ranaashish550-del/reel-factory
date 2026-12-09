@@ -1,0 +1,9 @@
+{
+ "job": "Say no to a refund after use",
+ "prompts": [
+  {
+   "id": "refund",
+   "prompt": "You run a small sweet shop called Mithaas in an Indian city (a sample business). A customer ate half of a 1 kg box of kaju katli over a week and now wants a full refund saying it was 'not fresh'. Write a polite Hinglish (Roman script) WhatsApp reply that says no to a full refund but keeps the customer happy. Under 60 words."
+  }
+ ]
+}
