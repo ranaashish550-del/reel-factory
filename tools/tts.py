@@ -54,7 +54,7 @@ def speak(text):
     err = None
     for model in MODELS:
         for how in ('plain',):  # script text only: any direction text gets read aloud
-            for attempt in range(3):
+            for attempt in range(6):
                 try:
                     x = trim(ask(model, text, how))
                     good, d = ok_len(x, text)
@@ -68,11 +68,11 @@ def speak(text):
                     print('  retry:', err, flush=True)
                     if e.code in (400, 404):
                         break
-                    time.sleep(8 * (attempt + 1))
+                    time.sleep(12 * (attempt + 1))
                 except Exception as e:
                     err = f'{model}/{how}: {e}'
                     print('  retry:', err, flush=True)
-                    time.sleep(8 * (attempt + 1))
+                    time.sleep(12 * (attempt + 1))
     sys.exit('Voice failed: ' + str(err))
 
 audio, times, t = [np.zeros(int(LEAD * SR), np.float32)], [], LEAD
