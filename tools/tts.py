@@ -1,5 +1,5 @@
 # tts.py SCRIPT_TXT WORKDIR
-# Makes the voice with Gemini TTS, one call per paragraph, and writes
+# Makes the voice with Gemini TTS (one call for the whole script, split at the paragraph pauses; per-paragraph calls only as a fallback), and writes
 # WORKDIR/vf.wav (24 kHz mono) and WORKDIR/times.json ([[start,end],...] per paragraph).
 # The key is read from the GEMINI_API_KEY environment variable (a GitHub secret). It is never printed.
 # Each paragraph is length-checked: if the model read the directions aloud (audio far too long),
@@ -64,9 +64,9 @@ def speak(text):
                     print('  retry:', err, flush=True)
                     break  # try the next prompt style
                 except urllib.error.HTTPError as e:
-                    err = f'{model}/{how}: HTTP {e.code} {e.read()[:300]!r}'
+                    err = f'{model}/{how}: HTTP {e.code} {e.read()[:1200]!r}'
                     print('  retry:', err, flush=True)
-                    if e.code in (400, 404):
+                    if e.code in (400, 404) or 'PerDay' in err or 'per_day' in err:
                         break
                     time.sleep(30 * (attempt + 1) if '429' in str(err) else 12 * (attempt + 1))
                 except Exception as e:
@@ -75,14 +75,44 @@ def speak(text):
                     time.sleep(30 * (attempt + 1) if '429' in str(err) else 12 * (attempt + 1))
     sys.exit('Voice failed: ' + str(err))
 
+def split_whole(x, n):
+    """Split one long take into n paragraph clips at the n-1 longest pauses (paragraph breaks pause longest)."""
+    w = int(.02 * SR); fr = np.sqrt(np.convolve(x * x, np.ones(w) / w, 'same'))[::w]
+    quiet = fr < 0.01; runs = []; i = 0
+    while i < len(quiet):
+        if quiet[i]:
+            j = i
+            while j < len(quiet) and quiet[j]: j += 1
+            if j - i >= 9 and i > 0 and j < len(quiet): runs.append((j - i, i, j))
+            i = j
+        else: i += 1
+    if len(runs) < n - 1: return None
+    cut = sorted(sorted(runs, reverse=True)[:n - 1], key=lambda r: r[1])
+    pts = [0] + [((a + b) // 2) * w for _, a, b in cut] + [len(x)]
+    return [trim(x[pts[k]:pts[k + 1]]) for k in range(n)]
+
+clips, used = None, ''
+if os.environ.get('TTS_MODE', 'whole') == 'whole' and len(paras) > 1:
+    try:
+        whole, used = speak('\n\n'.join(paras))
+        c = split_whole(whole, len(paras))
+        if c and all(ok_len(cl, p)[0] for cl, p in zip(c, paras)):
+            clips = c; print(f'voice: one request for {len(paras)} paragraphs via {used}', flush=True)
+        else:
+            print('voice: could not split the single take cleanly, falling back to one request per paragraph', flush=True)
+    except SystemExit as e:
+        print('voice: single take failed:', e, flush=True)
+if clips is None:
+    clips = []
+    for n, p in enumerate(paras):
+        if n: time.sleep(6)  # gentle pace: stay under the voice quota
+        x, used = speak(p); clips.append(x)
 audio, times, t = [np.zeros(int(LEAD * SR), np.float32)], [], LEAD
-for n, p in enumerate(paras):
-    if n: time.sleep(6)  # gentle pace: stay under the voice quota
-    x, used = speak(p)
+for n, x in enumerate(clips):
     times.append([round(t, 2), round(t + len(x) / SR, 2)])
     audio += [x, np.zeros(int(GAP * SR), np.float32)]
     t += len(x) / SR + GAP
-    print(f'paragraph {n + 1}/{len(paras)}: {len(x) / SR:.1f}s via {used}', flush=True)
+    print(f'paragraph {n + 1}/{len(paras)}: {len(x) / SR:.1f}s', flush=True)
 y = np.concatenate(audio)
 y = y / max(1e-6, np.abs(y).max()) * 0.89
 os.makedirs(OUT, exist_ok=True)
