@@ -1,0 +1,39 @@
+{
+ "_rule": "Each brand posts ONLY to its own channels. Episode folder prefix decides the brand: 01-20 = rtp, mgaNN = mga, ttaNN = tta.",
+ "rtp": {
+  "name": "Rupee to Pip",
+  "folders": "episodes/01..20",
+  "times": [
+   "08:30",
+   "20:30"
+  ],
+  "instagram": "6b17db765ead0a865d56fbcb",
+  "facebook": "6b17db1b5ead0a865d56f86b",
+  "youtube": "6b17dfb75ead0a865d5720be",
+  "tag": "6b192acb0f245079dc357762"
+ },
+ "mga": {
+  "name": "Nifty Graph (series: Market Gira, Ab Kya?)",
+  "folders": "episodes/mgaNN",
+  "times": [
+   "09:00",
+   "17:30"
+  ],
+  "instagram": "6b1927765ead0a865d6ad998",
+  "facebook": "6b19288d5ead0a865d6aec66",
+  "youtube": null,
+  "tag": "6b192acceaf211e0c941ba01"
+ },
+ "tta": {
+  "name": "Tiny Team AI",
+  "folders": "episodes/ttaNN",
+  "times": [
+   "11:00",
+   "18:30"
+  ],
+  "instagram": "6b1926bc5ead0a865d6ac682",
+  "facebook": "6b1924ca5ead0a865d6ab4ab",
+  "youtube": "6b19256e5ead0a865d6ab8e4",
+  "tag": "6b192acc0f245079dc35778d"
+ }
+}
