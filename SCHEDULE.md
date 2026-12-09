@@ -16,3 +16,16 @@ Buffer org 6b17bcafd8846df544688d19 · Instagram 6b17db765ead0a865d56fbcb · Fac
 | 19 | 17 Dec 20:30 | 6b191dd672860829f57432e8 |
 | 20 | 18 Dec 08:30 | 6b191dd80a24f0a833218373 |
 Each on Instagram, Facebook and YouTube.
+
+## Nifty Graph (Market Gira, Ab Kya?) — Instagram + Facebook only, YouTube waits for channel review
+| Case | Slot (IST) |
+|---|---|
+| mga01 | 10 Dec 09:00 |
+| mga02 | 10 Dec 17:30 |
+| mga03 | 11 Dec 09:00 |
+| mga04 | 11 Dec 17:30 |
+
+## Tiny Team AI — Instagram + Facebook + YouTube
+| Job | Slot (IST) |
+|---|---|
+| tta01 | 10 Dec 11:00 |
