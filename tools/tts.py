@@ -48,12 +48,12 @@ def trim(x, th=0.012):
 def ok_len(x, text):
     words = len(text.split())
     d = len(x) / SR
-    return words * 0.17 <= d <= words * 0.62 + 2.0, d
+    return words * 0.17 <= d <= words * 0.55 + 1.5, d
 
 def speak(text):
     err = None
     for model in MODELS:
-        for how in ('system', 'prefix', 'plain'):
+        for how in ('plain',):  # script text only: any direction text gets read aloud
             for attempt in range(3):
                 try:
                     x = trim(ask(model, text, how))
