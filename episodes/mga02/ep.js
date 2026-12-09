@@ -35,3 +35,4 @@ window.SEGS=[
  {x:'Aapko share allot hua tha.| Pehle hi din,| r:satais r:percent ka loss.',sh:[[0,y5]]},
  {x:'Aap hote toh?| A. Turant bech dete.| B. Pakad kar baithe rehte.',sh:[[0,y6]]},
  {x:'Comment karo.| Kal ka twist| sunkar chaunk jaoge.',sh:[[0,y7],[1.05,y8]]}];
+// rebrand end card: Nifty Graph

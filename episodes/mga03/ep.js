@@ -26,3 +26,4 @@ window.SEGS=[
  {x:'Investors ke lagbhag| r:tees r:lakh r:crore rupaye,| ek din mein saaf.',sh:[[0,sm5]]},
  {x:'Aap hote toh?| A. Darr kar nikal jaate.| B. Ruk kar dekhte.',sh:[[0,sm6]]},
  {x:'Jawab kal.| Aur sach batao,| aap kya karte?',sh:[[0,sm7],[1.05,sm8]]}];
+// rebrand end card: Nifty Graph

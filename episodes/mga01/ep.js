@@ -48,3 +48,4 @@ window.SEGS=[
  {x:'Group mein dost bol raha hai,| sab bech de bhai.| Aur neeche jaayega.',sh:[[0,z6]]},
  {x:'Aap hote toh kya karte?| A. Sab bech kar nikal jaate.| B. Kuch nahi karte,| bas dekhte.',sh:[[0,z7]]},
  {x:'Comment mein g:A ya g:B likho.| Kal bataunga,| aage kya hua.',sh:[[0,z8],[1.05,z9]]}];
+// rebrand end card: Nifty Graph

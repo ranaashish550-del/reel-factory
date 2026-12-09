@@ -27,3 +27,4 @@ window.SEGS=[
  {x:'Aur suniye.| Lagaataar loss ke baad bhi,| pachattar percent se zyada log| trading karte rahe.',sh:[[0,p5]]},
  {x:'Aap hote toh?| A. Main un saat mein hota.| B. Main ye game hi nahi khelta.',sh:[[0,p6]]},
  {x:'Comment karo.| Kal bataunga,| ye paisa gaya kahan.',sh:[[0,p7],[1.05,p8]]}];
+// rebrand end card: Nifty Graph
