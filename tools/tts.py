@@ -10,6 +10,9 @@ SRC, OUT = sys.argv[1], sys.argv[2]
 KEY = os.environ.get('GEMINI_API_KEY', '').strip()
 if not KEY:
     sys.exit('GEMINI_API_KEY is not set. Add it in GitHub: Settings > Secrets and variables > Actions.')
+if not KEY.isascii() or ' ' in KEY or len(KEY) < 30:
+    sys.exit('GEMINI_API_KEY looks wrong (it has dots, spaces or is too short). It may be the hidden ••• version. '
+             'In Google AI Studio open the key, use its Copy button, and paste the full key into the GitHub secret again.')
 MODELS = [m for m in os.environ.get('TTS_MODELS', 'gemini-3.8-flash-tts,gemini-2.5-flash-preview-tts').split(',') if m]
 VOICE = os.environ.get('TTS_VOICE', 'Charon')
 STYLE = ('Confident young Indian male storyteller. Natural Indian accent, fluent Hinglish, like a smart friend '
