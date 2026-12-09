@@ -29,3 +29,8 @@ Each on Instagram, Facebook and YouTube.
 | Job | Slot (IST) |
 |---|---|
 | tta01 | 10 Dec 11:00 |
+
+## 9 Dec evening: built and scheduled
+Tiny Team AI (IG + FB + YT): Job 01 posted 9 Dec 16:30; Jobs 02-08 scheduled 10 Dec 11:00 → 13 Dec 11:00.
+Nifty Graph (IG + FB): Case 01 posted 9 Dec 16:50; Cases 02-05 scheduled 10 Dec 09:00 → 11 Dec 17:30.
+Waiting for Gemini daily voice quota (resets ~13:30 IST 10 Dec): Nifty Graph 06-20, Tiny Team AI 09-20.
