@@ -40,9 +40,8 @@ while t<T:
         for k in range(8):put(hat(),t+k*beat/2,.05 if k%2 else .025,.2)
     t+=bar;b+=1
 for i,s in enumerate(shots):
-    if i:put(whoosh(),s['s']-.34,.22,(-.3,.3)[i%2])
+    if i and i%3==1:put(pluck(prog[i%4][3]+24,1.0),s['s']+.02,.06,(-.3,.3)[i%2])  # soft musical note on some cuts, no whoosh
     if i in(0,1) or s['n'] in _j.get('booms',[]) or i%4==2 or i==len(shots)-1:put(boom(),s['s']+.05,.5)
-t=tt(2.2);n=rs.normal(size=len(t));put(filt(n,[500,5000],'bandpass')*(t/2.2)**3,max(0,T-13.2),.13)
 ir=rs.normal(size=int(1.5*sr))*np.exp(-tt(1.5)*4.5);ir/=np.sqrt((ir**2).sum())
 out=[]
 for x in(L,Rr):
