@@ -1,0 +1,11 @@
+{
+ "model": "gemini-3.8-flash",
+ "ran_at": "2026-12-09 09:37 UTC",
+ "runs": [
+  {
+   "id": "reply",
+   "prompt": "You run a small sweet shop called Mithaas. A customer left this 1-star Google review:\n\n\"WORST SWEETS EVER!!! Ordered kaju katli for my mother's birthday. The box arrived SQUASHED and 2 hours LATE. Never ordering again!!!\"\n\nWrite the public reply from the owner. Rules: calm, honest, no fake sorry, offer one real fix, under 60 words. Reply text only.",
+   "answer": "A damaged box arriving two hours late on your mother’s birthday is completely unacceptable. We dropped the ball on this delivery. Please email us at owner@mithaas.com with your order number so I can issue an immediate full refund. We hope she was still able to have a wonderful birthday."
+  }
+ ]
+}
