@@ -7,7 +7,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D, mode = os.path.abspath(sys.argv[1]), sys.argv[2]
 tm = open(f'{D}/times.json').read() if os.path.exists(f'{D}/times.json') else 'null'
 src = ''.join(open(p, encoding='utf-8').read() + '\n' for p in
-              (f'{ROOT}/engine/lib.js', f'{ROOT}/engine/gl.js', f'{D}/ep.js', f'{ROOT}/engine/engine4.js'))
+              (f'{ROOT}/engine/lib.js', f'{ROOT}/engine/gl.js', f'{ROOT}/engine/kit.js', f'{D}/ep.js', f'{ROOT}/engine/engine4.js'))
 open(f'{D}/ep.html', 'w', encoding='utf-8').write(
     '<!doctype html><meta charset=utf-8><canvas id=c width=1080 height=1920></canvas><script>window.TIMES=' + tm + ';\n' + src + '</script>')
 FONTS = "Promise.all([...[600,700,800,900].map(w=>document.fonts.load(w+' 40px Montserrat')),document.fonts.load('40px Anton'),document.fonts.load('900 40px Bitter'),document.fonts.load('700 40px Gelasio'),document.fonts.load('italic 700 40px Gelasio'),document.fonts.load('40px Archivo Black'),document.fonts.load('800 40px DM Sans'),document.fonts.load('600 40px DM Sans')])"

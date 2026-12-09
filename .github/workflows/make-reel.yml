@@ -1,6 +1,6 @@
 name: make-reel
-# Builds every episode folder changed in the pushed commit (or the one typed in "Run workflow"),
-# then publishes each video as a public release named epNN, so Buffer can fetch it by link:
+# Builds every episode folder changed in the pushed commit (or the ones typed in "Run workflow"),
+# one parallel job per episode, then publishes each video as a public release named epNN:
 # https://github.com/<owner>/reel-factory/releases/download/epNN/episode-NN.mp4
 on:
   push:
@@ -13,13 +13,12 @@ on:
         required: true
 permissions:
   contents: write
-concurrency:
-  group: make-reel
-  cancel-in-progress: false
 jobs:
-  build:
+  plan:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    outputs:
+      list: ${{ steps.eps.outputs.list }}
+      ok: ${{ steps.key.outputs.ok }}
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 2 }
@@ -28,35 +27,43 @@ jobs:
         run: |
           if [ -n "${{ github.event.inputs.episodes }}" ]; then L="${{ github.event.inputs.episodes }}"
           else L=$(git diff-tree --root --no-commit-id --name-only -r HEAD -- episodes | cut -d/ -f2 | sort -u | tr '\n' ' '); fi
-          echo "list=$L" >> "$GITHUB_OUTPUT"; echo "Episodes: $L"
+          J=$(python3 -c "import json,sys;print(json.dumps(sys.argv[1:]))" $L)
+          echo "list=$J" >> "$GITHUB_OUTPUT"; echo "Episodes: $J"
       - name: Check voice key
         id: key
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           if [ -n "$GEMINI_API_KEY" ]; then echo "ok=1" >> "$GITHUB_OUTPUT"; else
-            echo "::warning::GEMINI_API_KEY secret is missing. Add it in Settings > Secrets and variables > Actions, then run this workflow again."; echo "ok=0" >> "$GITHUB_OUTPUT"; fi
+            echo "::warning::GEMINI_API_KEY secret is missing. Add it in Settings > Secrets and variables > Actions."; echo "ok=0" >> "$GITHUB_OUTPUT"; fi
+  build:
+    needs: plan
+    if: needs.plan.outputs.ok == '1' && needs.plan.outputs.list != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        ep: ${{ fromJSON(needs.plan.outputs.list) }}
+    steps:
+      - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
-        if: steps.key.outputs.ok == '1'
         with: { python-version: '3.12' }
       - name: Install tools
-        if: steps.key.outputs.ok == '1'
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           pip install -q playwright numpy scipy
           python -m playwright install --with-deps chromium
           mkdir -p ~/.fonts && cp fonts/* ~/.fonts/ && fc-cache -f
-      - name: Make videos
-        if: steps.key.outputs.ok == '1'
+      - name: Make video
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: for e in ${{ steps.eps.outputs.list }}; do bash tools/make.sh "$e"; done
+        run: bash tools/make.sh "${{ matrix.ep }}"
       - name: Publish
-        if: steps.key.outputs.ok == '1'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          for e in ${{ steps.eps.outputs.list }}; do
-            gh release delete "ep$e" -y --cleanup-tag || true
-            gh release create "ep$e" "out/episode-$e.mp4" "out/episode-$e-sheet.jpg" --title "Episode $e" --notes "Built from episodes/$e" --target "$GITHUB_SHA"
-          done
+          e="${{ matrix.ep }}"
+          gh release delete "ep$e" -y --cleanup-tag || true
+          gh release create "ep$e" "out/episode-$e.mp4" "out/episode-$e-sheet.jpg" --title "Episode $e" --notes "Built from episodes/$e" --target "$GITHUB_SHA"
