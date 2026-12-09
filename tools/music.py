@@ -13,11 +13,11 @@ hz=lambda m:440*2**((m-69)/12)
 def whoosh(d=.55):
     t=tt(d);n=rs.normal(size=len(t));e=np.exp(-((t-d*.62)/(d*.17))**2);a=filt(n,[300,1500],'bandpass');b=filt(n,[1500,6000],'bandpass');k=t/d;return (a*(1-k)+b*k)*e
 def boom():
-    t=tt(1.6);return np.sin(2*np.pi*(42*t+60*(1-np.exp(-t*14))/14))*np.exp(-t*3)+filt(rs.normal(size=len(t)),1800,'lowpass')*np.exp(-t*22)*.4
+    t=tt(1.6);return np.sin(2*np.pi*(42*t+60*(1-np.exp(-t*14))/14))*np.exp(-t*3)
 def kick():
     t=tt(.35);return np.sin(2*np.pi*(48*t+90*(1-np.exp(-t*35))/35))*np.exp(-t*11)
-def hat():
-    t=tt(.07);return filt(rs.normal(size=len(t)),7000,'highpass')*np.exp(-t*70)
+def hat():  # soft wooden tick, no noise (no 'shh' sound)
+    t=tt(.06);return np.sin(2*np.pi*1250*t)*np.exp(-t*90)*.6
 def pluck(m,d=1.4):
     t=tt(d);f=hz(m);return sum(np.sin(2*np.pi*f*h*t)*np.exp(-t*(3+h*1.6))/h**1.5 for h in range(1,6))*np.minimum(1,t/.004)
 def pad(ms,d):
