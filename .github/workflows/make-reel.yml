@@ -5,7 +5,7 @@ name: make-reel
 on:
   push:
     branches: [main]
-    paths: ['episodes/**']
+    paths: ['episodes/**/ep.js', 'episodes/**/script.txt', 'episodes/**/voice.wav']
   workflow_dispatch:
     inputs:
       episodes:
@@ -26,7 +26,7 @@ jobs:
         id: eps
         run: |
           if [ -n "${{ github.event.inputs.episodes }}" ]; then L="${{ github.event.inputs.episodes }}"
-          else L=$(git diff-tree --root --no-commit-id --name-only -r HEAD -- episodes | cut -d/ -f2 | sort -u | tr '\n' ' '); fi
+          else L=$(git diff-tree --root --no-commit-id --name-only -r HEAD -- episodes | grep -E '/(ep.js|script.txt|voice.wav)$' | cut -d/ -f2 | sort -u | tr '\n' ' '); fi
           J=$(python3 -c "import json,sys;print(json.dumps(sys.argv[1:]))" $L)
           echo "list=$J" >> "$GITHUB_OUTPUT"; echo "Episodes: $J"
       - name: Check voice key
