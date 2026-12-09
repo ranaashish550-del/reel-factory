@@ -3,3 +3,16 @@ Two posts a day: 8:30 AM and 7:20 PM IST, on Instagram (Reel), Facebook (Reel) a
 Each `episodes/NN/meta.json` has `title` (YouTube title), `caption` and `slot` (ISO time). `"scheduled": true` once it is in Buffer.
 Video URL: https://github.com/ranaashish550-del/reel-factory/releases/download/epNN/episode-NN.mp4
 Buffer org 6b17bcafd8846df544688d19 · Instagram 6b17db765ead0a865d56fbcb · Facebook 6b17db1b5ead0a865d56f86b · YouTube 6b17dfb75ead0a865d5720be
+
+## Episodes 13–20 (scheduled 9 Dec 2026, Buffer paid plan)
+| Ep | Slot (IST) | Video asset |
+|---|---|---|
+| 13 | 14 Dec 19:20 | 6b191dcd82b07a78494f01f3 |
+| 14 | 15 Dec 08:30 | 6b191dce380e07e9e442bb62 |
+| 15 | 15 Dec 19:20 | 6b191dd06238e7974a7f2c4e |
+| 16 | 16 Dec 08:30 | 6b191dd27a807cf9e505a25b |
+| 17 | 16 Dec 19:20 | 6b191dd3302c271bd2ef2784 |
+| 18 | 17 Dec 08:30 | 6b191dd572860829f57432c6 |
+| 19 | 17 Dec 19:20 | 6b191dd672860829f57432e8 |
+| 20 | 18 Dec 08:30 | 6b191dd80a24f0a833218373 |
+Each on Instagram, Facebook and YouTube.
