@@ -303,9 +303,12 @@ case('20','FINALE · 20 case, 1 sabak',[['SEASON','#D62828'],['FINALE','#F5EBD7'
 
 # scene order per case:
 #   para0 = reveal of the previous case (scenes[3]); middle paras use scenes 0..2 (repeated as needed); then A/B, then teaser + end card
+import sys, os; sys.path.insert(0, 'tools'); from short import MGA as SHORT
 for idx, (n, e) in enumerate(sorted(C.items())):
     D = f'episodes/mga{n}'
-    import os; os.makedirs(D, exist_ok=True)
+    os.makedirs(D, exist_ok=True)
+    if n in SHORT:  # 25-35 s version
+        e = dict(e); e['paras'], so, e['nxt'] = SHORT[n]
     open(f'{D}/script.txt', 'w', encoding='utf-8').write('\n\n'.join(e['paras']) + '\n')
     card, cink, ink, acc, font, trans = TH[n]
     th = f"const TH={{bg:t=>{{{BG[n]}}},card:{js(card)},cardInk:{js(cink)},ink:{js(ink)},acc:{js(acc)},font:{js(font)}{',bsz:170' if font=='Bitter' else ''}}};"
@@ -316,6 +319,7 @@ for idx, (n, e) in enumerate(sorted(C.items())):
     mid = P - 3  # paras between reveal and A/B
     order = [sc(e['scenes'][3])] + [sc(e['scenes'][i % 3]) for i in range(mid)]
     if n == '20': order = [sc(e['scenes'][0]), sc(e['scenes'][1]), sc(e['scenes'][2]), sc(e['scenes'][3]), sc(e['scenes'][3])][:P-2]
+    if n in SHORT: order = [sc(e['scenes'][i]) for i in so]
     ab = e['ab']
     order.append(f"TH.bg(t);kAB(t,d,{{q:'Aap hote toh?',a:[{js(ab[0])},{js(ab[1])}],b:[{js(ab[2])},{js(ab[3])}],ca:{js(acc)},cb:'#2BD67B'}})")
     order.append(f"mNext(t,d,TH,{js(e['nxt'][0])},{js(e['nxt'][1])})")
@@ -332,7 +336,7 @@ for idx, (n, e) in enumerate(sorted(C.items())):
         segs.append(f" {{x:{js(chunks(p))},sh:{sh}}}")
     lines.append("window.SEGS=[\n" + ",\n".join(segs) + "];")
     open(f'{D}/ep.js', 'w', encoding='utf-8').write('\n'.join(lines) + '\n')
-    json.dump({'brand': 'mga', 'title': e['title'], 'caption': e['caption'], 'slot': SL[idx], 'scheduled': False,
+    json.dump({'brand': 'mga', 'title': e['title'], 'caption': e['caption'], 'slot': (json.load(open(f'{D}/meta.json')).get('slot') if os.path.exists(f'{D}/meta.json') else SL[idx]), 'scheduled': False,
                'scheduled_on': ['instagram', 'facebook'], 'youtube_pending': True},
               open(f'{D}/meta.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('wrote', len(C))

@@ -4,17 +4,13 @@ const TH={bg:t=>{c.fillStyle='#3E2C1C';c.fillRect(0,0,W,H);const r=rng(20);const
 window.COVER={l:[["SEASON", "#D62828"], ["FINALE", "#F5EBD7"], ["20 CASE · 1 SABAK", "#D62828", 110]],tag:"FINALE",bg:["#F5EBD7",'#000'],fn:()=>TH.bg(1)};
 function v20_0(t,d){mLines(t,d,TH,"20 CASE",["Crash: 2020, 2024, 2025", "Scam: 1992, 2001, 2009", "Trap: Telegram, screenshot"])}
 function v20_1(t,d){mBig(t,d,TH,"COMMON CHEEZ","DARR + LAALACH","jo phase, wo bhaage ya kood gaye","#D62828")}
-function v20_2(t,d){mLines(t,d,TH,"JO BACHE",["Emergency fund", "Chhota risk", "Dhairya"])}
-function v20_3(t,d){mBig(t,d,TH,"SABAK","JALDBAAZI","market dushman nahi, jaldbaazi hai","#fff")}
-function v20_4(t,d){mBig(t,d,TH,"SABAK","JALDBAAZI","market dushman nahi, jaldbaazi hai","#fff")}
-function v20_5(t,d){TH.bg(t);kAB(t,d,{q:'Aap hote toh?',a:["Duniya ke","BADE CRASH"],b:["India ke","AUR SCAM"],ca:"#FFB703",cb:'#2BD67B'})}
-function v20_6(t,d){mNext(t,d,TH,"FOLLOW","Nifty Graph · Season 2 jaldi")}v20_6.nochip=1;
+function v20_2(t,d){mBig(t,d,TH,"SABAK","JALDBAAZI","market dushman nahi, jaldbaazi hai","#fff")}
+function v20_3(t,d){TH.bg(t);kAB(t,d,{q:'Aap hote toh?',a:["Duniya ke","BADE CRASH"],b:["India ke","AUR SCAM"],ca:"#FFB703",cb:'#2BD67B'})}
+function v20_4(t,d){mNext(t,d,TH,"BHEJO →","Jisne abhi market shuru kiya")}v20_4.nochip=1;
 function v20_e(t){kEndMGA(t)}v20_e.nochip=1;
 window.SEGS=[
- {x:"Bees case.| Crash,| scam,| IPO,| Telegram,| screenshot.",sh:[[0,v20_0]]},
- {x:"Sabme ek cheez common thi.| Jo log phase,| wo ya toh darr mein bhaage,| ya laalach mein kood gaye.",sh:[[0,v20_1]]},
- {x:"Jo bache,| unke paas pehle se ek plan tha.| Emergency fund.| Chhota risk.| Aur dhairya.",sh:[[0,v20_2]]},
- {x:"Market aapka dushman nahi hai.| Aapki jaldbaazi hai.",sh:[[0,v20_3]]},
- {x:"Aur yaad rakho.| Ye education hai,| advice nahi.| Paisa lagane se pehle,| SEBI registered advisor se baat karo.",sh:[[0,v20_4]]},
- {x:"Season two mein kya chahiye?| A.| Duniya ke bade crash.| B.| India ke aur scam.",sh:[[0,v20_5]]},
- {x:"Comment karo.| Aur follow karo,| Nifty Graph.",sh:[[0,v20_6],[1.05,v20_e]]}];
+ {x:"Bees case.| Crash,| scam,| IPO,| Telegram.| Sabme ek hi cheez common thi.",sh:[[0,v20_0]]},
+ {x:"Jo phase,| wo ya toh darr mein bhaage,| ya laalach mein kood gaye.| Jo bache,| unke paas pehle se plan tha.",sh:[[0,v20_1]]},
+ {x:"Market aapka dushman nahi.| Aapki jaldbaazi hai.| Ye education hai,| advice nahi.",sh:[[0,v20_2]]},
+ {x:"Season two mein kya chahiye?| A.| Duniya ke bade crash.| B.| India ke aur scam.",sh:[[0,v20_3]]},
+ {x:"Comment karo.| Aur ye us dost ko bhejo,| jisne abhi market shuru kiya hai.",sh:[[0,v20_4],[1.05,v20_e]]}];

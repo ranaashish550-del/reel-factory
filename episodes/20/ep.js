@@ -16,13 +16,11 @@ function rg7(t,d){rgBg(t);px('TOD DIYE?',540,560,80,'#fff',seg(t,.05,.3));px('KO
 function rg8(t,d){rgBg(t);px('NO GUARANTEED',540,560,74,RD,seg(t,.05,.3));px('INCOME',540,660,74,RD,seg(t,.15,.3));px('PEHLE LEARNING',540,880,74,CY,seg(t,d*.45,.3));px('PHIR EARNING',540,1000,74,GN,seg(t,d*.6,.3))}
 function rg9(t,d){rgBg(t);px('COMMENT:',540,620,70,'#fff',seg(t,.05,.3));px('"DAY ONE"',540,780,120,YL,seg(t,.3,.3));px('dost ko tag karo',540,980,54,MG,seg(t,d*.5,.3))}
 function rg10(t){kEnd(t)}rg10.nochip=1;
+window.COVER={l:[["30 DIN", "#FF2BD6", 240], ["₹0", "#fff", 240], ["CHALLENGE", "#FF2BD6"]],tag:'EP 20',bg:['#120A2E','#000'],fn:()=>{rgBg(1)}};
 window.SEGS=[
  {x:'Tees din.| Zero rupaya.| Ek challenge.',sh:[[0,rg1]]},
- {x:'Hafta one.| Sirf ek currency pair.| Baaki sab bhool jao.',sh:[[0,rg2]]},
- {x:'Hafta two.| Ek strategy likho.| Sirf paanch line mein.',sh:[[0,rg3]]},
- {x:'Hafta three.| Demo par roz ek trade.| Stop loss ke saath.',sh:[[0,rg4]]},
- {x:'Hafta four.| Apni copy kholo.| Profit mat dekho.| Dekho, kitni baar| apna hi rule toda.',sh:[[0,rg5]]},
- {x:'Rules nahi tode?| Toh aap g:discipline seekh rahe ho.',sh:[[0,rg6]]},
- {x:'Tod diye?| Koi baat nahi.| Asli paisa nahi dooba.| Sirf sabak mila.',sh:[[0,rg7]]},
- {x:'Yaad rakhna,| koi strategy r:guaranteed r:income nahi deti.| Pehle learning,| phir earning.',sh:[[0,rg8]]},
- {x:'Comment mein likho,| Day One.| Aur us dost ko tag karo,| jo aapke saath karega.',sh:[[0,rg9],[1.05,rg10]]}];
+ {x:'Hafta one,| ek pair.| Hafta two,| paanch line ki strategy.| Hafta three,| roz ek demo trade.',sh:[[0,rg3]]},
+ {x:'Hafta four.| Copy kholo.| Dekho,| kitni baar apna hi rule toda.',sh:[[0,rg5]]},
+ {x:'Koi strategy r:guaranteed r:income nahi deti.| Pehle learning,| phir earning.',sh:[[0,rg8]]},
+ {x:'Comment mein Day One likho.| Aur us dost ko bhejo,| jo aapke saath karega.',sh:[[0,rg9],[1.05,rg10]]}];
+// short 25-35 s version, Dec 2026

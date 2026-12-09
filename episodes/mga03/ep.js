@@ -18,12 +18,13 @@ function sm5(t,d){smBg(t,t<.6?.4*(1-t/.6):0);c.save();for(let i=0;i<7;i++){const
 function sm6(t,d){smBg(t);kAB(t,d,{q:'Aap hote toh?',a:['Darr kar','NIKAL JAATE'],b:['Ruk kar','DEKHTE'],ca:sR,cb:sG})}
 function sm7(t,d){smBg(t);smBig('A ya B?',540,620,240,sO,out(seg(t,.05,.35)));kPill(540,760,640,110,'#fff','COMMENT KARO','#111',58,seg(t,.3,.3));const k=out(seg(t,d*.4,.4));if(k>0){c.save();c.globalAlpha=k;c.fillStyle='#16201B';rr(160,900,760,300,36);c.fill();c.strokeStyle=sO;c.lineWidth=6;rr(160,900,760,300,36);c.stroke();c.fillStyle=sM;c.font='900 40px "DM Sans"';c.textAlign='center';c.fillText('KAL KA JAWAB',540,980);c.fillStyle='#fff';c.font='900 58px "DM Sans"';c.fillText('5 din baad kya hua?',540,1080);c.restore()}}sm7.nochip=1;
 function sm8(t){kEndMGA(t)}sm8.nochip=1;
+const THX={bg:t=>{smBg(t)},card:'#0D1410',cardInk:'#fff',ink:'#fff',acc:sO,font:'Anton'};
+function zNext(t,d){mNext(t,d,THX,'BHEJO →',"Jo girte market mein ghabrata hai")}zNext.nochip=1;
+window.COVER={l:[["EK DIN", "#fff"], ["₹30 LAKH CR", "#FF8A1F", 190], ["SAAF", "#FF3B3B"]],tag:'CASE 03',bg:['#0D1410','#000'],fn:()=>{smBg(1)}};
 window.SEGS=[
- {x:'Kal ka twist.| Listing se pehle hi grey market mein,| premium g:ek g:sau g:tees rupaye se gir kar,| r:bees rupaye r:discount par aa gaya tha.| Signal pehle se tha.| Bahut kam logon ne dekha.',sh:[[0,sm1]]},
- {x:'Aaj ka case.| Chaar June, do hazaar chaubees.| Election results ka din.',sh:[[0,sm2]]},
- {x:'Ek din pehle,| market g:record par tha.| Teen saal ki sabse badi chhalaang.| Sab khush.',sh:[[0,sm3]]},
+ {x:'Ek din.| Lagbhag r:tees r:lakh r:crore rupaye saaf.| Investors ka paisa.',sh:[[0,sm5]]},
+ {x:'Chaar June,| do hazaar chaubees.| Election results ka din.| Ek din pehle,| market g:record par tha.',sh:[[0,sm3]]},
  {x:'Results aane lage,| aur market lagbhag| r:chhe r:percent gir gaya.',sh:[[0,sm4]]},
- {x:'Investors ke lagbhag| r:tees r:lakh r:crore rupaye,| ek din mein saaf.',sh:[[0,sm5]]},
  {x:'Aap hote toh?| A. Darr kar nikal jaate.| B. Ruk kar dekhte.',sh:[[0,sm6]]},
- {x:'Jawab kal.| Aur sach batao,| aap kya karte?',sh:[[0,sm7],[1.05,sm8]]}];
-// rebrand end card: Nifty Graph
+ {x:'Comment karo.| Aur us dost ko bhejo,| jo girte market mein ghabra jaata hai.',sh:[[0,zNext],[1.05,sm8]]}];
+// short 25-35 s version, Dec 2026

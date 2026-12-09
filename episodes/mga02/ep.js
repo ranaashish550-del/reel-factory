@@ -27,12 +27,13 @@ function y5(t,d){yBg(t,t>d*.4);const k=out(seg(t,.05,.35));c.save();c.globalAlph
 function y6(t,d){yBg(t);kAB(t,d,{q:'Aap hote toh?',a:['Turant','BECH DETE'],b:['Pakad kar','BAITHE RAHO'],ca:yR,cb:yG})}
 function y7(t,d){yBg(t);yConf(t,7,30,[yY,yP]);yBig('A ya B?',540,620,240,yY,out(seg(t,.05,.35)));kPill(540,760,640,110,'#fff','COMMENT KARO','#111',58,seg(t,.3,.3));const k=out(seg(t,d*.4,.4));if(k>0){c.save();c.globalAlpha=k;c.fillStyle='#1C0F33';rr(160,900,760,300,36);c.fill();c.strokeStyle=yP;c.lineWidth=6;rr(160,900,760,300,36);c.stroke();c.fillStyle=yM;c.font='900 40px "DM Sans"';c.textAlign='center';c.fillText('KAL KA TWIST',540,980);c.fillStyle='#fff';c.font='900 58px "DM Sans"';c.fillText('Signal pehle se tha...',540,1080);c.restore()}}y7.nochip=1;
 function y8(t){kEndMGA(t)}y8.nochip=1;
+const THX={bg:t=>{yBg(t)},card:'#120A1E',cardInk:'#fff',ink:'#fff',acc:yY,font:'Anton'};
+function zNext(t,d){mNext(t,d,THX,'BHEJO →',"Jo har IPO mein apply karta hai")}zNext.nochip=1;
+window.COVER={l:[["₹2,150", "#FFC21A", 230], ["PEHLE DIN", "#fff"], ["−27%", "#FF3B3B", 200]],tag:'CASE 02',bg:['#120A1E','#000'],fn:()=>{yBg(1)}};
 window.SEGS=[
- {x:'Kal ka jawab.| Jo ghabra kar bech gaye,| wo r:sabse r:neeche bech gaye.| Kuch hi mahino mein,| market g:wapas upar chadhne laga.',sh:[[0,y1]]},
- {x:'Ab aaj ka case.| November, do hazaar ikkees.| India ka sabse bada IPO aa raha hai.| Paytm.',sh:[[0,y2]]},
- {x:'Price,| ek share,| do hazaar ek sau pachaas rupaye.| Har jagah charcha.',sh:[[0,y3]]},
- {x:'Listing wala din.| Share khula,| aur girta hi gaya.| Din khatam hone tak,| r:satais r:percent neeche.',sh:[[0,y4]]},
- {x:'Aapko share allot hua tha.| Pehle hi din,| r:satais r:percent ka loss.',sh:[[0,y5]]},
+ {x:'Do hazaar ek sau pachaas ka share.| Pehle hi din,| r:satais r:percent ka loss.',sh:[[0,y5]]},
+ {x:'November,| do hazaar ikkees.| India ka sabse bada IPO.| Paytm.| Har jagah charcha.',sh:[[0,y2]]},
+ {x:'Listing wala din.| Share khula,| aur girta hi gaya.| Din khatam hone tak,| lagbhag r:satais r:percent neeche.',sh:[[0,y4]]},
  {x:'Aap hote toh?| A. Turant bech dete.| B. Pakad kar baithe rehte.',sh:[[0,y6]]},
- {x:'Comment karo.| Kal ka twist| sunkar chaunk jaoge.',sh:[[0,y7],[1.05,y8]]}];
-// rebrand end card: Nifty Graph
+ {x:'Comment karo.| Aur us dost ko bhejo,| jo har IPO mein apply karta hai.',sh:[[0,zNext],[1.05,y8]]}];
+// short 25-35 s version, Dec 2026

@@ -14,12 +14,11 @@ function hb6(t,d){hbCity(t);kHead([['Live mein alag ho sakte hain','#fff',72]],t
 function hb7(t,d){c.fillStyle='#0B1530';c.fillRect(0,0,W,H);kHead([['Toh kya karein?','#fff',110]],t,300);const k=seg(t,.3,.35);kCard(540,700,820,230,'#141C3A','#55607F',[['DEMO BALANCE','#8E9AC0',44,-55],['1 CRORE','#fff',100,30]],k);if(t>d*.4){c.save();c.globalAlpha=out(seg(t,d*.4,.2));kX(540,700,140,RD,22);c.restore()}kCard(540,1030,820,230,'#0E2A1E',MT,[['Utna hi jitna','#B9FFE5',48,-50],['ASLI MEIN HOGA',MT,72,30]],seg(t,d*.55,.35))}
 function hb8(t){c.fillStyle='#120E2A';c.fillRect(0,0,W,H);kHead([['Sach batao:','#fff',100],['demo mein jeete,',MT,100],['live mein haare?',RD,100]],t,420);kPill(540,1180,560,120,YL,'Comment karo','#2A1E00',58,seg(t,.5,.4))}
 function hb9(t){kEnd(t)}hb9.nochip=1;
+window.COVER={l:[["DEMO: HERO", "#7CF2C8"], ["LIVE: ZERO", "#FF5A5A"], ["KYUN?", "#fff", 210]],tag:'EP 13',bg:['#0B1530','#000'],fn:()=>{hbCity(1)}};
 window.SEGS=[
- {x:'g:Demo mein g:hero.| r:Live mein r:zero.| Aisa kyun hota hai?',sh:[[0,hb1]]},
- {x:'Zameen par rakhi| ek patli lakdi par chalna.| Easy hai na?',sh:[[0,hb2]]},
- {x:'Ab wahi lakdi,| do buildings ke beech rakh do.| Lakdi same.| Pair same.| Par ab r:darr lagega.',sh:[[0,hb3]]},
- {x:'Demo zameen hai.| Live, wo building hai.',sh:[[0,hb4]]},
- {x:'Paisa asli hote hi,| dimaag badal jaata hai.| Profit dikha, toh jaldi band.| Loss dikha,| toh pakad ke baith gaye.',sh:[[0,hb5]]},
- {x:'Aur live mein| spread aur slippage| bhi alag ho sakte hain.',sh:[[0,hb6]]},
- {x:'Toh kya karein?| Demo mein utna hi paisa rakho,| jitna asli mein hoga.| Ek crore ke demo se| kuch nahi seekhoge.',sh:[[0,hb7]]},
- {x:'Sach batao comment mein.| Demo mein jeete,| aur live mein haare?',sh:[[0,hb8],[1.05,hb9]]}];
+ {x:'g:Demo mein g:hero.| r:Live mein r:zero.| Kyun?',sh:[[0,hb1]]},
+ {x:'Zameen par lakdi par chalna easy.| Wahi lakdi,| do buildings ke beech?| r:Darr lagega.',sh:[[0,hb3]]},
+ {x:'Demo zameen hai.| Live, building.| Paisa asli hote hi,| dimaag badal jaata hai.',sh:[[0,hb4]]},
+ {x:'Toh demo mein utna hi paisa rakho,| jitna asli mein hoga.',sh:[[0,hb7]]},
+ {x:'Ye us dost ko bhejo,| jo demo mein hero hai.| Aur sach batao,| aapke saath hua?',sh:[[0,hb8],[1.05,hb9]]}];
+// short 25-35 s version, Dec 2026

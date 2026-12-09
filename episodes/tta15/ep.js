@@ -3,22 +3,16 @@ window.WIPEC=["#1E1E1E","#FFD60A"];window.CHIP="JOB 15 · Reel ad";window.TRANS=
 const TH={bg:t=>{c.fillStyle='#111';c.fillRect(0,0,W,H);for(let i=0;i<12;i++){c.fillStyle=i%2?'#FFD60A':'#111';c.beginPath();c.moveTo(i*100-40,0);c.lineTo(i*100+60,0);c.lineTo(i*100+10,110);c.lineTo(i*100-90,110);c.closePath();c.fill()}c.fillStyle='rgba(255,214,10,.12)';for(let i=0;i<6;i++){c.fillRect(0,H-160,W,8);c.fillRect(40+i*180,H-150,90,130)}},card:"#1E1E1E",cardInk:"#FFD60A",ink:"#fff",acc:"#FFD60A",font:"Anton"};
 window.COVER={l:[["15 SEC", "#FFD60A"], ["REEL AD", "#fff"], ["BINA CAMERA?", "#FFD60A", 110]],tag:"JOB 15",bg:["#1E1E1E",'#000'],fn:()=>TH.bg(0)};
 function u15_0(t,d){tHook(t,d,TH,["REEL AD", "15 SECOND"],"Bina camera, bina editor")}
-function u15_1(t,d){tHook(t,d,TH,["4 SHOTS", "SAMPLE DUKAAN"],"Reel ka script")}
-function u15_2(t,d){tPrompt(t,d,TH,"AI KO MERA PROMPT",["4 shots", "Kya dikhe", "Screen par text"])}
-function u15_3(t,d){tAnswer(t,d,TH,"AI ka shot 1 (Gemini)","Extreme close-up in slow motion: warm, fragrant saffron-infused sugar syrup being gently poured over a freshly fried, steaming brown Gulab Jamun.\nOn-Screen Text: Made fresh every morning.",44)}
-function u15_4(t,d){tList(t,d,TH,[["4 shot, saaf script"], ["Screen text tayaar"], ["Video khud banana", false]])}
-function u15_5(t,d){tTwist(t,d,TH,"SCRIPT HAI, VIDEO NAHI","Shoot aur edit aapka kaam.",'#FF4B4B')}
-function u15_6(t,d){tVerdict(t,d,TH,true,7,"Director achha, cameraman nahi")}
-function u15_7(t,d){tTools(t,d,TH,["CapCut", "Canva", "InShot"])}
-function u15_8(t,d){tNext(t,d,TH,"😡","Saal ka sabse gussa customer")}u15_8.nochip=1;
+function u15_1(t,d){tAnswer(t,d,TH,"AI ka shot 1 (Gemini)","Extreme close-up in slow motion: warm, fragrant saffron-infused sugar syrup being gently poured over a freshly fried, steaming brown Gulab Jamun.\nOn-Screen Text: Made fresh every morning.",44)}
+function u15_2(t,d){tTwist(t,d,TH,"SCRIPT HAI, VIDEO NAHI","Shoot aur edit aapka kaam.",'#FF4B4B')}
+function u15_3(t,d){tVerdict(t,d,TH,true,7,"Director achha, cameraman nahi")}
+function u15_4(t,d){tTools(t,d,TH,["CapCut", "Canva", "InShot"])}
+function u15_5(t,d){kSend(t,d,TH,"Jo dukaan ka ad banana chahta hai")}u15_5.nochip=1;
 function u15_e(t){kEndTTA(t)}u15_e.nochip=1;
 window.SEGS=[
- {x:"Na camera,| na editor.| Kya AI pandrah second ka reel ad bana dega?",sh:[[0,u15_0]]},
- {x:"Sample mithai ki dukaan.| Chaar shot ka reel.",sh:[[0,u15_1]]},
- {x:"Maine AI se kaha.| Har shot mein kya dikhe,| aur screen par kya likha ho.",sh:[[0,u15_2]]},
- {x:"Shot ek.| Garam gulab jamun par chashni.| Likha,| Made fresh every morning.",sh:[[0,u15_3]]},
- {x:"Shot do,| counter.| Shot teen,| mithai ka soft bite.| Shot chaar,| dukaan ka board.| Poora script tayaar.",sh:[[0,u15_4]]},
- {x:"Par twist.| Script mila,| video nahi.| Shoot aur edit aapko hi karna padega.",sh:[[0,u15_5]]},
- {x:"Faisla.| Hired.| Das mein se saat.| Director achha,| cameraman nahi.",sh:[[0,u15_6]]},
- {x:"Is kaam ke tools.| CapCut,| Canva,| aur InShot.",sh:[[0,u15_7]]},
- {x:"Agla kaam.| Saal ka sabse gussa wala customer.| AI shaant reh payega?",sh:[[0,u15_8],[1.05,u15_e]]}];
+ {x:"Na camera,| na editor.| AI pandrah second ka reel ad banayega?",sh:[[0,u15_0]]},
+ {x:"Shot ek.| Garam gulab jamun par chashni.| Phir counter,| soft bite,| aur dukaan ka board.| Script tayaar.",sh:[[0,u15_1]]},
+ {x:"Par script mila,| video nahi.| Shoot aur edit aapka kaam.",sh:[[0,u15_2]]},
+ {x:"Faisla.| Hired.| Das mein se saat.",sh:[[0,u15_3]]},
+ {x:"Tools.| CapCut,| Canva,| aur InShot.",sh:[[0,u15_4]]},
+ {x:"Ye us dost ko bhejo,| jo apni dukaan ka ad banana chahta hai.",sh:[[0,u15_5],[1.05,u15_e]]}];

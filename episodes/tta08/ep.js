@@ -3,22 +3,16 @@ window.WIPEC=["#fff","#FFD60A"];window.CHIP="JOB 08 · Tamil customer";window.TR
 const TH={bg:t=>{const g=c.createLinearGradient(0,0,W,H);g.addColorStop(0,'#3A0CA3');g.addColorStop(1,'#7209B7');c.fillStyle=g;c.fillRect(0,0,W,H);c.fillStyle='rgba(255,255,255,.08)';c.font='220px "DM Sans"';c.textAlign='center';c.fillText('அ',240+Math.sin(t)*20,500);c.fillText('अ',840+Math.cos(t)*20,1700);c.fillText('A',820,600)},card:"#fff",cardInk:"#240046",ink:"#fff",acc:"#FFD60A",font:"Anton"};
 window.COVER={l:[["TAMIL", "#FFD60A"], ["CUSTOMER", "#fff"], ["AAPKO SIRF HINDI", "#FFD60A", 100]],tag:"JOB 08",bg:["#fff",'#000'],fn:()=>TH.bg(0)};
 function u08_0(t,d){tHook(t,d,TH,["TAMIL", "vs HINDI"],"AI poori baat sambhal lega?")}
-function u08_1(t,d){tHook(t,d,TH,["SAMPLE", "SUGAR-FREE?"],"Customer ka Tamil message")}
-function u08_2(t,d){tPrompt(t,d,TH,"AI KO MERA PROMPT",["1. Matlab samjhao", "2. Tamil mein reply", "3. Reply ka matlab"])}
-function u08_3(t,d){tAnswer(t,d,TH,"AI ka Tamil reply (Gemini)","ஆம், எங்களிடம் சர்க்கரை இல்லாத சுவையான காஜு கத்லி (Sugar-free Kaju Katli) இருப்பு உள்ளது. இதன் விலை ஒரு கிலோவிற்கு ரூ. 1,200 ஆகும்.",44)}
-function u08_4(t,d){tList(t,d,TH,[["Matlab sahi samjha"], ["Tamil mein reply"], ["Price aur time poocha"]])}
-function u08_5(t,d){tTwist(t,d,TH,"AAP BATAO","Humein Tamil nahi aati. Ye reply sahi hai ya nahi, hum check nahi kar paaye.","#FFD60A")}
-function u08_6(t,d){TH.bg(t);c.save();c.textAlign='center';c.fillStyle=TH.acc;c.font='170px Anton';c.fillText('PENDING',540,800);c.fillStyle=TH.ink;c.font='900 54px "DM Sans"';c.fillText('Comment: PASS ya FAIL?',540,920);c.restore()}
-function u08_7(t,d){tTools(t,d,TH,["Google Translate", "Microsoft Translator", "Gemini"])}
-function u08_8(t,d){tNext(t,d,TH,"₹10,000","Sales sheet mein gayab")}u08_8.nochip=1;
+function u08_1(t,d){tAnswer(t,d,TH,"AI ka Tamil reply (Gemini)","ஆம், எங்களிடம் சர்க்கரை இல்லாத சுவையான காஜு கத்லி (Sugar-free Kaju Katli) இருப்பு உள்ளது. இதன் விலை ஒரு கிலோவிற்கு ரூ. 1,200 ஆகும்.",44)}
+function u08_2(t,d){tTwist(t,d,TH,"AAP BATAO","Humein Tamil nahi aati. Ye reply sahi hai ya nahi, hum check nahi kar paaye.","#FFD60A")}
+function u08_3(t,d){TH.bg(t);c.save();c.textAlign='center';c.fillStyle=TH.acc;c.font='170px Anton';c.fillText('PENDING',540,800);c.fillStyle=TH.ink;c.font='900 54px "DM Sans"';c.fillText('Comment: PASS ya FAIL?',540,920);c.restore()}
+function u08_4(t,d){tTools(t,d,TH,["Google Translate", "Microsoft Translator", "Gemini"])}
+function u08_5(t,d){kSend(t,d,TH,"Apne Tamil dost ko")}u08_5.nochip=1;
 function u08_e(t){kEndTTA(t)}u08_e.nochip=1;
 window.SEGS=[
- {x:"Customer ne Tamil mein message kiya.| Aapko sirf Hindi aati hai.| Kya AI poori baat sambhal lega?",sh:[[0,u08_0]]},
- {x:"Sample message.| Kya aapke paas sugar free mithai hai?| Kal do kilo chahiye.",sh:[[0,u08_1]]},
- {x:"Maine AI se kaha.| Pehle samjhao,| phir Tamil mein jawab do,| aur uska matlab batao.",sh:[[0,u08_2]]},
- {x:"AI ne translate kiya.| Kya aapke paas sugar free mithai hai?| Kal do kilo chahiye.| Bilkul sahi samjha.",sh:[[0,u08_3]]},
- {x:"Phir Tamil mein reply likha.| Haan,| sugar free kaju katli hai,| baarah sau rupaye kilo.| Delivery ka time batao.",sh:[[0,u08_4]]},
- {x:"Par ek sach.| Mujhe Tamil nahi aati.| Isliye ye jawab sahi hai ya nahi,| hum check nahi kar paaye.",sh:[[0,u08_5]]},
- {x:"Faisla abhi pending.| Aap batao.| Agar aapko Tamil aati hai,| comment mein likho,| AI pass ya fail?",sh:[[0,u08_6]]},
- {x:"Is kaam ke tools.| Google Translate,| Microsoft Translator,| aur Gemini.",sh:[[0,u08_7]]},
- {x:"Agla kaam.| Teen mahine ki sales sheet mein dus hazaar gayab.| AI dhoondega?",sh:[[0,u08_8],[1.05,u08_e]]}];
+ {x:"Customer ne Tamil mein message kiya.| Aapko sirf Hindi aati hai.| Ab kya?",sh:[[0,u08_0]]},
+ {x:"AI ne matlab samjha.| Sugar free mithai chahiye,| kal do kilo.| Phir Tamil mein reply likha.",sh:[[0,u08_1]]},
+ {x:"Par sach.| Humein Tamil nahi aati.| Reply sahi hai ya nahi,| hum check nahi kar paaye.",sh:[[0,u08_2]]},
+ {x:"Faisla pending.| Tamil aati hai?| Comment mein likho,| pass ya fail.",sh:[[0,u08_3]]},
+ {x:"Tools.| Google Translate,| Microsoft Translator,| aur Gemini.",sh:[[0,u08_4]]},
+ {x:"Ye apne Tamil dost ko bhejo.| Wahi batayega.",sh:[[0,u08_5],[1.05,u08_e]]}];

@@ -3,22 +3,16 @@ window.WIPEC=["#1C2130","#FFB703"];window.CHIP="JOB 11 · Poora din";window.TRAN
 const TH={bg:t=>{c.fillStyle='#10131A';c.fillRect(0,0,W,H);c.save();c.translate(540,960);c.strokeStyle='rgba(255,255,255,.08)';c.lineWidth=14;c.beginPath();c.arc(0,0,620,0,7);c.stroke();for(let i=0;i<12;i++){c.save();c.rotate(i*Math.PI/6);c.fillStyle='rgba(255,255,255,.12)';c.fillRect(-6,-600,12,60);c.restore()}c.rotate(t*1.5);c.fillStyle='rgba(255,183,3,.25)';c.fillRect(-8,-520,16,520);c.restore()},card:"#1C2130",cardInk:"#fff",ink:"#fff",acc:"#FFB703",font:"Anton"};
 window.COVER={l:[["STAFF", "#FFB703"], ["CHHUTTI PAR", "#fff"], ["AI SAMBHALEGA?", "#FFB703", 110]],tag:"JOB 11",bg:["#1C2130",'#000'],fn:()=>TH.bg(0)};
 function u11_0(t,d){tHook(t,d,TH,["9 AM → 9 PM", "AKELE"],"Staff chhutti par")}
-function u11_1(t,d){tHook(t,d,TH,["SAMPLE", "4 PM DELIVERY"],"Poora din, ek plan")}
-function u11_2(t,d){tPrompt(t,d,TH,"AI KO MERA PROMPT",["Time wise plan", "Stock, Instagram", "Orders, delivery", "Cash closing"])}
-function u11_3(t,d){tAnswer(t,d,TH,"AI ka plan (Gemini)","09:00 AM – 10:00 AM: Open shop, morning sweep/puja, counter setup, and full stock check of fresh sweets.\n10:00 AM – 11:00 AM: Arrange display trays, click fresh batch photos, and publish the daily Instagram post/reel.",40)}
-function u11_4(t,d){tList(t,d,TH,[["Time wise saaf plan"], ["Delivery ka dhyaan"], ["Kaam khud nahi karega", false]])}
-function u11_5(t,d){tTwist(t,d,TH,"MANAGER, STAFF NAHI","Plan AI ka. Dukaan kholna, pack karna: aapka.",'#FF4B4B')}
-function u11_6(t,d){tVerdict(t,d,TH,true,8,"Plan achha, haath aapke")}
-function u11_7(t,d){tTools(t,d,TH,["Google Calendar", "Notion", "WhatsApp Business"])}
-function u11_8(t,d){tNext(t,d,TH,"₹?","Naye dabbe ka daam")}u11_8.nochip=1;
+function u11_1(t,d){tAnswer(t,d,TH,"AI ka plan (Gemini)","09:00 AM – 10:00 AM: Open shop, morning sweep/puja, counter setup, and full stock check of fresh sweets.\n10:00 AM – 11:00 AM: Arrange display trays, click fresh batch photos, and publish the daily Instagram post/reel.",40)}
+function u11_2(t,d){tTwist(t,d,TH,"MANAGER, STAFF NAHI","Plan AI ka. Dukaan kholna, pack karna: aapka.",'#FF4B4B')}
+function u11_3(t,d){tVerdict(t,d,TH,true,8,"Plan achha, haath aapke")}
+function u11_4(t,d){tTools(t,d,TH,["Google Calendar", "Notion", "WhatsApp Business"])}
+function u11_5(t,d){kSend(t,d,TH,"Jo akele dukaan chalata hai")}u11_5.nochip=1;
 function u11_e(t){kEndTTA(t)}u11_e.nochip=1;
 window.SEGS=[
- {x:"Aapka akela staff aaj chhutti par hai.| Kya AI poora din sambhal lega?",sh:[[0,u11_0]]},
- {x:"Sample dukaan.| Subah nau se raat nau.| Chaar baje ek delivery.",sh:[[0,u11_1]]},
- {x:"Maine AI se kaha.| Time ke hisaab se plan do.| Kholna,| stock,| Instagram,| orders,| delivery,| hisaab.",sh:[[0,u11_2]]},
- {x:"AI ne plan diya.| Nau baje dukaan kholo,| safai,| puja,| stock check.| Das baje fresh photo aur Instagram post.",sh:[[0,u11_3]]},
- {x:"Do se paune chaar delivery pack.| Chaar baje dispatch.| Shaam ko rush.| Plan ekdum saaf.",sh:[[0,u11_4]]},
- {x:"Par twist.| Plan AI ne diya,| par dukaan khud nahi kholega.| Kaam aapko hi karna padega.",sh:[[0,u11_5]]},
- {x:"Faisla.| Hired.| Das mein se aath.| Manager achha hai,| staff nahi.",sh:[[0,u11_6]]},
- {x:"Is kaam ke tools.| Google Calendar,| Notion,| aur WhatsApp Business.",sh:[[0,u11_7]]},
- {x:"Agla kaam.| Naye dabbe ka daam kya rakhein?| AI se do baar poocha.",sh:[[0,u11_8],[1.05,u11_e]]}];
+ {x:"Akela staff chhutti par.| Subah nau se raat nau.| AI poora din sambhalega?",sh:[[0,u11_0]]},
+ {x:"AI ne plan diya.| Nau baje dukaan kholo,| das baje Instagram post,| chaar baje delivery dispatch.",sh:[[0,u11_1]]},
+ {x:"Plan ekdum saaf.| Par dukaan AI nahi kholega.| Kaam aapko hi karna hai.",sh:[[0,u11_2]]},
+ {x:"Faisla.| Hired.| Das mein se aath.",sh:[[0,u11_3]]},
+ {x:"Tools.| Google Calendar,| Notion,| aur WhatsApp Business.",sh:[[0,u11_4]]},
+ {x:"Ye us dost ko bhejo,| jo akele dukaan chalata hai.",sh:[[0,u11_5],[1.05,u11_e]]}];

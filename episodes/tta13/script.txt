@@ -1,17 +1,11 @@
-Customer bolta hai order aaya hi nahi. Delivery app bolta hai delivered, photo ke saath. Ab kya?
+App bolta hai delivered. Customer bolta hai aaya hi nahi. Kaun sahi?
 
-Sample case. Kisi par ilzaam lagaye bina sach dhoondhna hai.
+AI ka reply. Asuvidha ke liye sorry. Kya packet security guard ya darwaze ke paas toh nahi?
 
-Maine AI se kaha. Shaant reply. Customer ko jhootha mat bolo. Ek cheez check karne ko kaho.
-
-AI ne likha. Asuvidha ke liye sorry. Kya aap check kar sakte hain, packet security guard ya darwaze ke paas toh nahi?
-
-Aur saath mein bola, hum rider se bhi verify kar rahe hain. Na ilzaam, na bahana.
-
-Ek hi cheez check karwayi, aur customer ko laga dukaan unke saath hai.
+Na ilzaam, na bahana. Customer ko laga dukaan unke saath hai.
 
 Faisla. Hired. Das mein se nau.
 
-Is kaam ke tools. Shiprocket, WhatsApp Business, aur Gemini.
+Tools. Shiprocket, WhatsApp Business, aur Gemini.
 
-Agla kaam. Paanch sau dabbon ka shaadi order. Ek email se jeetna hai.
+Ye us dost ko bhejo, jo online delivery karta hai.

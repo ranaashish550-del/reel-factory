@@ -3,22 +3,16 @@ window.WIPEC=["#1B263B","#2BD67B"];window.CHIP="JOB 19 · Paisa test";window.TRA
 const TH={bg:t=>{c.fillStyle='#0D1B2A';c.fillRect(0,0,W,H);c.save();c.translate(820,1600);c.rotate(t*.3);const v=[140,60,35,22,18,12,33],cs=['#E63946','#F4A261','#2A9D8F','#E9C46A','#8D99AE','#457B9D','#2BD67B'];let a=0;v.forEach((x,i)=>{const b=a+x/320*Math.PI*2;c.fillStyle=cs[i];c.globalAlpha=.25;c.beginPath();c.moveTo(0,0);c.arc(0,0,420,a,b);c.closePath();c.fill();a=b});c.restore()},card:"#1B263B",cardInk:"#fff",ink:"#fff",acc:"#2BD67B",font:"Anton"};
 window.COVER={l:[["MONEY", "#2BD67B"], ["TEST", "#fff"], ["AI PE BHAROSA?", "#2BD67B", 110]],tag:"JOB 19",bg:["#1B263B",'#000'],fn:()=>TH.bg(0)};
 function u19_0(t,d){tHook(t,d,TH,["PAISA", "AI KE HAATH?"],"Sabse bada sawaal")}
-function u19_1(t,d){tHook(t,d,TH,["₹3,20,000", "MAHINE KI SALES"],"6 kharche")}
-function u19_2(t,d){tPrompt(t,d,TH,"AI KO MERA PROMPT",["Budget table", "Profit", "2 kharche kam karo"])}
-function u19_3(t,d){tAnswer(t,d,TH,"AI ka hisaab (Gemini)","Total Expenses: 2,87,000\nNet Profit: ₹33,000\nProfit Margin: ~10.3%\nEasiest to cut: Packaging, Delivery App Fees",52)}
-function u19_4(t,d){tList(t,d,TH,[["Total sahi"], ["Profit sahi"], ["Maine calculator se check kiya"]])}
-function u19_5(t,d){tTwist(t,d,TH,"SAB SAHI","Har number sahi. Phir bhi hamesha khud check karo.","#2BD67B")}
-function u19_6(t,d){tVerdict(t,d,TH,true,9,"Hisaab sahi, check aapka")}
-function u19_7(t,d){tTools(t,d,TH,["Khatabook", "Google Sheets", "Zoho Books"])}
-function u19_8(t,d){tNext(t,d,TH,"🏆","Employee of the Season")}u19_8.nochip=1;
+function u19_1(t,d){tAnswer(t,d,TH,"AI ka hisaab (Gemini)","Total Expenses: 2,87,000\nNet Profit: ₹33,000\nProfit Margin: ~10.3%\nEasiest to cut: Packaging, Delivery App Fees",52)}
+function u19_2(t,d){tTwist(t,d,TH,"SAB SAHI","Har number sahi. Phir bhi hamesha khud check karo.","#2BD67B")}
+function u19_3(t,d){tVerdict(t,d,TH,true,9,"Hisaab sahi, check aapka")}
+function u19_4(t,d){tTools(t,d,TH,["Khatabook", "Google Sheets", "Zoho Books"])}
+function u19_5(t,d){kSend(t,d,TH,"Jo hisaab andaaze se lagata hai")}u19_5.nochip=1;
 function u19_e(t){kEndTTA(t)}u19_e.nochip=1;
 window.SEGS=[
- {x:"Sabse bada sawaal.| Kya AI dukaan ka paisa samajhta hai?",sh:[[0,u19_0]]},
- {x:"Sample dukaan.| Mahine ki sales,| teen lakh bees hazaar.| Chhe kharche.",sh:[[0,u19_1]]},
- {x:"Maine AI se kaha.| Budget table banao,| profit batao,| aur do sabse aasaan kharche batao jo kam ho sakein.",sh:[[0,u19_2]]},
- {x:"AI ne bataya.| Total kharcha,| do lakh sattasi hazaar.| Profit,| taintees hazaar.| Margin,| lagbhag das percent.",sh:[[0,u19_3]]},
- {x:"Maine calculator se check kiya.| Har number sahi.| Aur kam karne ke liye,| packaging aur delivery app fees.",sh:[[0,u19_4]]},
- {x:"Is baar koi galti nahi.| Par yaad rakhna,| AI ka hisaab hamesha khud check karna.",sh:[[0,u19_5]]},
- {x:"Faisla.| Hired.| Das mein se nau.",sh:[[0,u19_6]]},
- {x:"Is kaam ke tools.| Khatabook,| Google Sheets,| aur Zoho Books.",sh:[[0,u19_7]]},
- {x:"Agla episode.| Season finale.| Employee of the Season kaun?",sh:[[0,u19_8],[1.05,u19_e]]}];
+ {x:"Teen lakh bees hazaar ki sales.| Kya AI dukaan ka profit sahi nikalega?",sh:[[0,u19_0]]},
+ {x:"AI ne bataya.| Kharcha do lakh sattasi hazaar.| Profit taintees hazaar.| Margin lagbhag das percent.",sh:[[0,u19_1]]},
+ {x:"Humne calculator se check kiya.| Har number sahi.| Phir bhi hisaab hamesha khud check karo.",sh:[[0,u19_2]]},
+ {x:"Faisla.| Hired.| Das mein se nau.",sh:[[0,u19_3]]},
+ {x:"Tools.| Khatabook,| Google Sheets,| aur Zoho Books.",sh:[[0,u19_4]]},
+ {x:"Ye us dost ko bhejo,| jo profit ka hisaab andaaze se lagata hai.",sh:[[0,u19_5],[1.05,u19_e]]}];

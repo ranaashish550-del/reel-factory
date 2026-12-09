@@ -13,12 +13,11 @@ function nb6(t,d){nbPage();hand('Nayi strategy? Nahi.',540,420,76,INK,seg(t,.05,
 function nb7(t,d){nbPage();hand('Jo likhta hai,',540,620,90,PEN,seg(t,.1,.4),'center');hand('wo seekhta hai.',540,760,90,PEN,seg(t,.5,.4),'center');hand('Jo nahi likhta,',540,1000,80,RP,seg(t,d*.5,.4),'center');hand('wahi galti dobara.',540,1130,80,RP,seg(t,d*.65,.4),'center')}
 function nb8(t){nbPage();hand('Aaj se shuru?',540,700,96,INK,seg(t,.1,.4),'center');hand('Comment: "copy"',540,900,90,RP,seg(t,.5,.4),'center');circ(540,870,380,100,seg(t,.9,.4))}
 function nb9(t){kEnd(t)}nb9.nochip=1;
+window.COVER={l:[["₹20 KI COPY", "#fff"], ["> COURSE", "#FFD23F", 230], ["KAISE?", "#fff"]],tag:'EP 19',bg:['#FBF6E9','#000'],fn:()=>{nbPage();c.fillStyle='rgba(20,10,5,.55)';c.fillRect(0,0,W,H)}};
 window.SEGS=[
- {x:'Bees rupaye ki ye cheez,| hazaaron ke course se| zyada sikha sakti hai.',sh:[[0,nb1]]},
- {x:'g:Ek g:copy.',sh:[[0,nb2]]},
- {x:'Har trade ke baad,| chaar cheez likho.| Kya liya?| Kyun liya?| Kya hua?| Aur kaisa feel ho raha tha?',sh:[[0,nb3]]},
- {x:'Aakhri wali| r:sabse r:important hai.',sh:[[0,nb4]]},
- {x:'Tees trade baad, panne palto.| Shayad dikhe,| ki aadhe loss| raat gyaarah baje ke baad hue.| Ya har bada loss,| gusse mein hua.',sh:[[0,nb5]]},
- {x:'Ab aapko nayi strategy nahi chahiye.| Bas ek rule chahiye.| Raat gyaarah ke baad,| r:phone r:band.',sh:[[0,nb6]]},
- {x:'Jo likhta hai, wo seekhta hai.| Jo nahi likhta,| wo wahi galti dobara kharidta hai.',sh:[[0,nb7]]},
- {x:'Comment mein copy likho,| agar aaj se shuru kar rahe ho.',sh:[[0,nb8],[1.05,nb9]]}];
+ {x:'Bees rupaye ki ek copy,| hazaaron ke course se| zyada sikha sakti hai.',sh:[[0,nb1]]},
+ {x:'Har trade ke baad likho.| Kya liya?| Kyun?| Kya hua?| Aur kaisa feel hua?',sh:[[0,nb3]]},
+ {x:'Tees trade baad panne palto.| Shayad dikhe,| aadhe loss| raat gyaarah ke baad hue.',sh:[[0,nb5]]},
+ {x:'Rule.| Raat gyaarah ke baad,| r:phone r:band.',sh:[[0,nb6]]},
+ {x:'Comment mein copy likho.| Aur us dost ko bhejo,| jo raat bhar trade karta hai.',sh:[[0,nb8],[1.05,nb9]]}];
+// short 25-35 s version, Dec 2026

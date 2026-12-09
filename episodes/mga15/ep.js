@@ -2,17 +2,15 @@
 window.WIPEC=["#3A3A3A","#FF5DA2"];window.CHIP="CASE 15 · Screenshot ka sach";window.TRANS=["glitch", "left", "flash"];window.TSEED=13;
 const TH={bg:t=>{c.fillStyle='#2B2B2B';c.fillRect(0,0,W,H);for(let i=0;i<4;i++){c.fillStyle=`rgba(255,255,255,${.04+i*.02})`;rr(60+i*30,1450+i*40,600,90,10);c.fill();c.fillStyle='rgba(255,255,255,.3)';c.font='800 28px "DM Sans"';c.textAlign='left';c.fillText(['Layer: Profit +500%','Layer: Fake balance','Layer: Blur','Background'][i],90+i*30,1505+i*40)}},card:"#3A3A3A",cardInk:"#fff",ink:"#fff",acc:"#FF5DA2",font:"Anton"};
 window.COVER={l:[["₹1 LAKH", "#fff"], ["→ ₹1 CRORE?", "#FF5DA2", 170]],tag:"CASE 15",bg:["#3A3A3A",'#000'],fn:()=>TH.bg(1)};
-function v15_0(t,d){mBig(t,d,TH,"PICHHLE CASE KA JAWAB","KOI BHAGA RAHA","bina wajah share nahi bhaagta","#fff")}
-function v15_1(t,d){mBig(t,d,TH,"INSTAGRAM POST","₹1L → ₹1CR","\"sirf 6 mahine mein!\"",null)}
-function v15_2(t,d){mBig(t,d,TH,"SAWAAL","COURSE KYUN?","itna kamaate toh course kyun bechte","#fff")}
-function v15_3(t,d){mLines(t,d,TH,"SACH",["Edit: 2 minute", "Loss screenshot: kabhi nahi", "Link = bikri"])}
-function v15_4(t,d){TH.bg(t);kAB(t,d,{q:'Aap hote toh?',a:["Link par","CLICK"],b:["Account","REPORT"],ca:"#FF5DA2",cb:'#2BD67B'})}
-function v15_5(t,d){mNext(t,d,TH,"AGLA CASE","Jab sabne ek saath becha")}v15_5.nochip=1;
+function v15_0(t,d){mBig(t,d,TH,"INSTAGRAM POST","₹1L → ₹1CR","\"sirf 6 mahine mein!\"",null)}
+function v15_1(t,d){mBig(t,d,TH,"SAWAAL","COURSE KYUN?","itna kamaate toh course kyun bechte","#fff")}
+function v15_2(t,d){mLines(t,d,TH,"SACH",["Edit: 2 minute", "Loss screenshot: kabhi nahi", "Link = bikri"])}
+function v15_3(t,d){TH.bg(t);kAB(t,d,{q:'Aap hote toh?',a:["Link par","CLICK"],b:["Account","REPORT"],ca:"#FF5DA2",cb:'#2BD67B'})}
+function v15_4(t,d){mNext(t,d,TH,"BHEJO →","Jo aise screenshot share karta hai")}v15_4.nochip=1;
 function v15_e(t){kEndMGA(t)}v15_e.nochip=1;
 window.SEGS=[
- {x:"Pichhle case ka jawab.| Jab share bina wajah bhaagta hai,| aksar koi use bhaga raha hota hai.",sh:[[0,v15_0]]},
- {x:"Aaj ka case.| Instagram par screenshot.| Ek lakh se ek crore,| sirf chhe mahine mein.| Neeche link.| Mera course join karo.",sh:[[0,v15_1]]},
- {x:"Sawaal.| Agar sach mein itna kamaate,| toh course kyun bechte?",sh:[[0,v15_2]]},
- {x:"Screenshot edit karna,| do minute ka kaam hai.| Loss wale screenshot,| koi nahi dikhata.",sh:[[0,v15_3]]},
- {x:"Aap hote toh?| A.| Link par click karte.| B.| Account report karte.",sh:[[0,v15_4]]},
- {x:"Comment karo.| Agla case.| Wo din jab sabne ek saath becha.",sh:[[0,v15_5],[1.05,v15_e]]}];
+ {x:"Ek lakh se ek crore,| sirf chhe mahine mein.| Ye screenshot dekha hai?",sh:[[0,v15_0]]},
+ {x:"Neeche link.| Mera course join karo.| Sawaal.| Itna kamaate,| toh course kyun bechte?",sh:[[0,v15_1]]},
+ {x:"Screenshot edit karna,| do minute ka kaam.| Loss wala screenshot koi nahi dikhata.",sh:[[0,v15_2]]},
+ {x:"Aap hote toh?| A.| Link par click karte.| B.| Account report karte.",sh:[[0,v15_3]]},
+ {x:"Comment karo.| Aur ye us dost ko bhejo,| jo aise screenshot share karta hai.",sh:[[0,v15_4],[1.05,v15_e]]}];

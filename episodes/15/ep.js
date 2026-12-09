@@ -13,12 +13,11 @@ function rc6(t,d){rcPaper();rcHead([['3 news yaad rakho']],t,300);['INTEREST RAT
 function rc7(t,d){rcPaper();rcHead([['Headline dekhkar'],['turant trade?',RD]],t,330);kStamp('MEHENGA PADEGA',RD,t-d*.4,540,1000,120,-.1)}
 function rc8(t){rcPaper();rcHead([['Pehle poocho:']],t,420);kCard(540,900,880,360,PA,INK,[['Market kya',INK,90,-50],['expect kar raha tha?',RD,76,60]],seg(t,.3,.4))}
 function rc9(t){kEnd(t)}rc9.nochip=1;
+window.COVER={l:[["ACHHI NEWS", "#7CF29A"], ["PRICE GIRA", "#FF6B5E"], ["KYUN?", "#fff", 220]],tag:'EP 15',bg:['#F3EAD7','#000'],fn:()=>{rcPaper();c.fillStyle='rgba(20,10,5,.55)';c.fillRect(0,0,W,H)}};
 window.SEGS=[
- {x:'g:Achhi g:news aayi.| Phir bhi price r:gir gaya.| Aisa kyun?',sh:[[0,rc1]]},
- {x:'Socho, ek student bola,| ninety percent aayenge.| Result aaya, eighty five.| Number achhe hain.| Phir bhi ghar mein sab udaas.',sh:[[0,rc2]]},
- {x:'Kyunki market sirf number nahi dekhta.| Umeed dekhta hai.',sh:[[0,rc3]]},
- {x:'Maan lo sabko laga,| bank interest rate| aadha percent badhayega.| Badhaya sirf quarter percent.| Rate badha,| phir bhi currency gir sakti hai.',sh:[[0,rc4]]},
- {x:'Yahi hai fundamental analysis| ka asli game.| Expectation versus reality.',sh:[[0,rc5]]},
- {x:'Teen news yaad rakho.| Interest rate.| Mehengai.| Aur jobs ka data.',sh:[[0,rc6]]},
- {x:'Par headline dekhkar turant trade?| Bahut mehenga pad sakta hai.',sh:[[0,rc7]]},
- {x:'Pehle poocho,| market kya expect kar raha tha?',sh:[[0,rc8],[1.05,rc9]]}];
+ {x:'g:Achhi g:news aayi.| Phir bhi price r:gir gaya.| Kyun?',sh:[[0,rc1]]},
+ {x:'Student bola,| ninety percent aayenge.| Aaye eighty five.| Number achhe,| phir bhi sab udaas.',sh:[[0,rc2]]},
+ {x:'Market sirf number nahi dekhta.| Umeed dekhta hai.| Expectation versus reality.',sh:[[0,rc3]]},
+ {x:'Headline dekh kar turant trade?| Bahut mehenga pad sakta hai.',sh:[[0,rc7]]},
+ {x:'Ye us dost ko bhejo,| jo news dekh kar trade karta hai.',sh:[[0,rc8],[1.05,rc9]]}];
+// short 25-35 s version, Dec 2026

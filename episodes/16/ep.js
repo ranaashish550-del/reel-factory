@@ -15,13 +15,11 @@ function wx7(t,d){wxStudio(t);kHead([['3. EXIT',OR,110]],t,300);screen(90,520,90
 function wx8(t,d){wxStudio(t);kHead([['Log pehli do dekhte hain','#fff',76]],t,330);['TREND','LEVEL','EXIT'].forEach((s,i)=>kPill(540,640+i*200,620,150,i==2?OR:'#23476B',s,i==2?'#021020':'#9FB6CF',76,1));const k=seg(t,d*.4,.4);if(k>0){c.save();c.globalAlpha=out(k);c.strokeStyle=OR;c.lineWidth=10;c.beginPath();c.ellipse(540,1040,380,110,0,0,7);c.stroke();c.font='900 56px "DM Sans"';c.fillStyle=OR;c.textAlign='center';c.fillText('Paisa yahi bachaata hai',540,1250);c.restore()}}
 function wx9(t,d){wxStudio(t);const clear=io(seg(t,.2,d*.4));const r=rng(16);for(let i=0;i<10;i++){c.save();c.globalAlpha=1-clear;c.strokeStyle=['#FF6B6B','#FFD93D','#6BCB77','#4D96FF','#C77DFF'][i%5];c.lineWidth=5;c.beginPath();for(let x=100;x<=980;x+=20){const y=600+i*40+Math.sin(x/(40+r()*60)+i)*50;x==100?c.moveTo(x,y):c.lineTo(x,y)}c.stroke();c.restore()}kHead([['10 indicator hatao','#fff',90],['3 sawaal lagao',OR,100]],t,300);kPill(540,1200,480,120,OR,'Save kar lo','#021020',60,seg(t,d*.6,.35))}
 function wx10(t){kEnd(t)}wx10.nochip=1;
+window.COVER={l:[["SAME CHART", "#fff"], ["KHARIDO YA", "#FFB000"], ["BECHO?", "#fff", 220]],tag:'EP 16',bg:['#06233F','#000'],fn:()=>{wxStudio(1)}};
 window.SEGS=[
  {x:'Same chart.| Do expert.| Ek bola kharido.| Doosra bola becho.| Sahi kaun?',sh:[[0,wx1]]},
- {x:'Jawab sunkar chaunk jaoge.| Pehle se, koi nahi jaanta.',sh:[[0,wx2]]},
- {x:'Chart weather app jaisa hai.| Wo bolta hai,| baarish ke chance seventy percent.| r:Guarantee r:nahi deta.',sh:[[0,wx3]]},
- {x:'Isse kehte hain technical analysis.| Bas teen cheez dekho.',sh:[[0,wx4]]},
- {x:'Pehli, g:trend.| Price seedhi chadh raha hai,| ya utar raha hai?',sh:[[0,wx5]]},
- {x:'Doosri, g:level.| Price baar-baar| kahan ruk raha hai?',sh:[[0,wx6]]},
- {x:'Teesri, g:exit.| Agar main galat hua,| toh kahan niklunga?',sh:[[0,wx7]]},
+ {x:'Chart weather app jaisa hai.| Seventy percent baarish ke chance.| r:Guarantee r:nahi.',sh:[[0,wx3]]},
+ {x:'Bas teen cheez dekho.| g:Trend.| g:Level.| Aur g:exit,| galat hua toh kahan niklunga.',sh:[[0,wx4]]},
  {x:'Zyadatar log| pehli do dekhte hain.| Paisa, teesri bachaati hai.',sh:[[0,wx8]]},
- {x:'Das indicator hatao.| Ye teen sawaal lagao.| Save kar lo.',sh:[[0,wx9],[1.05,wx10]]}];
+ {x:'Save kar lo.| Aur us dost ko bhejo,| jo das indicator lagata hai.',sh:[[0,wx9],[1.05,wx10]]}];
+// short 25-35 s version, Dec 2026

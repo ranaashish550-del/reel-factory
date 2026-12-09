@@ -3,22 +3,16 @@ window.WIPEC=["#fff","#E85D04"];window.CHIP="JOB 04 · 60 second logo";window.TR
 const TH={bg:t=>{c.fillStyle='#F4F1EA';c.fillRect(0,0,W,H);c.strokeStyle='rgba(0,0,0,.06)';c.lineWidth=2;c.beginPath();for(let x=0;x<W;x+=40){c.moveTo(x,0);c.lineTo(x,H)}for(let y=0;y<H;y+=40){c.moveTo(0,y);c.lineTo(W,y)}c.stroke();['#E85D04','#588157','#FFF8F0','#1D3557'].forEach((col,i)=>{c.fillStyle=col;c.strokeStyle='#ccc';c.beginPath();c.arc(150+i*120,200+Math.sin(t*2+i)*6,44,0,7);c.fill();c.stroke()})},card:"#fff",cardInk:"#1D3557",ink:"#1D3557",acc:"#E85D04",font:"Bitter",big:130};
 window.COVER={l:[["₹5,000", "#E85D04"], ["KA LOGO", "#1D3557"], ["AI 60 SEC MEIN?", "#E85D04", 110]],tag:"JOB 04",bg:["#fff",'#000'],fn:()=>TH.bg(0)};
 function u04_0(t,d){tHook(t,d,TH,["LOGO", "₹5,000 vs AI"],"60 second mein ho jaayega?")}
-function u04_1(t,d){tHook(t,d,TH,["MITHAAS", "SAMPLE BRAND"],"Sample mithai ki dukaan")}
-function u04_2(t,d){tPrompt(t,d,TH,"AI KO MERA PROMPT",["Shape", "Colour (hex code)", "Font", "Image tool ka prompt"])}
-function u04_3(t,d){tAnswer(t,d,TH,"AI ka logo idea (Gemini)","A minimalist circular emblem enclosing a stylized, warm laddu topped with a small, elegant pistachio leaf. Saffron Orange (#E85D04), Pistachio Green (#588157), Cream Ivory (#FFF8F0).",44)}
-function u04_4(t,d){tList(t,d,TH,[["Saaf idea"], ["Colour codes diye"], ["Ready image prompt"]])}
-function u04_5(t,d){tTwist(t,d,TH,"SIRF LIKHA","AI ne logo BANAYA nahi. Design ke liye doosra tool chahiye.",'#FF4B4B')}
-function u04_6(t,d){tVerdict(t,d,TH,true,7,"Idea mast, kaam aadha")}
-function u04_7(t,d){tTools(t,d,TH,["Canva", "Looka", "Ideogram"])}
-function u04_8(t,d){tNext(t,d,TH,"REFUND","Aadha dabba khaya, poora paisa wapas?")}u04_8.nochip=1;
+function u04_1(t,d){tAnswer(t,d,TH,"AI ka logo idea (Gemini)","A minimalist circular emblem enclosing a stylized, warm laddu topped with a small, elegant pistachio leaf. Saffron Orange (#E85D04), Pistachio Green (#588157), Cream Ivory (#FFF8F0).",44)}
+function u04_2(t,d){tTwist(t,d,TH,"SIRF LIKHA","AI ne logo BANAYA nahi. Design ke liye doosra tool chahiye.",'#FF4B4B')}
+function u04_3(t,d){tVerdict(t,d,TH,true,7,"Idea mast, kaam aadha")}
+function u04_4(t,d){tTools(t,d,TH,["Canva", "Looka", "Ideogram"])}
+function u04_5(t,d){kSend(t,d,TH,"Jo naya business shuru kar raha hai")}u04_5.nochip=1;
 function u04_e(t){kEndTTA(t)}u04_e.nochip=1;
 window.SEGS=[
- {x:"Designer ne logo ke paanch hazaar rupaye maange.| Kya AI saath second mein kaam kar dega?",sh:[[0,u04_0]]},
- {x:"Sample mithai ki dukaan.| Naam,| Mithaas.",sh:[[0,u04_1]]},
- {x:"Maine AI se maanga.| Shape,| colour,| font,| aur ek image generator ke liye prompt.",sh:[[0,u04_2]]},
- {x:"AI ne kaha.| Gol emblem,| beech mein laddu,| upar pista ki patti.| Kesariya orange aur pista green.",sh:[[0,u04_3]]},
- {x:"Colour codes bhi diye,| font bhi bataya,| aur ek ready prompt bhi,| jo kisi bhi image tool mein daal do.",sh:[[0,u04_4]]},
- {x:"Par twist.| AI ne logo banaya nahi,| sirf likha.| Asli design ke liye ek aur tool chahiye.",sh:[[0,u04_5]]},
- {x:"Faisla.| Hired.| Das mein se saat.| Idea mast,| par kaam aadha.",sh:[[0,u04_6]]},
- {x:"Is kaam ke tools.| Canva,| Looka,| aur Ideogram.",sh:[[0,u04_7]]},
- {x:"Agla kaam.| Customer ne aadha dabba kha liya,| ab poora refund maang raha hai.",sh:[[0,u04_8],[1.05,u04_e]]}];
+ {x:"Designer ne logo ke paanch hazaar maange.| AI ne saath second mein kya diya?",sh:[[0,u04_0]]},
+ {x:"Gol emblem,| beech mein laddu,| upar pista ki patti.| Colour codes,| font,| aur ready prompt bhi.",sh:[[0,u04_1]]},
+ {x:"Par twist.| AI ne logo banaya nahi,| sirf likha.| Design ke liye doosra tool chahiye.",sh:[[0,u04_2]]},
+ {x:"Faisla.| Hired.| Das mein se saat.",sh:[[0,u04_3]]},
+ {x:"Tools.| Canva,| Looka,| aur Ideogram.",sh:[[0,u04_4]]},
+ {x:"Ye us dost ko bhejo,| jo naya business shuru kar raha hai.",sh:[[0,u04_5],[1.05,u04_e]]}];

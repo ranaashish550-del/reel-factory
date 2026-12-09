@@ -42,15 +42,11 @@ function s10(t,d){stad(t);const a=out(seg(t,.05,.4)),b=out(seg(t,.35,.4));board(
 function abCard(x,y,w,h,letter,line1,line2,col,k,pulse){if(k<=0)return;const s=out(k)*(1+.03*pulse);c.save();c.translate(x+w/2,y+h/2);c.scale(s,s);c.shadowColor=col;c.shadowBlur=40+30*pulse;c.fillStyle='#0B1020';rr(-w/2,-h/2,w,h,36);c.fill();c.shadowBlur=0;c.lineWidth=10;c.strokeStyle=col;rr(-w/2,-h/2,w,h,36);c.stroke();c.fillStyle=col;c.beginPath();c.arc(0,-h/2+170,115,0,7);c.fill();c.fillStyle='#0B1020';c.font='900 170px "DM Sans"';c.textAlign='center';c.textBaseline='middle';c.fillText(letter,0,-h/2+178);c.fillStyle='#fff';c.font='900 56px "DM Sans"';c.fillText(line1,0,h/2-200);c.fillStyle=col;c.font='900 92px "DM Sans"';c.fillText(line2,0,h/2-100);c.restore()}
 function s12(t,d){stad(t);const p=.5+.5*Math.sin(t*7);c.save();c.textAlign='center';c.shadowColor='rgba(0,0,0,.7)';c.shadowBlur=30;c.font='900 118px Bitter';c.fillStyle='#fff';c.globalAlpha=out(seg(t,0,.35));c.fillText('Aap kaun ho?',540,420);c.restore();abCard(70,500,450,620,'A','6 haare','+200',AMB,seg(t,.25,.4),t>d*.35&&Math.floor(t*2)%2==0?p:0);abCard(560,500,450,620,'B','7 jeete','−250','#7FD8FF',seg(t,.45,.4),t>d*.35&&Math.floor(t*2)%2==1?p:0);const k=out(seg(t,d*.4,.4));if(k>0){c.save();c.globalAlpha=k;c.fillStyle='#FFB21E';rr(150,1170,780,130,65);c.fill();c.fillStyle='#0B1020';c.font='900 64px "DM Sans"';c.textAlign='center';c.textBaseline='middle';c.fillText('Comment: A ya B',540,1237);const ay=1325+12*Math.sin(t*8);c.beginPath();c.moveTo(510,ay);c.lineTo(570,ay);c.lineTo(540,ay+40);c.closePath();c.fillStyle='#FFB21E';c.fill();c.restore()}}
 function s11(t){const g=c.createLinearGradient(0,0,0,H);g.addColorStop(0,'#24245A');g.addColorStop(1,'#0D0D24');c.fillStyle=g;c.fillRect(0,0,W,H);coin('logo',0,2.75,0,1.0,2.6*(1-out(t/.8))+Math.sin(t)*.18);r3([0,2.4,11],[0,1.75,0],'#3F3F8A',{floor:0});c.save();c.textAlign='center';c.shadowColor='rgba(0,0,0,.6)';c.shadowBlur=24;c.font='900 130px Bitter';c.fillStyle=AMB;c.fillText('Follow',540,1000);c.fillStyle='#F7EBD0';c.font='900 120px Bitter';c.fillText('Rupee to Pip',540,1130);c.restore();c.font='600 30px "DM Sans"';c.fillStyle='#C9C7E8';c.textAlign='center';c.fillText('Example only, not financial advice. No guaranteed returns.',540,1600);c.fillText('Trading is risky. Use only RBI-authorised platforms.',540,1644)}s11.nochip=1;
+window.COVER={l:[["6 HAARE", "#FF3B3B", 200], ["PHIR BHI", "#fff"], ["PROFIT?", "#FFB21E", 210]],tag:'EP 9',bg:['#04121F','#000'],fn:()=>{stad(1,0)}};
 window.SEGS=[
  {x:'Das mein se| chhe trade haar gaye.| Phir bhi paisa| g:plus mein.| Kaise?',sh:[[0,s1]]},
- {x:'Rule simple hai.| Haaro, toh r:sau.| Jeeto, toh g:do g:sau.',sh:[[0,s2]]},
- {x:'Chhe trade haare.| r:Chhe r:sau gaye.',sh:[[0,s3]]},
- {x:'Chaar trade jeete.| g:Aath g:sau aaye.',sh:[[0,s4]]},
- {x:'Total?| g:Plus g:do g:sau!',sh:[[0,s5]]},
- {x:'Isse kehte hain| risk to reward.| One is to two.',sh:[[0,s6]]},
- {x:'Ab doosra trader dekho.| Saat baar jeeta,| har baar g:pachaas kamaye.| Teen baar haara,| har baar r:do r:sau gaye.',sh:[[0,s7]]},
- {x:'Jeeta saat baar.| Phir bhi,| r:minus r:do r:sau r:pachaas!',sh:[[0,s8]]},
- {x:'Ye sirf example hai,| guarantee nahi.| Charges alag lagte hain.',sh:[[0,s9]]},
- {x:'Par ek baat yaad rakhna.| Kitni baar jeete,| usse zyada zaroori hai,| kitna jeete aur kitna haare.',sh:[[0,s10]]},
- {x:'Aap kaun ho?| Trader A,| ya Trader B?| Comment mein likho,| g:A ya g:B.',sh:[[0,s12],[1.05,s11]]}];
+ {x:'Rule simple.| Haaro, toh r:sau.| Jeeto, toh g:do g:sau.',sh:[[0,s2]]},
+ {x:'Chhe haare,| r:chhe r:sau gaye.| Chaar jeete,| g:aath g:sau aaye.| Total,| g:plus g:do g:sau!',sh:[[0,s5]]},
+ {x:'Kitni baar jeete,| usse zyada zaroori hai,| kitna jeete aur kitna haare.| Ye sirf example hai,| guarantee nahi.',sh:[[0,s10]]},
+ {x:'Ye us dost ko bhejo,| jo sirf jeet ginta hai.| Aur comment karo,| aap kaun ho?',sh:[[0,s12],[1.05,s11]]}];
+// short 25-35 s version, Dec 2026

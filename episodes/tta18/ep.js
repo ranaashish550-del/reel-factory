@@ -3,22 +3,16 @@ window.WIPEC=["#fff","#FB8500"];window.CHIP="JOB 18 · Google description";windo
 const TH={bg:t=>{c.fillStyle='#F8F9FA';c.fillRect(0,0,W,H);c.fillStyle='#FB8500';c.fillRect(0,0,W,260);for(let i=0;i<8;i++){c.fillStyle=i%2?'#FFB703':'#FB8500';c.beginPath();c.arc(i*150+60,260,75,0,Math.PI);c.fill()}c.fillStyle='#023047';c.font='900 56px "DM Sans"';c.textAlign='center';c.fillText('MITHAAS · SINCE 25 YEARS',540,150)},card:"#fff",cardInk:"#023047",ink:"#023047",acc:"#FB8500",font:"Bitter",big:130};
 window.COVER={l:[["GOOGLE", "#FB8500"], ["PAR DUKAAN", "#023047"], ["AI LIKHEGA?", "#FB8500", 110]],tag:"JOB 18",bg:["#fff",'#000'],fn:()=>TH.bg(0)};
 function u18_0(t,d){tHook(t,d,TH,["GOOGLE", "PEHLI LINE"],"Kya AI achhi likhega?")}
-function u18_1(t,d){tHook(t,d,TH,["25 SAAL", "JALEBI + KAJU KATLI"],"Sample dukaan")}
-function u18_2(t,d){tPrompt(t,d,TH,"AI KO MERA PROMPT",["Google description", "60 shabd se kam"])}
-function u18_3(t,d){tAnswer(t,d,TH,"AI ki description (Gemini)","Serving happiness for over 25 years, Mithaas is your trusted family-run sweet shop. Wake up to our crispy, piping-hot morning jalebis, or treat your celebrations to our signature melt-in-the-mouth kaju katli.",44)}
-function u18_4(t,d){tList(t,d,TH,[["Chhoti, mithi"], ["Sirf sach"], ["Kuch extra nahi banaya"]])}
-function u18_5(t,d){tTwist(t,d,TH,"IS BAAR SACH","Jo bataya, bas wahi likha.","#2BD67B")}
-function u18_6(t,d){tVerdict(t,d,TH,true,9,"Sirf sach, kuch extra nahi")}
-function u18_7(t,d){tTools(t,d,TH,["Google Business Profile", "Gemini", "Canva"])}
-function u18_8(t,d){tNext(t,d,TH,"₹","Dukaan ka budget")}u18_8.nochip=1;
+function u18_1(t,d){tAnswer(t,d,TH,"AI ki description (Gemini)","Serving happiness for over 25 years, Mithaas is your trusted family-run sweet shop. Wake up to our crispy, piping-hot morning jalebis, or treat your celebrations to our signature melt-in-the-mouth kaju katli.",44)}
+function u18_2(t,d){tTwist(t,d,TH,"IS BAAR SACH","Jo bataya, bas wahi likha.","#2BD67B")}
+function u18_3(t,d){tVerdict(t,d,TH,true,9,"Sirf sach, kuch extra nahi")}
+function u18_4(t,d){tTools(t,d,TH,["Google Business Profile", "Gemini", "Canva"])}
+function u18_5(t,d){kSend(t,d,TH,"Jiski dukaan Google par nahi")}u18_5.nochip=1;
 function u18_e(t){kEndTTA(t)}u18_e.nochip=1;
 window.SEGS=[
- {x:"Log dukaan Google par dhoondte hain.| Pehli line hi sab kuch hai.| Kya AI achhi description likhega?",sh:[[0,u18_0]]},
- {x:"Sample dukaan.| Pachchees saal purani.| Mashhoor kaju katli aur subah ki garam jalebi.",sh:[[0,u18_1]]},
- {x:"Maine AI se kaha.| Saath shabd se kam.",sh:[[0,u18_2]]},
- {x:"AI ne likha.| Pachchees saal se khushiyan baant rahe hain.| Subah ki garam,| crispy jalebi,| aur munh mein ghulne wali kaju katli.",sh:[[0,u18_3]]},
- {x:"Chhoti,| mithi,| aur jo humne bataya,| bas wahi.| Kuch extra nahi banaya.",sh:[[0,u18_4]]},
- {x:"Pichhli baar AI ne discount bana diya tha.| Is baar sirf sach likha.",sh:[[0,u18_5]]},
- {x:"Faisla.| Hired.| Das mein se nau.",sh:[[0,u18_6]]},
- {x:"Is kaam ke tools.| Google Business Profile,| Gemini,| aur Canva photos ke liye.",sh:[[0,u18_7]]},
- {x:"Agla kaam.| Sabse bada sawaal.| Kya AI ko dukaan ka paisa samajh aata hai?",sh:[[0,u18_8],[1.05,u18_e]]}];
+ {x:"Google par dukaan ki pehli line hi sab kuch hai.| AI kaisi likhega?",sh:[[0,u18_0]]},
+ {x:"AI ne likha.| Pachchees saal se khushiyan baant rahe hain.| Subah ki garam jalebi,| aur ghulne wali kaju katli.",sh:[[0,u18_1]]},
+ {x:"Pichhli baar AI ne discount bana diya tha.| Is baar sirf sach,| kuch extra nahi.",sh:[[0,u18_2]]},
+ {x:"Faisla.| Hired.| Das mein se nau.",sh:[[0,u18_3]]},
+ {x:"Tools.| Google Business Profile,| Gemini,| aur Canva.",sh:[[0,u18_4]]},
+ {x:"Ye us dost ko bhejo,| jiski dukaan Google par nahi dikhti.",sh:[[0,u18_5],[1.05,u18_e]]}];

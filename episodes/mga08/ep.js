@@ -2,17 +2,15 @@
 window.WIPEC=["#0E2442","#4CC9F0"];window.CHIP="CASE 08 · Duniya giri";window.TRANS=["circle", "left", "diag"];window.TSEED=6;
 const TH={bg:t=>{c.fillStyle='#071426';c.fillRect(0,0,W,H);c.save();c.translate(540,1450);c.strokeStyle='rgba(80,160,255,.25)';c.lineWidth=3;for(let i=-3;i<=3;i++){c.beginPath();c.ellipse(0,0,420,420*Math.abs(Math.cos(i*.4+t*.5)),0,0,7);c.stroke()}for(let i=-3;i<=3;i++){c.beginPath();c.moveTo(-420,i*120);c.lineTo(420,i*120);c.stroke()}c.restore();for(let i=0;i<6;i++){const k=cl(t*1.5-i*.3);c.save();c.translate(200+i*140,1880);c.rotate(-k*1.3);c.fillStyle='rgba(255,70,70,.6)';c.fillRect(-18,-160,36,160);c.restore()}},card:"#0E2442",cardInk:"#fff",ink:"#fff",acc:"#4CC9F0",font:"Anton"};
 window.COVER={l:[["DUNIYA", "#4CC9F0"], ["GIRI", "#fff"], ["INDIA BHI", "#4CC9F0", 140]],tag:"CASE 08",bg:["#0E2442",'#000'],fn:()=>TH.bg(1)};
-function v08_0(t,d){mBig(t,d,TH,"PICHHLE CASE KA JAWAB","HYPE = KHATRA","sab ek ke peeche","#fff")}
+function v08_0(t,d){mBig(t,d,TH,"INDIA · EK DIN MEIN","~₹16 LAKH CR","investors ka paisa saaf",null)}
 function v08_1(t,d){mBig(t,d,TH,"7 APRIL 2025","🌍 ↓","duniya bhar mein recession ka darr",null)}
-function v08_2(t,d){mBig(t,d,TH,"INDIA · EK DIN MEIN","~₹16 LAKH CR","investors ka paisa saaf",null)}
-function v08_3(t,d){mLines(t,d,TH,"PHONE PAR",["🔴 Portfolio laal", "🔔 Notification", "😱 Group mein panic"])}
-function v08_4(t,d){TH.bg(t);kAB(t,d,{q:'Aap hote toh?',a:["Har ghante","CHECK KARO"],b:["App band,","SO JAAO"],ca:"#4CC9F0",cb:'#2BD67B'})}
-function v08_5(t,d){mNext(t,d,TH,"AGLA CASE","Telegram ka jackpot")}v08_5.nochip=1;
+function v08_2(t,d){mLines(t,d,TH,"PHONE PAR",["🔴 Portfolio laal", "🔔 Notification", "😱 Group mein panic"])}
+function v08_3(t,d){TH.bg(t);kAB(t,d,{q:'Aap hote toh?',a:["Har ghante","CHECK KARO"],b:["App band,","SO JAAO"],ca:"#4CC9F0",cb:'#2BD67B'})}
+function v08_4(t,d){mNext(t,d,TH,"BHEJO →","Jo girte market mein ghabrata hai")}v08_4.nochip=1;
 function v08_e(t){kEndMGA(t)}v08_e.nochip=1;
 window.SEGS=[
- {x:"Pichhle case ka jawab.| Jab har koi ek hi aadmi ke peeche bhaagta hai,| wahi sabse bada khatra hota hai.",sh:[[0,v08_0]]},
- {x:"Aaj ka case.| Saat April,| do hazaar pachchees.| Duniya bhar mein recession ka darr.| Global markets gire.",sh:[[0,v08_1]]},
- {x:"India mein bhi ek din mein,| investors ke lagbhag solah lakh crore rupaye saaf.",sh:[[0,v08_2]]},
- {x:"Phone par notification.| Portfolio laal.| Group mein panic.",sh:[[0,v08_3]]},
- {x:"Aap hote toh?| A.| Har ghante portfolio check karte.| B.| App band karke so jaate.",sh:[[0,v08_4]]},
- {x:"Comment karo.| Agla case.| Telegram ka jackpot.",sh:[[0,v08_5],[1.05,v08_e]]}];
+ {x:"Ek din.| Lagbhag solah lakh crore rupaye.| India ke investors ka paisa saaf.",sh:[[0,v08_0]]},
+ {x:"Saat April,| do hazaar pachchees.| Duniya bhar mein recession ka darr.| Global markets gire,| India bhi.",sh:[[0,v08_1]]},
+ {x:"Phone par notification.| Portfolio laal.| Group mein panic.",sh:[[0,v08_2]]},
+ {x:"Aap hote toh?| A.| Har ghante portfolio check karte.| B.| App band karke so jaate.",sh:[[0,v08_3]]},
+ {x:"Comment karo.| Aur us dost ko bhejo,| jo girte market mein ghabra jaata hai.",sh:[[0,v08_4],[1.05,v08_e]]}];

@@ -12,13 +12,11 @@ function tl7(t){road(t);row(t,5,-1);kHead([['Sabse mushkil trade:','#fff',96],['
 function tl8(t){road(t);light(540,700,1,1.3,1);kStamp('NO TRADE = TRADE',RD,t,540,1200,110,-.06)}
 function tl9(t){road(t);row(t,5,-1);kHead([['Aaj kaunsa','#fff',100],['number sach hai?',RD,100]],t,950);kPill(540,1300,560,120,YL,'Comment karo','#1A1200',58,seg(t,.4,.4))}
 function tl10(t){kEnd(t)}tl10.nochip=1;
+window.COVER={l:[["AAJ TRADE", "#fff"], ["MAT LO", "#FF3B30", 250], ["AGAR...", "#fff"]],tag:'EP 18',bg:['#05070D','#000'],fn:()=>{road(1)}};
 window.SEGS=[
  {x:'r:Aaj r:trade r:mat lo.| Agar in paanch mein se,| ek bhi sach hai.',sh:[[0,tl1]]},
- {x:'Number one.| Kal raat neend poori nahi hui.',sh:[[0,tl2]]},
- {x:'Number two.| Abhi-abhi loss hua hai.',sh:[[0,tl3]]},
- {x:'Number three.| Abhi-abhi bada profit hua hai.| Haan, ye bhi khatarnak hai.',sh:[[0,tl4]]},
- {x:'Number four.| Aaj badi news aane wali hai.',sh:[[0,tl5]]},
- {x:'Number five.| Aap bore ho rahe ho.| Toh movie dekh lo,| sasti padegi.',sh:[[0,tl6]]},
- {x:'Sabse mushkil trade wo hai,| jo aap nahi lete.',sh:[[0,tl7]]},
+ {x:'Neend poori nahi.| Abhi loss hua.| Ya abhi bada profit hua.',sh:[[0,tl4]]},
+ {x:'Aaj badi news hai.| Ya aap bore ho rahe ho.| Toh movie dekh lo,| sasti padegi.',sh:[[0,tl6]]},
  {x:'g:No g:trade bhi,| ek trade hai.',sh:[[0,tl8]]},
- {x:'Comment karo,| aaj kaunsa number sach hai?| Aur kal subah,| trading se pehle ye dobara dekhna.',sh:[[0,tl9],[1.05,tl10]]}];
+ {x:'Comment karo,| aaj kaunsa number sach hai.| Aur us dost ko bhejo,| jo roz trade karta hai.',sh:[[0,tl9],[1.05,tl10]]}];
+// short 25-35 s version, Dec 2026

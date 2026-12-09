@@ -2,19 +2,15 @@
 window.WIPEC=["#fff","#FFC21A"];window.CHIP="CASE 11 · Budget day";window.TRANS=["diag", "circle", "up"];window.TSEED=9;
 const TH={bg:t=>{const g=c.createLinearGradient(0,0,0,H);g.addColorStop(0,'#FF8FAB');g.addColorStop(1,'#3A0CA3');c.fillStyle=g;c.fillRect(0,0,W,H);c.strokeStyle='rgba(255,255,255,.35)';c.lineWidth=10;c.beginPath();for(let x=0;x<=W;x+=10){const y=1500+Math.sin(x*.012+t*2)*220;x?c.lineTo(x,y):c.moveTo(x,y)}c.stroke();const cx=(t*200)%W,cy=1500+Math.sin(cx*.012+t*2)*220;c.fillStyle='#FFC21A';c.fillRect(cx-40,cy-50,80,40)},card:"#fff",cardInk:"#3A0CA3",ink:"#fff",acc:"#FFC21A",font:"Anton"};
 window.COVER={l:[["BUDGET", "#FFC21A"], ["DAY", "#fff"], ["ROLLER COASTER", "#FFC21A", 120]],tag:"CASE 11",bg:["#fff",'#000'],fn:()=>TH.bg(1)};
-function v11_0(t,d){mBig(t,d,TH,"PICHHLE CASE KA JAWAB","2 MINUTE","SEBI registration check","#fff")}
-function v11_1(t,d){mBig(t,d,TH,"BUDGET DAY","↑↓↑↓","ek line upar, agli line neeche",null)}
-function v11_2(t,d){mLines(t,d,TH,"HAR LINE PAR TRADE",["Upar: khareedo", "Neeche: becho", "Phir ulta..."])}
-function v11_3(t,d){mBig(t,d,TH,"SHAAM TAK","SAME","market wahin, paisa charges mein","#fff")}
-function v11_4(t,d){mBig(t,d,TH,"BUDGET DAY","↑↓↑↓","ek line upar, agli line neeche",null)}
-function v11_5(t,d){TH.bg(t);kAB(t,d,{q:'Aap hote toh?',a:["Speech ke saath","TRADE"],b:["Sirf","SUNO"],ca:"#FFC21A",cb:'#2BD67B'})}
-function v11_6(t,d){mNext(t,d,TH,"AGLA CASE","Achhe result, share dhadaam")}v11_6.nochip=1;
+function v11_0(t,d){mBig(t,d,TH,"BUDGET DAY","↑↓↑↓","ek line upar, agli line neeche",null)}
+function v11_1(t,d){mLines(t,d,TH,"HAR LINE PAR TRADE",["Upar: khareedo", "Neeche: becho", "Phir ulta..."])}
+function v11_2(t,d){mBig(t,d,TH,"SHAAM TAK","SAME","market wahin, paisa charges mein","#fff")}
+function v11_3(t,d){TH.bg(t);kAB(t,d,{q:'Aap hote toh?',a:["Speech ke saath","TRADE"],b:["Sirf","SUNO"],ca:"#FFC21A",cb:'#2BD67B'})}
+function v11_4(t,d){mNext(t,d,TH,"BHEJO →","Jo budget day par trade karta hai")}v11_4.nochip=1;
 function v11_e(t){kEndMGA(t)}v11_e.nochip=1;
 window.SEGS=[
- {x:"Pichhle case ka jawab.| Course join karne se pehle,| registration number check karna do minute ka kaam hai.",sh:[[0,v11_0]]},
- {x:"Aaj ka case.| Budget ka din.| Finance Minister bolna shuru karti hain.",sh:[[0,v11_1]]},
- {x:"Ek line par market upar.| Agli line par neeche.| Do ghante mein,| kai baar palti.",sh:[[0,v11_2]]},
- {x:"Kuch log har announcement par trade karte hain.| Upar khareeda,| neeche becha.| Phir ulta.",sh:[[0,v11_3]]},
- {x:"Shaam tak,| market wahin ka wahin.| Par unka paisa,| charges aur loss mein gaya.",sh:[[0,v11_4]]},
- {x:"Aap hote toh?| A.| Budget speech ke saath trade karte.| B.| Speech sunte,| trade nahi karte.",sh:[[0,v11_5]]},
- {x:"Comment karo.| Agla case.| Achhe result,| phir bhi share dhadaam.",sh:[[0,v11_6],[1.05,v11_e]]}];
+ {x:"Market upar.| Phir neeche.| Phir upar.| Sirf do ghante mein.",sh:[[0,v11_0]]},
+ {x:"Budget ka din.| Har line par market palat-ta hai.| Kuch log har announcement par trade karte hain.",sh:[[0,v11_1]]},
+ {x:"Shaam tak market wahin ka wahin.| Par unka paisa,| charges aur loss mein chala gaya.",sh:[[0,v11_2]]},
+ {x:"Aap hote toh?| A.| Speech ke saath trade karte.| B.| Sirf sunte,| trade nahi karte.",sh:[[0,v11_3]]},
+ {x:"Comment karo.| Aur us dost ko bhejo,| jo budget wale din trading karta hai.",sh:[[0,v11_4],[1.05,v11_e]]}];

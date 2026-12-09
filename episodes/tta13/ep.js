@@ -3,22 +3,16 @@ window.WIPEC=["#fff","#4361EE"];window.CHIP="JOB 13 · Delivered?";window.TRANS=
 const TH={bg:t=>{c.fillStyle='#E7ECEF';c.fillRect(0,0,W,H);c.strokeStyle='#fff';c.lineWidth=40;c.beginPath();c.moveTo(0,700);c.lineTo(W,560);c.moveTo(300,0);c.lineTo(420,H);c.moveTo(0,1500);c.lineTo(W,1650);c.stroke();c.strokeStyle='#4361EE';c.lineWidth=10;c.setLineDash([24,18]);c.lineDashOffset=-t*60;c.beginPath();c.moveTo(120,1800);c.quadraticCurveTo(600,1200,880,300);c.stroke();c.setLineDash([]);c.fillStyle='#E63946';c.beginPath();c.arc(880,260,34,0,7);c.fill()},card:"#fff",cardInk:"#1B263B",ink:"#1B263B",acc:"#4361EE",font:"Bitter",big:130};
 window.COVER={l:[["DELIVERED", "#4361EE"], ["YA", "#1B263B"], ["AAYA HI NAHI?", "#E63946", 110]],tag:"JOB 13",bg:["#fff",'#000'],fn:()=>TH.bg(0)};
 function u13_0(t,d){tHook(t,d,TH,["DELIVERED?", "AAYA NAHI?"],"Kaun sahi?")}
-function u13_1(t,d){tHook(t,d,TH,["SAMPLE", "PHOTO PROOF"],"Bina ilzaam sach dhoondo")}
-function u13_2(t,d){tPrompt(t,d,TH,"AI KO MERA PROMPT",["Shaant reply", "Jhootha mat bolo", "1 cheez check karao"])}
-function u13_3(t,d){tAnswer(t,d,TH,"AI ka reply (Gemini)","Namaste! Asuvidha ke liye sorry. Kya aap please ek baar check kar sakte hain ki packet security guard ya door ke paas toh nahi hai? Hum tab tak rider se bhi verify kar rahe hain.",46)}
-function u13_4(t,d){tList(t,d,TH,[["Koi ilzaam nahi"], ["1 cheez check"], ["Rider se verify"]])}
-function u13_5(t,d){tTwist(t,d,TH,"SATH MEIN","Customer ko laga dukaan unke saath hai.","#2BD67B")}
-function u13_6(t,d){tVerdict(t,d,TH,true,9,"Shaant aur samajhdar")}
-function u13_7(t,d){tTools(t,d,TH,["Shiprocket", "WhatsApp Business", "Gemini"])}
-function u13_8(t,d){tNext(t,d,TH,"500","Shaadi order, ek email se")}u13_8.nochip=1;
+function u13_1(t,d){tAnswer(t,d,TH,"AI ka reply (Gemini)","Namaste! Asuvidha ke liye sorry. Kya aap please ek baar check kar sakte hain ki packet security guard ya door ke paas toh nahi hai? Hum tab tak rider se bhi verify kar rahe hain.",46)}
+function u13_2(t,d){tTwist(t,d,TH,"SATH MEIN","Customer ko laga dukaan unke saath hai.","#2BD67B")}
+function u13_3(t,d){tVerdict(t,d,TH,true,9,"Shaant aur samajhdar")}
+function u13_4(t,d){tTools(t,d,TH,["Shiprocket", "WhatsApp Business", "Gemini"])}
+function u13_5(t,d){kSend(t,d,TH,"Jo online delivery karta hai")}u13_5.nochip=1;
 function u13_e(t){kEndTTA(t)}u13_e.nochip=1;
 window.SEGS=[
- {x:"Customer bolta hai order aaya hi nahi.| Delivery app bolta hai delivered,| photo ke saath.| Ab kya?",sh:[[0,u13_0]]},
- {x:"Sample case.| Kisi par ilzaam lagaye bina sach dhoondhna hai.",sh:[[0,u13_1]]},
- {x:"Maine AI se kaha.| Shaant reply.| Customer ko jhootha mat bolo.| Ek cheez check karne ko kaho.",sh:[[0,u13_2]]},
- {x:"AI ne likha.| Asuvidha ke liye sorry.| Kya aap check kar sakte hain,| packet security guard ya darwaze ke paas toh nahi?",sh:[[0,u13_3]]},
- {x:"Aur saath mein bola,| hum rider se bhi verify kar rahe hain.| Na ilzaam,| na bahana.",sh:[[0,u13_4]]},
- {x:"Ek hi cheez check karwayi,| aur customer ko laga dukaan unke saath hai.",sh:[[0,u13_5]]},
- {x:"Faisla.| Hired.| Das mein se nau.",sh:[[0,u13_6]]},
- {x:"Is kaam ke tools.| Shiprocket,| WhatsApp Business,| aur Gemini.",sh:[[0,u13_7]]},
- {x:"Agla kaam.| Paanch sau dabbon ka shaadi order.| Ek email se jeetna hai.",sh:[[0,u13_8],[1.05,u13_e]]}];
+ {x:"App bolta hai delivered.| Customer bolta hai aaya hi nahi.| Kaun sahi?",sh:[[0,u13_0]]},
+ {x:"AI ka reply.| Asuvidha ke liye sorry.| Kya packet security guard ya darwaze ke paas toh nahi?",sh:[[0,u13_1]]},
+ {x:"Na ilzaam,| na bahana.| Customer ko laga dukaan unke saath hai.",sh:[[0,u13_2]]},
+ {x:"Faisla.| Hired.| Das mein se nau.",sh:[[0,u13_3]]},
+ {x:"Tools.| Shiprocket,| WhatsApp Business,| aur Gemini.",sh:[[0,u13_4]]},
+ {x:"Ye us dost ko bhejo,| jo online delivery karta hai.",sh:[[0,u13_5],[1.05,u13_e]]}];

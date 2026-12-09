@@ -1,17 +1,11 @@
-Customer ne Tamil mein message kiya. Aapko sirf Hindi aati hai. Kya AI poori baat sambhal lega?
+Customer ne Tamil mein message kiya. Aapko sirf Hindi aati hai. Ab kya?
 
-Sample message. Kya aapke paas sugar free mithai hai? Kal do kilo chahiye.
+AI ne matlab samjha. Sugar free mithai chahiye, kal do kilo. Phir Tamil mein reply likha.
 
-Maine AI se kaha. Pehle samjhao, phir Tamil mein jawab do, aur uska matlab batao.
+Par sach. Humein Tamil nahi aati. Reply sahi hai ya nahi, hum check nahi kar paaye.
 
-AI ne translate kiya. Kya aapke paas sugar free mithai hai? Kal do kilo chahiye. Bilkul sahi samjha.
+Faisla pending. Tamil aati hai? Comment mein likho, pass ya fail.
 
-Phir Tamil mein reply likha. Haan, sugar free kaju katli hai, baarah sau rupaye kilo. Delivery ka time batao.
+Tools. Google Translate, Microsoft Translator, aur Gemini.
 
-Par ek sach. Mujhe Tamil nahi aati. Isliye ye jawab sahi hai ya nahi, hum check nahi kar paaye.
-
-Faisla abhi pending. Aap batao. Agar aapko Tamil aati hai, comment mein likho, AI pass ya fail?
-
-Is kaam ke tools. Google Translate, Microsoft Translator, aur Gemini.
-
-Agla kaam. Teen mahine ki sales sheet mein dus hazaar gayab. AI dhoondega?
+Ye apne Tamil dost ko bhejo. Wahi batayega.

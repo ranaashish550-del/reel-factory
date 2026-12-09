@@ -3,22 +3,16 @@ window.WIPEC=["#fff","#AD1457"];window.CHIP="JOB 05 · Sneaky refund";window.TRA
 const TH={bg:t=>{c.fillStyle='#FCE4EC';c.fillRect(0,0,W,H);for(let y=0;y<H;y+=120)for(let x=(y/120)%2?60:0;x<W;x+=120){c.fillStyle='rgba(233,30,99,.07)';c.fillRect(x,y,60,60)}c.fillStyle='#AD1457';c.fillRect(0,0,W,140);c.fillStyle='#fff';c.font='900 48px "DM Sans"';c.textAlign='center';c.fillText('REFUND COUNTER',540,92)},card:"#fff",cardInk:"#4A0E2B",ink:"#4A0E2B",acc:"#AD1457",font:"Bitter",big:130};
 window.COVER={l:[["AADHA KHAYA", "#AD1457"], ["POORA REFUND?", "#4A0E2B"]],tag:"JOB 05",bg:["#fff",'#000'],fn:()=>TH.bg(0)};
 function u05_0(t,d){tHook(t,d,TH,["AADHA KHAYA", "POORA REFUND?"],"Na bolo, par customer khush")}
-function u05_1(t,d){tHook(t,d,TH,["SAMPLE", "KAJU KATLI"],"Ek hafte baad shikayat")}
-function u05_2(t,d){tPrompt(t,d,TH,"AI KO MERA PROMPT",["Polite reply", "Poora refund NAHI", "Customer khush rahe"])}
-function u05_3(t,d){tAnswer(t,d,TH,"AI ka reply (Gemini)","Kaju Katli best taste ke liye 2-3 din me khani hoti hai, isliye 1 week baad full refund possible nahi hoga. Aapke next visit pe 25% discount ya ek box fresh sweets humari taraf se complimentary.",44)}
-function u05_4(t,d){tList(t,d,TH,[["Reason saaf"], ["Polite tone"], ["Free dabba de diya", false]])}
-function u05_5(t,d){tTwist(t,d,TH,"LOSS!","Aadha khaane wale ko poora dabba free?",'#FF4B4B')}
-function u05_6(t,d){tVerdict(t,d,TH,false,5,"Offer aap khud decide karo")}
-function u05_7(t,d){tTools(t,d,TH,["WhatsApp Business", "Gemini", "ChatGPT"])}
-function u05_8(t,d){tNext(t,d,TH,"30 DIN","Instagram posts, 1 minute mein")}u05_8.nochip=1;
+function u05_1(t,d){tAnswer(t,d,TH,"AI ka reply (Gemini)","Kaju Katli best taste ke liye 2-3 din me khani hoti hai, isliye 1 week baad full refund possible nahi hoga. Aapke next visit pe 25% discount ya ek box fresh sweets humari taraf se complimentary.",44)}
+function u05_2(t,d){tTwist(t,d,TH,"LOSS!","Aadha khaane wale ko poora dabba free?",'#FF4B4B')}
+function u05_3(t,d){tVerdict(t,d,TH,false,5,"Offer aap khud decide karo")}
+function u05_4(t,d){tTools(t,d,TH,["WhatsApp Business", "Gemini", "ChatGPT"])}
+function u05_5(t,d){kSend(t,d,TH,"Jo AI se reply karwata hai")}u05_5.nochip=1;
 function u05_e(t){kEndTTA(t)}u05_e.nochip=1;
 window.SEGS=[
- {x:"Customer ne ek hafte mein aadha kilo kaju katli kha li.| Ab bolta hai fresh nahi thi,| poora refund do.",sh:[[0,u05_0]]},
- {x:"Sample customer,| sample dukaan.| AI ko na bolna hai,| par customer bhi khush rehna chahiye.",sh:[[0,u05_1]]},
- {x:"Maine AI ko kaha.| Polite WhatsApp reply.| Poora refund nahi.| Customer khush.",sh:[[0,u05_2]]},
- {x:"AI ne likha.| Kaju katli best taste ke liye do teen din mein khani hoti hai,| isliye ek hafte baad full refund possible nahi hoga.",sh:[[0,u05_3]]},
- {x:"Reason saaf,| tone polite.| Yahan tak sab theek.",sh:[[0,u05_4]]},
- {x:"Par phir AI ne de diya.| Agli baar pachchees percent discount,| ya ek poora dabba free.| Aadha khaane wale ko poora dabba?| Ye toh loss hai.",sh:[[0,u05_5]]},
- {x:"Faisla.| Fired.| Das mein se paanch.| Dukaan ka paisa,| AI ne dil khol ke luta diya.",sh:[[0,u05_6]]},
- {x:"Is kaam ke tools.| WhatsApp Business quick replies,| Gemini,| aur ChatGPT.| Par offer aap khud decide karo.",sh:[[0,u05_7]]},
- {x:"Agla kaam.| Tees din ki Instagram posts,| sirf ek minute mein.",sh:[[0,u05_8],[1.05,u05_e]]}];
+ {x:"Aadha kilo kaju katli kha li.| Ab poora refund chahiye.| AI kya bolega?",sh:[[0,u05_0]]},
+ {x:"AI ne politely mana kiya.| Kaju katli do teen din ki hoti hai,| hafte baad full refund nahi.",sh:[[0,u05_1]]},
+ {x:"Par phir offer kar diya,| ek poora dabba free!| Aadha khaane wale ko poora dabba?| Ye toh loss hai.",sh:[[0,u05_2]]},
+ {x:"Faisla.| Fired.| Das mein se paanch.",sh:[[0,u05_3]]},
+ {x:"Tools.| WhatsApp Business,| Gemini,| aur ChatGPT.| Par offer hamesha aap decide karo.",sh:[[0,u05_4]]},
+ {x:"Ye us dukaan wale ko bhejo,| jo AI se customer ko reply karwata hai.",sh:[[0,u05_5],[1.05,u05_e]]}];

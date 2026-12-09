@@ -3,22 +3,16 @@ window.WIPEC=["#fff","#1565C0"];window.CHIP="JOB 14 · 500 dabbe";window.TRANS=[
 const TH={bg:t=>{c.fillStyle='#E3F2FD';c.fillRect(0,0,W,H);for(let i=0;i<10;i++){const x=(i*230+t*30)%(W+200)-100,y=150+(i*311)%1600;c.save();c.translate(x,y);c.rotate(.2);c.strokeStyle='rgba(21,101,192,.18)';c.lineWidth=5;c.strokeRect(-70,-45,140,90);c.beginPath();c.moveTo(-70,-45);c.lineTo(0,10);c.lineTo(70,-45);c.stroke();c.restore()}},card:"#fff",cardInk:"#0D47A1",ink:"#0D47A1",acc:"#1565C0",font:"Bitter",big:130};
 window.COVER={l:[["500", "#1565C0", 230], ["DABBE", "#0D47A1"], ["1 EMAIL SE?", "#1565C0", 110]],tag:"JOB 14",bg:["#fff",'#000'],fn:()=>TH.bg(0)};
 function u14_0(t,d){tHook(t,d,TH,["500 DABBE", "1 EMAIL"],"Shaadi ka bada order")}
-function u14_1(t,d){tHook(t,d,TH,["SAMPLE", "HOTEL ORDER"],"Bada order, ek mauka")}
-function u14_2(t,d){tPrompt(t,d,TH,"AI KO MERA PROMPT",["Chhoti email", "1 reason: hum kyun", "Saaf next step"])}
-function u14_3(t,d){tAnswer(t,d,TH,"AI ki email (Gemini)","Could I drop off a complimentary sample box at your concierge desk this Thursday for you to taste and review?",52)}
-function u14_4(t,d){tList(t,d,TH,[["Reason: taaza, desi ghee"], ["Free sample ka idea"], ["Naam, number khud bharo", false]])}
-function u14_5(t,d){tTwist(t,d,TH,"SMART MOVE","Taste karoge, tabhi toh order doge.","#2BD67B")}
-function u14_6(t,d){tVerdict(t,d,TH,true,8,"Placeholders khud bharo")}
-function u14_7(t,d){tTools(t,d,TH,["Gmail", "Grammarly", "Canva"])}
-function u14_8(t,d){tNext(t,d,TH,"15 SEC","Reel ad, bina camera")}u14_8.nochip=1;
+function u14_1(t,d){tAnswer(t,d,TH,"AI ki email (Gemini)","Could I drop off a complimentary sample box at your concierge desk this Thursday for you to taste and review?",52)}
+function u14_2(t,d){tTwist(t,d,TH,"SMART MOVE","Taste karoge, tabhi toh order doge.","#2BD67B")}
+function u14_3(t,d){tVerdict(t,d,TH,true,8,"Placeholders khud bharo")}
+function u14_4(t,d){tTools(t,d,TH,["Gmail", "Grammarly", "Canva"])}
+function u14_5(t,d){kSend(t,d,TH,"Jo bade order ke peeche hai")}u14_5.nochip=1;
 function u14_e(t){kEndTTA(t)}u14_e.nochip=1;
 window.SEGS=[
- {x:"Hotel ko shaadi ke liye paanch sau dabbe chahiye.| Ek email se order jeetna hai.| AI likhega?",sh:[[0,u14_0]]},
- {x:"Sample hotel,| sample dukaan.| Bada order,| ek mauka.",sh:[[0,u14_1]]},
- {x:"Maine AI se kaha.| Chhoti email.| Ek reason hum kyun.| Aur aage ka saaf step.",sh:[[0,u14_2]]},
- {x:"AI ka reason.| Har batch haath se taaza,| sau percent desi ghee,| koi preservative nahi.",sh:[[0,u14_3]]},
- {x:"Aur aage ka step.| Kya main Thursday ko ek free sample box aapke desk par chhod doon?",sh:[[0,u14_4]]},
- {x:"Free sample ka idea,| sabse smart.| Taste karoge,| tabhi toh order doge.",sh:[[0,u14_5]]},
- {x:"Faisla.| Hired.| Das mein se aath.| Bas naam aur number khud bharna.",sh:[[0,u14_6]]},
- {x:"Is kaam ke tools.| Gmail,| Grammarly,| aur Canva brochure ke liye.",sh:[[0,u14_7]]},
- {x:"Agla kaam.| Camera nahi,| editor nahi.| Pandrah second ka reel ad.",sh:[[0,u14_8],[1.05,u14_e]]}];
+ {x:"Paanch sau dabbon ka shaadi order.| Sirf ek email se jeetna hai.",sh:[[0,u14_0]]},
+ {x:"AI ka reason.| Har batch haath se taaza,| sau percent desi ghee,| koi preservative nahi.",sh:[[0,u14_1]]},
+ {x:"Aur smart move.| Thursday ko free sample box.| Taste karoge,| tabhi toh order doge.",sh:[[0,u14_2]]},
+ {x:"Faisla.| Hired.| Das mein se aath.",sh:[[0,u14_3]]},
+ {x:"Tools.| Gmail,| Grammarly,| aur Canva.",sh:[[0,u14_4]]},
+ {x:"Ye us dost ko bhejo,| jo bade order ke peeche hai.",sh:[[0,u14_5],[1.05,u14_e]]}];

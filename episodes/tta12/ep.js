@@ -3,22 +3,16 @@ window.WIPEC=["#1E2D52","#FCA311"];window.CHIP="JOB 12 · Perfect price";window.
 const TH={bg:t=>{c.fillStyle='#14213D';c.fillRect(0,0,W,H);for(let i=0;i<7;i++){const x=80+i*150,sw=Math.sin(t*2+i)*.15;c.strokeStyle='rgba(255,255,255,.3)';c.lineWidth=3;c.beginPath();c.moveTo(x,0);c.lineTo(x,120+i%3*40);c.stroke();c.save();c.translate(x,120+i%3*40);c.rotate(sw);c.fillStyle='rgba(252,163,17,.35)';c.beginPath();c.moveTo(-40,0);c.lineTo(40,0);c.lineTo(40,90);c.lineTo(-40,90);c.closePath();c.fill();c.restore()}},card:"#1E2D52",cardInk:"#fff",ink:"#fff",acc:"#FCA311",font:"Anton"};
 window.COVER={l:[["₹450?", "#FCA311"], ["₹400?", "#fff"], ["AI CONFUSED", "#FCA311", 110]],tag:"JOB 12",bg:["#1E2D52",'#000'],fn:()=>TH.bg(0)};
 function u12_0(t,d){tHook(t,d,TH,["SAME SAWAAL", "DO JAWAB"],"Naye dabbe ka daam")}
-function u12_1(t,d){tHook(t,d,TH,["₹200", "BANANE KA KHARCHA"],"500g dry fruit mithai")}
-function u12_2(t,d){tPrompt(t,d,TH,"AI SE 2 BAAR POOCHA",["Same sawaal", "Ek number", "Ek reason"])}
-function u12_3(t,d){tAnswer(t,d,TH,"Pehla vs doosra jawab (Gemini)","1st time:  Price: ₹450\n2nd time:  Price: ₹400",64)}
-function u12_4(t,d){tList(t,d,TH,[["Reason samajhdar"], ["Margin socha"], ["Har baar alag number", false]])}
-function u12_5(t,d){tTwist(t,d,TH,"₹50 KA FARAK","Same sawaal, do alag jawab. Bharosa kis par?",'#FF4B4B')}
-function u12_6(t,d){tVerdict(t,d,TH,false,4,"Final daam aapka")}
-function u12_7(t,d){tTools(t,d,TH,["Google Sheets", "Vyapar", "ChatGPT"])}
-function u12_8(t,d){tNext(t,d,TH,"📦?","Delivered ya nahi aaya?")}u12_8.nochip=1;
+function u12_1(t,d){tAnswer(t,d,TH,"Pehla vs doosra jawab (Gemini)","1st time:  Price: ₹450\n2nd time:  Price: ₹400",64)}
+function u12_2(t,d){tTwist(t,d,TH,"₹50 KA FARAK","Same sawaal, do alag jawab. Bharosa kis par?",'#FF4B4B')}
+function u12_3(t,d){tVerdict(t,d,TH,false,4,"Final daam aapka")}
+function u12_4(t,d){tTools(t,d,TH,["Google Sheets", "Vyapar", "ChatGPT"])}
+function u12_5(t,d){kSend(t,d,TH,"Jo AI se daam poochta hai")}u12_5.nochip=1;
 function u12_e(t){kEndTTA(t)}u12_e.nochip=1;
 window.SEGS=[
- {x:"Naya dabba.| Banane ka kharcha do sau rupaye.| Bechein kitne mein?| AI se poocha.",sh:[[0,u12_0]]},
- {x:"Sample product.| Paanch sau gram dry fruit mithai.",sh:[[0,u12_1]]},
- {x:"Maine AI se same sawaal,| do baar poocha.| Ek number,| ek reason.",sh:[[0,u12_2]]},
- {x:"Pehli baar AI ne kaha,| saade chaar sau rupaye.| Doosri baar,| same sawaal par,| chaar sau rupaye.",sh:[[0,u12_3]]},
- {x:"Dono reason samajhdar lage.| Margin,| packaging,| wastage,| sab socha.",sh:[[0,u12_4]]},
- {x:"Par problem.| Same sawaal,| do alag jawab.| Pachaas rupaye ka farak.| Aap kis par bharosa karoge?",sh:[[0,u12_5]]},
- {x:"Faisla.| Fired.| Das mein se chaar.| Daam ka faisla apne hisaab se karo.",sh:[[0,u12_6]]},
- {x:"Is kaam ke tools.| Google Sheets,| Vyapar,| aur ChatGPT.| Par final number aapka.",sh:[[0,u12_7]]},
- {x:"Agla kaam.| Tracking bolta hai delivered.| Customer bolta hai aaya hi nahi.",sh:[[0,u12_8],[1.05,u12_e]]}];
+ {x:"Same sawaal,| do baar poocha.| AI ne do alag daam bataye.",sh:[[0,u12_0]]},
+ {x:"Naya dabba,| kharcha do sau rupaye.| Pehli baar AI bola saade chaar sau.| Doosri baar,| chaar sau.",sh:[[0,u12_1]]},
+ {x:"Pachaas rupaye ka farak.| Aap kis jawab par bharosa karoge?",sh:[[0,u12_2]]},
+ {x:"Faisla.| Fired.| Das mein se chaar.",sh:[[0,u12_3]]},
+ {x:"Tools.| Google Sheets,| Vyapar,| aur ChatGPT.| Par final daam aapka.",sh:[[0,u12_4]]},
+ {x:"Ye us dost ko bhejo,| jo AI se daam pooch kar product bechta hai.",sh:[[0,u12_5],[1.05,u12_e]]}];

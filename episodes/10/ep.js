@@ -15,13 +15,11 @@ function e7(t,d){steel();kHead([['Stop loss bekaar?','#fff',100],['Bilkul nahi.'
 function e8(t,d){steel();kHead([['Badi news se pehle','#fff',96]],t,330);kPill(540,780,760,170,AM,'CHHOTA SIZE','#2A1300',80,seg(t,.2,.4));c.font='900 70px Bitter';c.fillStyle='#fff';c.textAlign='center';c.globalAlpha=out(seg(t,d*.45,.3));c.fillText('ya phir',540,960);c.globalAlpha=1;kPill(540,1120,760,170,GN,'NO TRADE','#062814',80,seg(t,d*.55,.4))}
 function e9(t){steel();const k=out(seg(t,.05,.4));c.save();c.globalAlpha=k;c.fillStyle='#fff';rr(130,560,820,360,60);c.fill();c.beginPath();c.moveTo(300,910);c.lineTo(260,1030);c.lineTo(420,910);c.fill();c.fillStyle='#1B1E24';c.font='900 76px Bitter';c.textAlign='center';c.fillText('Aapke saath',540,720);c.fillText('hua hai kya?',540,830);c.restore();kPill(540,1180,560,120,AM,'Comment karo','#2A1300',58,seg(t,.4,.4))}
 function e10(t){kEnd(t)}e10.nochip=1;
+window.COVER={l:[["STOP LOSS", "#fff"], ["PHIR BHI", "#FF9A1F"], ["ZYADA LOSS?", "#fff", 150]],tag:'EP 10',bg:['#1B1E24','#000'],fn:()=>{steel()}};
 window.SEGS=[
  {x:'Stop loss lagaya tha.| Phir bhi loss| r:zyada kyun hua?',sh:[[0,e1]]},
- {x:'Socho, lift mein| dasve floor ka button dabaya.| Par lift tez thi.| Ruki seedha| r:aathve floor par.',sh:[[0,e2]]},
- {x:'Market mein isse kehte hain| r:slippage.',sh:[[0,e3]]},
- {x:'Aapne stop loss lagaya,| one point one zero zero zero par.| Achanak badi news aayi.| Price seedha kood gaya.| Trade band hua,| one point zero nine nine zero par.',sh:[[0,e4]]},
- {x:'r:Das r:pip extra loss!',sh:[[0,e5]]},
- {x:'Ye kab hota hai?| Badi news par.| Kam liquidity mein.| Aur Monday ke opening gap par.',sh:[[0,e6]]},
+ {x:'Lift mein| dasve floor ka button dabaya.| Lift tez thi.| Ruki seedha| r:aathve floor par.',sh:[[0,e2]]},
+ {x:'Market mein isse kehte hain| r:slippage.| Badi news,| kam liquidity,| aur Monday ka gap.',sh:[[0,e6]]},
  {x:'Toh kya stop loss bekaar hai?| g:Bilkul g:nahi.| Bina stop loss ke,| lift seedha r:ground r:floor jaati.',sh:[[0,e7]]},
- {x:'Bas, badi news se pehle| chhota size.| Ya phir,| g:no g:trade.',sh:[[0,e8]]},
- {x:'Comment karo,| aapke saath hua hai kya?',sh:[[0,e9],[1.05,e10]]}];
+ {x:'Aapke saath hua hai?| Comment karo.| Aur us dost ko bhejo,| jo bina stop loss trade karta hai.',sh:[[0,e9],[1.05,e10]]}];
+// short 25-35 s version, Dec 2026

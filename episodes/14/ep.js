@@ -15,13 +15,11 @@ function um7(t,d){umRain(t,60);kStamp('CORRELATION',YL,t,540,760,150);const k=se
 function um8(t){umRain(t,220);[0,1,2].forEach(i=>umbrella(220+i*320,900+Math.sin(t*2+i)*10,[BL,'#B07CFF',GN][i],1,t));kHead([['Teen chhatri,','#fff',110],['ek hi chhed?',YL,110]],t,300)}
 function um9(t){umRain(t,80);kHead([['Agla trade lene se pehle:','#fff',80]],t,340);kCard(540,880,860,420,'#101A2C',YL,[['Nayi bet hai?',GN,84,-80],['ya',  '#C9D6EA',50,10],['wahi bet dobara?',RD,84,95]],seg(t,.3,.4))}
 function um10(t){kEnd(t)}um10.nochip=1;
+window.COVER={l:[["3 TRADE", "#fff"], ["TEENO", "#FFC93C"], ["DOOBE!", "#FF5A5A", 220]],tag:'EP 14',bg:['#0E1A2B','#000'],fn:()=>{umRain(1)}};
 window.SEGS=[
  {x:'Teen alag trade liye.| r:Teeno ek saath doob gaye.| Kyun?',sh:[[0,um1]]},
- {x:'Kyunki wo teen trade| the hi nahi.| Ek hi trade tha.',sh:[[0,um2]]},
- {x:'E-U-R U-S-D kharida.| G-B-P U-S-D kharida.| A-U-D U-S-D kharida.',sh:[[0,um3]]},
- {x:'Dhyan se dekho.| Teeno mein,| aap r:dollar r:bech rahe ho.',sh:[[0,um4]]},
- {x:'Dollar strong hua,| toh teeno ek saath| neeche ja sakte hain.',sh:[[0,um5]]},
- {x:'Aapne socha, risk ek percent hai.| Asli risk,| r:teen r:percent ke kareeb.',sh:[[0,um6]]},
- {x:'Isse kehte hain| currency correlation.| Aur ye time ke saath| badalta rehta hai.',sh:[[0,um7]]},
- {x:'Teen chhatri lene ka kya fayda,| agar teeno mein| ek hi jagah chhed hai?',sh:[[0,um8]]},
- {x:'Agla trade lene se pehle poocho.| Ye nayi bet hai,| ya wahi bet dobara?',sh:[[0,um9],[1.05,um10]]}];
+ {x:'E-U-R U-S-D,| G-B-P U-S-D,| A-U-D U-S-D.| Teeno mein| aap r:dollar r:bech rahe ho.',sh:[[0,um4]]},
+ {x:'Socha risk ek percent.| Asli risk,| r:teen r:percent ke kareeb.| Isse kehte hain correlation.',sh:[[0,um6]]},
+ {x:'Teen chhatri ka kya fayda,| agar teeno mein| ek hi jagah chhed hai?',sh:[[0,um8]]},
+ {x:'Ye us dost ko bhejo,| jo ek saath teen trade leta hai.',sh:[[0,um9],[1.05,um10]]}];
+// short 25-35 s version, Dec 2026

@@ -12,12 +12,11 @@ function q6(t,d){const g=c.createLinearGradient(0,0,0,H);g.addColorStop(0,'#2A0F
 function q7(t,d){trackBg(t);kPill(540,620,820,150,'#fff','ZYADA TRADES','#111',72,seg(t,.15,.35));c.font='900 160px "DM Sans"';c.fillStyle=YL;c.textAlign='center';c.globalAlpha=out(seg(t,.4,.3));c.fillText('≠',540,860);c.globalAlpha=1;kPill(540,1000,820,150,GN,'ZYADA KAMAI','#062814',72,seg(t,.55,.35));kPill(540,1220,700,110,RD,'Sirf zyada charges','#fff',54,seg(t,d*.55,.35))}
 function q8(t,d){const g=c.createLinearGradient(0,0,W,H);g.addColorStop(0,'#FF2E93');g.addColorStop(1,'#FF9A00');c.fillStyle=g;c.fillRect(0,0,W,H);c.save();c.rotate(-.06);c.font='900 150px Anton';c.fillStyle='#fff';c.textAlign='center';c.fillText('ZERO',560,620);c.fillText('COMMISSION!',560,790);c.restore();c.font='800 34px "DM Sans"';c.fillStyle='rgba(255,255,255,.75)';c.textAlign='center';c.fillText('*spread applies',540,900);const p=io(seg(t,d*.35,d*.4)),mx=lerp(240,540,p),my=lerp(1150,1000,p);c.save();c.beginPath();c.arc(mx,my,190,0,7);c.clip();c.fillStyle='#fff';c.fillRect(0,0,W,H);c.fillStyle='#111';c.font='900 120px Anton';c.fillText('SPREAD?',mx,my+40);c.restore();c.strokeStyle='#222';c.lineWidth=22;c.beginPath();c.arc(mx,my,190,0,7);c.stroke();c.lineWidth=34;c.lineCap='round';c.beginPath();c.moveTo(mx+135,my+135);c.lineTo(mx+260,my+260);c.stroke()}
 function q9(t){kEnd(t)}q9.nochip=1;
+window.COVER={l:[["TRADE KHOLA", "#fff"], ["SEEDHA", "#F4F1E8"], ["MINUS?", "#FFD23F", 230]],tag:'EP 11',bg:['#8A2A1C','#000'],fn:()=>{trackBg(1)}};
 window.SEGS=[
  {x:'Trade kholte hi| r:minus mein?| Aapki galti nahi hai.',sh:[[0,q1]]},
- {x:'Airport par dollar kharide hain kabhi?| Kharidne ka rate alag.| Bechne ka rate alag.| Beech ka paisa,| g:unki g:kamai.',sh:[[0,q2]]},
- {x:'Forex mein bhi same hota hai.| Isse kehte hain g:spread.',sh:[[0,q3]]},
- {x:'Kharidne ka rate,| one point one zero zero two.| Bechne ka rate,| one point one zero zero zero.| Farak, r:do r:pip.',sh:[[0,q4]]},
- {x:'Matlab race shuru hui,| aur aap r:do r:kadam r:peeche| se bhaag rahe ho.',sh:[[0,q5]]},
- {x:'Ab din mein bees trade karo.| r:Chaalis r:pip,| sirf charges mein gaye!',sh:[[0,q6]]},
- {x:'Zyada trade ka matlab| zyada kamai nahi.| Kai baar,| sirf r:zyada r:charges.',sh:[[0,q7]]},
- {x:'Zero commission wala ad dikhe,| toh ek cheez zaroor check karna.| g:Spread.',sh:[[0,q8],[1.05,q9]]}];
+ {x:'Airport par dollar ka| kharidne aur bechne ka rate alag hota hai.| Beech ka paisa,| g:unki g:kamai.',sh:[[0,q2]]},
+ {x:'Forex mein isse kehte hain g:spread.| Race shuru hui,| aur aap r:do r:kadam r:peeche.',sh:[[0,q5]]},
+ {x:'Din mein bees trade?| r:Chaalis r:pip,| sirf charges mein gaye!',sh:[[0,q6]]},
+ {x:'Zero commission ka ad dikhe,| toh spread zaroor check karo.| Aur ye us dost ko bhejo,| jo din bhar trade karta hai.',sh:[[0,q8],[1.05,q9]]}];
+// short 25-35 s version, Dec 2026

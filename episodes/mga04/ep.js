@@ -19,12 +19,13 @@ function p5(t,d){pBg(t);const k=io(seg(t,.1,d*.6));c.save();c.translate(540,850)
 function p6(t,d){pBg(t);kAB(t,d,{q:'Aap hote toh?',a:['Main un','7 MEIN HOTA'],b:['Ye game','KHELTA HI NAHI'],ca:pY,cb:pG})}
 function p7(t,d){pBg(t);pBig('A ya B?',540,620,240,pY,out(seg(t,.05,.35)));kPill(540,760,640,110,'#fff','COMMENT KARO','#111',58,seg(t,.3,.3));const k=out(seg(t,d*.4,.4));if(k>0){c.save();c.globalAlpha=k;c.fillStyle='#0B1020';rr(160,900,760,300,36);c.fill();c.strokeStyle=pR;c.lineWidth=6;rr(160,900,760,300,36);c.stroke();c.fillStyle=pM;c.font='900 40px "DM Sans"';c.textAlign='center';c.fillText('KAL KA CASE',540,980);c.fillStyle='#fff';c.font='900 58px "DM Sans"';c.fillText('Ye paisa gaya kahan?',540,1080);c.restore()}}p7.nochip=1;
 function p8(t){kEndMGA(t)}p8.nochip=1;
+const THX={bg:t=>{pBg(t)},card:'#0A0E1C',cardInk:'#fff',ink:'#fff',acc:pY,font:'Anton'};
+function zNext(t,d){mNext(t,d,THX,'BHEJO →',"Jo F&O mein paisa laga raha hai")}zNext.nochip=1;
+window.COVER={l:[["100 MEIN SE", "#fff"], ["93", "#FF3B3B", 300], ["HAARE", "#fff"]],tag:'CASE 04',bg:['#0A0E1C','#000'],fn:()=>{pBg(1)}};
 window.SEGS=[
- {x:'Kal ka jawab.| Sarkar ke ek bayaan ke mutabik,| wo tees lakh crore,| g:paanch g:din mein wapas aa gaye.| Jo darr kar nikle,| wo baahar khade dekhte reh gaye.',sh:[[0,p1]]},
- {x:'Aaj ka case,| sabse darawna.| SEBI ki ek study.',sh:[[0,p2]]},
- {x:'F and O mein trade karne wale,| har sau mein se r:teraanve log,| teen saal mein paisa haare.',sh:[[0,p3]]},
- {x:'Total nuksaan?| r:Ek r:lakh r:assi r:hazaar r:crore se zyada.| Ek aadmi ka average,| lagbhag do lakh rupaye.',sh:[[0,p4]]},
- {x:'Aur suniye.| Lagaataar loss ke baad bhi,| pachattar percent se zyada log| trading karte rahe.',sh:[[0,p5]]},
+ {x:'Sau mein se r:teraanve.| F and O traders,| teen saal mein paisa haare.',sh:[[0,p3]]},
+ {x:'SEBI ki study.| Total nuksaan,| r:ek r:lakh r:assi r:hazaar r:crore se zyada.| Average,| lagbhag do lakh rupaye.',sh:[[0,p4]]},
+ {x:'Aur lagaataar loss ke baad bhi,| pachattar percent se zyada log| trading karte rahe.',sh:[[0,p5]]},
  {x:'Aap hote toh?| A. Main un saat mein hota.| B. Main ye game hi nahi khelta.',sh:[[0,p6]]},
- {x:'Comment karo.| Kal bataunga,| ye paisa gaya kahan.',sh:[[0,p7],[1.05,p8]]}];
-// rebrand end card: Nifty Graph
+ {x:'Comment karo.| Aur us dost ko bhejo,| jo F and O mein paisa laga raha hai.',sh:[[0,zNext],[1.05,p8]]}];
+// short 25-35 s version, Dec 2026

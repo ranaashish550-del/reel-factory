@@ -18,13 +18,11 @@ function g7(t){gameBg(t);kHead([['Live jaane se pehle','#fff',96]],t,320);const 
 function g8(t,d){gameBg(t);const k=seg(t,.1,.35);c.save();c.globalAlpha=out(k);c.fillStyle='#fff';rr(120,420,840,300,40);c.fill();c.beginPath();c.moveTo(200,710);c.lineTo(170,800);c.lineTo(300,710);c.fill();c.fillStyle='#1B0A40';c.font='900 70px "DM Sans"';c.textAlign='center';c.fillText('Aaj hi deposit',540,550);c.fillText('karo bhai!',540,640);c.restore();kStamp('PAISA CHAHIYE',RD,t-d*.45,540,1050,120,-.08)}
 function g9(t,d){gameBg(t);kHead([['Us dost ko bhejo','#fff',100],['jo loan lene wala hai',YL,80]],t,330);const p=io(seg(t,.4,d*.6));c.save();c.translate(lerp(200,860,p),lerp(1200,820,p));c.rotate(-.5);c.fillStyle='#fff';c.beginPath();c.moveTo(80,0);c.lineTo(-70,-55);c.lineTo(-30,0);c.lineTo(-70,55);c.closePath();c.fill();c.restore()}
 function g10(t){kEnd(t)}g10.nochip=1;
+window.COVER={l:[["FOREX KE LIYE", "#fff"], ["₹0", "#FFD23F", 320], ["KAISE?", "#fff"]],tag:'EP 12',bg:['#3B1D78','#000'],fn:()=>{gameBg(1)}};
 window.SEGS=[
  {x:'Forex start karne ke liye| kitna paisa chahiye?| g:Zero.',sh:[[0,g1]]},
- {x:'Haan.| Pehle teen mahine,| ek rupaya bhi nahi.',sh:[[0,g2]]},
- {x:'Mahina one.| Basics seekho.| Pip, lot, leverage, stop loss.',sh:[[0,g3]]},
- {x:'Mahina two.| Demo account par practice karo.',sh:[[0,g4]]},
- {x:'Mahina three.| Pachaas demo trade likho.| Aur dekho,| rules follow hue ya nahi.',sh:[[0,g5]]},
- {x:'Uske baad bhi,| teen tarah ka paisa| r:kabhi r:mat lagana.| Loan ka paisa.| Emergency ka paisa.| Aur ghar ke kharche ka paisa.',sh:[[0,g6]]},
- {x:'Aur live jaane se pehle,| RBI ke rules| zaroor check karo.',sh:[[0,g7]]},
- {x:'Jo bole, aaj hi deposit karo,| usko aapki success nahi chahiye.| r:Aapka r:paisa chahiye.',sh:[[0,g8]]},
+ {x:'Pehle teen mahine,| ek rupaya bhi nahi.| Basics,| demo,| aur pachaas demo trade.',sh:[[0,g2]]},
+ {x:'Uske baad bhi,| teen tarah ka paisa| r:kabhi r:mat lagana.| Loan.| Emergency.| Ghar kharcha.',sh:[[0,g6]]},
+ {x:'Jo bole, aaj hi deposit karo,| usko aapki success nahi.| r:Aapka r:paisa chahiye.',sh:[[0,g8]]},
  {x:'Ye us dost ko bhejo,| jo loan lekar| trading karne wala hai.',sh:[[0,g9],[1.05,g10]]}];
+// short 25-35 s version, Dec 2026

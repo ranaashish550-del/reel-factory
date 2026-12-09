@@ -3,22 +3,16 @@ window.WIPEC=["#123620","#2ECC71"];window.CHIP="JOB 09 · Paisa kahan gaya?";win
 const TH={bg:t=>{c.fillStyle='#0E2416';c.fillRect(0,0,W,H);c.strokeStyle='rgba(46,204,113,.18)';c.lineWidth=2;c.beginPath();for(let x=0;x<W;x+=180){c.moveTo(x,0);c.lineTo(x,H)}for(let y=0;y<H;y+=60){c.moveTo(0,y);c.lineTo(W,y)}c.stroke();c.fillStyle='rgba(46,204,113,.35)';c.font='800 26px "DM Sans"';c.textAlign='left';'ABCDEF'.split('').forEach((a,i)=>c.fillText(a,i*180+80,40))},card:"#123620",cardInk:"#D8F3DC",ink:"#D8F3DC",acc:"#2ECC71",font:"Anton"};
 window.COVER={l:[["₹10,000", "#2ECC71"], ["GAYAB!", "#fff"], ["AI DHOONDEGA?", "#2ECC71", 110]],tag:"JOB 09",bg:["#123620",'#000'],fn:()=>TH.bg(0)};
 function u09_0(t,d){tHook(t,d,TH,["₹10,000", "GAYAB"],"Sales sheet mein gadbad")}
-function u09_1(t,d){tHook(t,d,TH,["SAMPLE", "7 DIN KI SALES"],"Cashier ka likha total")}
-function u09_2(t,d){tPrompt(t,d,TH,"AI KO MERA PROMPT",["Galti dhoondo", "Exactly kitna gayab?"])}
-function u09_3(t,d){tAnswer(t,d,TH,"AI ka jawab (Gemini)","Actual Total: ₹73,550\nCashier's Written Total: ₹63,550\nExactly ₹10,000 is missing from the written total.",50)}
-function u09_4(t,d){tList(t,d,TH,[["Sab jod ke dekha"], ["₹10,000 pakda"], ["Maine bhi check kiya: sahi"]])}
-function u09_5(t,d){tTwist(t,d,TH,"PERFECT","Second mein galti pakdi. Koi confusion nahi.","#2BD67B")}
-function u09_6(t,d){tVerdict(t,d,TH,true,10,"Season ka pehla 10/10")}
-function u09_7(t,d){tTools(t,d,TH,["Google Sheets", "Microsoft Excel", "Khatabook"])}
-function u09_8(t,d){tNext(t,d,TH,"⚖","Kya AI legal notice likh sakta hai?")}u09_8.nochip=1;
+function u09_1(t,d){tAnswer(t,d,TH,"AI ka jawab (Gemini)","Actual Total: ₹73,550\nCashier's Written Total: ₹63,550\nExactly ₹10,000 is missing from the written total.",50)}
+function u09_2(t,d){tTwist(t,d,TH,"PERFECT","Second mein galti pakdi. Koi confusion nahi.","#2BD67B")}
+function u09_3(t,d){tVerdict(t,d,TH,true,10,"Season ka pehla 10/10")}
+function u09_4(t,d){tTools(t,d,TH,["Google Sheets", "Microsoft Excel", "Khatabook"])}
+function u09_5(t,d){kSend(t,d,TH,"Jiska hisaab cashier likhta hai")}u09_5.nochip=1;
 function u09_e(t){kEndTTA(t)}u09_e.nochip=1;
 window.SEGS=[
- {x:"Ek hafte ki sales.| Cashier ne total likha.| Kuch gadbad hai.| Kya AI pakad lega?",sh:[[0,u09_0]]},
- {x:"Sample sheet.| Saat din ki sales,| aur neeche cashier ka likha total.",sh:[[0,u09_1]]},
- {x:"Maine AI se kaha.| Galti dhoondo,| aur batao exactly kitna gayab hai.",sh:[[0,u09_2]]},
- {x:"AI ne sab jod ke bataya.| Asli total,| tihattar hazaar paanch sau pachaas.| Cashier ne likha,| tirsath hazaar paanch sau pachaas.",sh:[[0,u09_3]]},
- {x:"Seedha jawab.| Exactly dus hazaar rupaye kam likhe gaye.| Maine khud bhi jod ke check kiya.| AI sahi tha.",sh:[[0,u09_4]]},
- {x:"Na lambi baat,| na confusion.| Second mein galti pakdi.",sh:[[0,u09_5]]},
- {x:"Faisla.| Hired.| Das mein se das.| Season ka pehla perfect score.",sh:[[0,u09_6]]},
- {x:"Is kaam ke tools.| Google Sheets,| Microsoft Excel,| aur Khatabook.",sh:[[0,u09_7]]},
- {x:"Agla kaam.| Sabse darawna.| Kya AI legal notice likh sakta hai?",sh:[[0,u09_8],[1.05,u09_e]]}];
+ {x:"Ek hafte ki sales sheet.| Dus hazaar rupaye gayab.| AI pakdega?",sh:[[0,u09_0]]},
+ {x:"AI ne sab joda.| Asli total,| tihattar hazaar paanch sau pachaas.| Cashier ne likha,| tirsath hazaar paanch sau pachaas.",sh:[[0,u09_1]]},
+ {x:"Exactly dus hazaar kam.| Humne khud jod kar check kiya.| AI sahi tha.",sh:[[0,u09_2]]},
+ {x:"Faisla.| Hired.| Das mein se das.",sh:[[0,u09_3]]},
+ {x:"Tools.| Google Sheets,| Microsoft Excel,| aur Khatabook.",sh:[[0,u09_4]]},
+ {x:"Ye us dukaan wale ko bhejo,| jiska hisaab cashier likhta hai.",sh:[[0,u09_5],[1.05,u09_e]]}];

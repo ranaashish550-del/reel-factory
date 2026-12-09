@@ -2,19 +2,15 @@
 window.WIPEC=["#FFFDF7","#C1121F"];window.CHIP="CASE 06 · Ek chitthi";window.TRANS=["flash", "up", "fade"];window.TSEED=4;
 const TH={bg:t=>{c.fillStyle='#EDE6D6';c.fillRect(0,0,W,H);c.strokeStyle='rgba(60,40,20,.08)';c.lineWidth=2;for(let y=300;y<H;y+=64){c.beginPath();c.moveTo(0,y);c.lineTo(W,y);c.stroke()}const f=cl(t/6);const q=c.createLinearGradient(0,H,0,H-900*f);q.addColorStop(0,'rgba(255,90,0,.55)');q.addColorStop(1,'rgba(255,90,0,0)');c.fillStyle=q;c.fillRect(0,H-900*f,W,900*f)},card:"#FFFDF7",cardInk:"#2B1D0E",ink:"#2B1D0E",acc:"#C1121F",font:"Bitter",bsz:170};
 window.COVER={l:[["EK CHITTHI", "#C1121F"], ["−78%", "#2B1D0E", 230], ["EK DIN MEIN", "#C1121F", 120]],tag:"CASE 06",bg:["#FFFDF7",'#000'],fn:()=>TH.bg(1)};
-function v06_0(t,d){mBig(t,d,TH,"PICHHLE CASE KA JAWAB","RISKY","expiry options, doosri taraf machines","#fff")}
-function v06_1(t,d){mBig(t,d,TH,"7 JANUARY 2009","SATYAM","India ki badi IT company",null)}
-function v06_2(t,d){mLines(t,d,TH,"EK CHITTHI",["Chairman ka confession", "Saalon ke jhoothe profit", "Accounts mein gadbad"])}
-function v06_3(t,d){mBig(t,d,TH,"SHARE · EK DIN MEIN","−78%","lagbhag",null)}
-function v06_4(t,d){mBig(t,d,TH,"7 JANUARY 2009","SATYAM","India ki badi IT company",null)}
-function v06_5(t,d){TH.bg(t);kAB(t,d,{q:'Aap hote toh?',a:["Sasta hai,","AUR KHAREEDO"],b:["Turant","NIKLO"],ca:"#C1121F",cb:'#2BD67B'})}
-function v06_6(t,d){mNext(t,d,TH,"AGLA CASE","India ka Big Bull")}v06_6.nochip=1;
+function v06_0(t,d){mBig(t,d,TH,"SHARE · EK DIN MEIN","−78%","lagbhag",null)}
+function v06_1(t,d){mLines(t,d,TH,"EK CHITTHI",["Chairman ka confession", "Saalon ke jhoothe profit", "Accounts mein gadbad"])}
+function v06_2(t,d){mBig(t,d,TH,"7 JANUARY 2009","SATYAM","India ki badi IT company",null)}
+function v06_3(t,d){TH.bg(t);kAB(t,d,{q:'Aap hote toh?',a:["Sasta hai,","AUR KHAREEDO"],b:["Turant","NIKLO"],ca:"#C1121F",cb:'#2BD67B'})}
+function v06_4(t,d){mNext(t,d,TH,"BHEJO →","Jo bada naam dekh kar lagata hai")}v06_4.nochip=1;
 function v06_e(t){kEndMGA(t)}v06_e.nochip=1;
 window.SEGS=[
- {x:"Pichhle case ka jawab.| Expiry wale options,| sabse risky games mein se ek hain.| Doosri taraf aksar badi machines hoti hain.",sh:[[0,v06_0]]},
- {x:"Aaj ka case.| Saat January,| do hazaar nau.| India ki ek badi IT company,| Satyam.",sh:[[0,v06_1]]},
- {x:"Shareholders ko lagta tha,| sab badhiya chal raha hai.| Phir chairman ki ek chitthi aayi.",sh:[[0,v06_2]]},
- {x:"Chitthi mein maana gaya,| saalon se accounts mein jhoothe profit dikhaye gaye the.",sh:[[0,v06_3]]},
- {x:"Usi din share lagbhag atthattar percent gir gaya.| Ek din mein.",sh:[[0,v06_4]]},
- {x:"Aap Satyam ke shareholder hote?| A.| Sasta hai,| aur khareedte.| B.| Turant nikal jaate.",sh:[[0,v06_5]]},
- {x:"Comment karo.| Agla case,| India ka Big Bull.",sh:[[0,v06_6],[1.05,v06_e]]}];
+ {x:"Ek chitthi.| Aur ek hi din mein share lagbhag atthattar percent gir gaya.",sh:[[0,v06_0]]},
+ {x:"Saat January,| do hazaar nau.| Satyam ke chairman ne chitthi mein maana,| saalon tak accounts mein jhoothe profit dikhaye gaye.",sh:[[0,v06_1]]},
+ {x:"Shareholders sochte the sab badhiya hai.| Ek din mein,| sab ulta.",sh:[[0,v06_2]]},
+ {x:"Aap shareholder hote?| A.| Sasta hai,| aur khareedte.| B.| Turant nikal jaate.",sh:[[0,v06_3]]},
+ {x:"Comment karo.| Aur us dost ko bhejo,| jo sirf bada naam dekh kar paisa lagata hai.",sh:[[0,v06_4],[1.05,v06_e]]}];

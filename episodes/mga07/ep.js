@@ -2,19 +2,15 @@
 window.WIPEC=["#2A211A","#FF9F1C"];window.CHIP="CASE 07 · Big Bull";window.TRANS=["glitch", "bars", "fade"];window.TSEED=5;
 const TH={bg:t=>{c.fillStyle='#1A1410';c.fillRect(0,0,W,H);const r=rng(Math.floor(t*12));for(let i=0;i<60;i++){c.fillStyle=`rgba(255,255,255,${r()*.06})`;c.fillRect(0,r()*H,W,2)}c.fillStyle='rgba(255,230,180,.06)';c.font='900 300px Bitter';c.textAlign='center';c.fillText('1992',540,1700);c.fillStyle='rgba(255,60,60,.8)';c.font='800 30px "DM Sans"';c.textAlign='left';if(Math.floor(t*2)%2)c.fillText('● REC',60,140);c.fillStyle='rgba(255,255,255,.6)';c.fillText('PLAY ▶',880,140)},card:"#2A211A",cardInk:"#FFE8C2",ink:"#FFE8C2",acc:"#FF9F1C",font:"Bitter",bsz:170};
 window.COVER={l:[["1992", "#FF9F1C", 230], ["BIG BULL", "#FFE8C2"]],tag:"CASE 07",bg:["#2A211A",'#000'],fn:()=>TH.bg(1)};
-function v07_0(t,d){mBig(t,d,TH,"PICHHLE CASE KA JAWAB","SASTA ≠ ACHHA","girta share hamesha sasta nahi","#fff")}
-function v07_1(t,d){mBig(t,d,TH,"1992","BIG BULL","sabke munh par ek naam",null)}
-function v07_2(t,d){mLines(t,d,TH,"KHULASA",["Bank system ka paisa", "Shares upar dhakele", "Phir scam bahar"])}
-function v07_3(t,d){mBig(t,d,TH,"SCAM KE BAAD","CRASH","hazaaron chhote investors fase",null)}
-function v07_4(t,d){mBig(t,d,TH,"1992","BIG BULL","sabke munh par ek naam",null)}
-function v07_5(t,d){TH.bg(t);kAB(t,d,{q:'Aap hote toh?',a:["Big Bull ke","SHARES LO"],b:["Hype se","DOOR RAHO"],ca:"#FF9F1C",cb:'#2BD67B'})}
-function v07_6(t,d){mNext(t,d,TH,"AGLA CASE","Jab poori duniya ek saath giri")}v07_6.nochip=1;
+function v07_0(t,d){mBig(t,d,TH,"1992","BIG BULL","sabke munh par ek naam",null)}
+function v07_1(t,d){mLines(t,d,TH,"KHULASA",["Bank system ka paisa", "Shares upar dhakele", "Phir scam bahar"])}
+function v07_2(t,d){mBig(t,d,TH,"SCAM KE BAAD","CRASH","hazaaron chhote investors fase",null)}
+function v07_3(t,d){TH.bg(t);kAB(t,d,{q:'Aap hote toh?',a:["Big Bull ke","SHARES LO"],b:["Hype se","DOOR RAHO"],ca:"#FF9F1C",cb:'#2BD67B'})}
+function v07_4(t,d){mNext(t,d,TH,"BHEJO →","Jo trending share ke peeche hai")}v07_4.nochip=1;
 function v07_e(t){kEndMGA(t)}v07_e.nochip=1;
 window.SEGS=[
- {x:"Pichhle case ka jawab.| Jo sasta hai soch kar Satyam mein ghuse,| unhone dekha share aur neeche gaya.| Girta share hamesha sasta nahi hota.",sh:[[0,v07_0]]},
- {x:"Aaj ka case.| Unees sau baanve.| Ek naam,| poore desh mein mashhoor.| Harshad Mehta.",sh:[[0,v07_1]]},
- {x:"Unke chune shares tezi se bhaagte.| Log unhe Big Bull kehne lage.",sh:[[0,v07_2]]},
- {x:"Phir khulasa hua.| Bank system ke paise se market chalaya ja raha tha.",sh:[[0,v07_3]]},
- {x:"Scam saamne aate hi,| market bura gira.| Hazaaron chhote investors fas gaye.",sh:[[0,v07_4]]},
- {x:"Aap us time hote?| A.| Big Bull ke shares khareedte.| B.| Hype se door rehte.",sh:[[0,v07_5]]},
- {x:"Comment karo.| Agla case.| Jab poori duniya ek saath giri.",sh:[[0,v07_6],[1.05,v07_e]]}];
+ {x:"Unees sau baanve.| Ek aadmi ko poora desh Big Bull kehta tha.",sh:[[0,v07_0]]},
+ {x:"Harshad Mehta ke shares tezi se bhaagte.| Phir khulasa hua.| Bank system ke paise se market chalaya ja raha tha.",sh:[[0,v07_1]]},
+ {x:"Scam saamne aaya,| market bura gira.| Hazaaron chhote investors fas gaye.",sh:[[0,v07_2]]},
+ {x:"Aap hote toh?| A.| Big Bull ke shares khareedte.| B.| Hype se door rehte.",sh:[[0,v07_3]]},
+ {x:"Comment karo.| Aur us dost ko bhejo,| jo har trending share ke peeche bhaagta hai.",sh:[[0,v07_4],[1.05,v07_e]]}];

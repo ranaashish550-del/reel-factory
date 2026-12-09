@@ -11,13 +11,11 @@ function ck7(t){cockpit(t);clip(t,5,-1);const k=seg(t,.2,.35);if(k>0){c.save();c
 function ck8(t,d){cockpit(t);const n=Math.round(50*io(seg(t,.2,d*.45)));kCard(540,860,800,300,'#0A0D10',LM,[['DEMO TESTS',LM,48,-80],[n+'/50','#fff',130,30]],1);kCard(540,1240,880,220,CR,null,[['2 ball par chhakka','#14191F',56,-40],['≠ batsman','#C0392B',64,40]],seg(t,d*.55,.35),.02)}
 function ck9(t){cockpit(t);clip(t,5,-1);if(t>.3&&t<.5){c.fillStyle='rgba(255,255,255,'+(1-(t-.3)/.2)+')';c.fillRect(0,0,W,H)}kPill(540,420,640,140,RD,'Screenshot lo!','#fff',70,seg(t,.4,.35))}
 function ck10(t){kEnd(t)}ck10.nochip=1;
+window.COVER={l:[["TRADE SE PEHLE", "#fff"], ["5 LINE", "#9BE15D", 260], ["LIKHO", "#fff"]],tag:'EP 17',bg:['#0C1116','#000'],fn:()=>{cockpit(1)}};
 window.SEGS=[
  {x:'Trade lene se pehle,| ye paanch line likho.| Nahi likh sakte,| toh r:trade r:mat lo.',sh:[[0,ck1]]},
- {x:'Line one.| Kaunsa pair?| Sirf ek.',sh:[[0,ck2]]},
- {x:'Line two.| Trend kya hai?| Upar, neeche,| ya samajh nahi aa raha?',sh:[[0,ck3]]},
- {x:'Line three.| Entry kyun?| Mann kiya,| ye koi reason nahi hai.',sh:[[0,ck4]]},
- {x:'Line four.| Galat hua,| toh kahan niklunga?',sh:[[0,ck5]]},
- {x:'Line five.| Kitna khone ko| taiyaar hoon?',sh:[[0,ck6]]},
- {x:'Bas.| Yahi aapki pehli strategy hai.',sh:[[0,ck7]]},
- {x:'Ab ise demo par| pachaas baar test karo.| Kyunki do ball par chhakka maarne se,| koi batsman nahi ban jaata.',sh:[[0,ck8]]},
- {x:'Screenshot le lo.| Abhi.',sh:[[0,ck9],[1.05,ck10]]}];
+ {x:'Ek, kaunsa pair.| Do, trend kya hai.| Teen, entry kyun?| Mann kiya,| koi reason nahi.',sh:[[0,ck4]]},
+ {x:'Chaar, galat hua toh kahan niklunga?| Paanch, kitna khone ko taiyaar hoon?',sh:[[0,ck6]]},
+ {x:'Yahi aapki pehli strategy hai.| Demo par| pachaas baar test karo.',sh:[[0,ck7]]},
+ {x:'Screenshot lo.| Aur us dost ko bhejo,| jo bina plan trade karta hai.',sh:[[0,ck9],[1.05,ck10]]}];
+// short 25-35 s version, Dec 2026
