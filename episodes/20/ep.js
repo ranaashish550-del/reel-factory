@@ -1,4 +1,4 @@
-// Episode 20: 30-day zero-rupee challenge — retro pixel video game, final boss "Aap khud".
+// Episode 20: 30-day zero-rupee challenge — retro pixel video game, final boss "Aap khud". (v2)
 window.WIPEC=['#120A2E','#FF2BD6'];window.CHIP='EP 20 · 30 din challenge';
 const MG='#FF2BD6',CY='#2BF0FF',YL='#FFE62B',GN='#3CFF6B',RD='#FF3B3B';
 function rgBg(t){c.fillStyle='#0A0620';c.fillRect(0,0,W,H);c.strokeStyle='rgba(255,43,214,.35)';c.lineWidth=3;const hz=1150;for(let i=-10;i<=10;i++){c.beginPath();c.moveTo(540,hz);c.lineTo(540+i*180,H);c.stroke()}for(let k=0;k<12;k++){const p=((k/12)+t*.3)%1,y=hz+p*p*(H-hz);c.beginPath();c.moveTo(0,y);c.lineTo(W,y);c.stroke()}const g=c.createLinearGradient(0,600,0,hz);g.addColorStop(0,'rgba(255,43,214,0)');g.addColorStop(1,'rgba(255,43,214,.25)');c.fillStyle=g;c.fillRect(0,600,W,hz-600);c.fillStyle='rgba(0,0,0,.18)';for(let y=0;y<H;y+=6)c.fillRect(0,y,W,2)}
