@@ -68,15 +68,16 @@ def speak(text):
                     print('  retry:', err, flush=True)
                     if e.code in (400, 404):
                         break
-                    time.sleep(12 * (attempt + 1))
+                    time.sleep(30 * (attempt + 1) if '429' in str(err) else 12 * (attempt + 1))
                 except Exception as e:
                     err = f'{model}/{how}: {e}'
                     print('  retry:', err, flush=True)
-                    time.sleep(12 * (attempt + 1))
+                    time.sleep(30 * (attempt + 1) if '429' in str(err) else 12 * (attempt + 1))
     sys.exit('Voice failed: ' + str(err))
 
 audio, times, t = [np.zeros(int(LEAD * SR), np.float32)], [], LEAD
 for n, p in enumerate(paras):
+    if n: time.sleep(6)  # gentle pace: stay under the voice quota
     x, used = speak(p)
     times.append([round(t, 2), round(t + len(x) / SR, 2)])
     audio += [x, np.zeros(int(GAP * SR), np.float32)]
