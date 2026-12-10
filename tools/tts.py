@@ -91,6 +91,38 @@ def split_whole(x, n):
     pts = [0] + [((a + b) // 2) * w for _, a, b in cut] + [len(x)]
     return [trim(x[pts[k]:pts[k + 1]]) for k in range(n)]
 
+
+def split_aligned(x, paras):
+    """Split one take at pauses closest to where each paragraph should end (by word count).
+    Short paragraphs have sentence pauses as long as paragraph pauses, so 'longest pauses' alone can misplace cuts."""
+    n = len(paras); w = int(.02 * SR)
+    fr = np.sqrt(np.convolve(x * x, np.ones(w) / w, 'same'))[::w]
+    quiet = fr < 0.012; runs = []; i = 0
+    while i < len(quiet):
+        if quiet[i]:
+            j = i
+            while j < len(quiet) and quiet[j]: j += 1
+            if j - i >= 5 and i > 0 and j < len(quiet): runs.append(((i + j) / 2, j - i))
+            i = j
+        else: i += 1
+    loud = np.where(~quiet)[0]
+    if len(loud) == 0 or len(runs) < n - 1: return None
+    s0, s1 = loud[0], loud[-1]
+    words = [len(p.split()) for p in paras]; tot = sum(words); cum = 0; cuts = []; last = s0
+    for k in range(n - 1):
+        cum += words[k]; exp = s0 + (s1 - s0) * cum / tot; win = (s1 - s0) * 0.12
+        cand = [r for r in runs if r[0] > last + 10 and abs(r[0] - exp) <= win]
+        if not cand: cand = [r for r in runs if r[0] > last + 10]
+        if not cand: return None
+        best = max(cand, key=lambda r: r[1] - abs(r[0] - exp) / max(win, 1) * 6) if cand else None
+        cuts.append(best[0]); last = best[0]
+    pts = [0] + [int(c) * w for c in cuts] + [len(x)]
+    return [trim(x[pts[k]:pts[k + 1]]) for k in range(n)]
+
+def ok_loose(x, text):
+    words = len(text.split()); d = len(x) / SR
+    return words * 0.12 <= d <= words * 0.7 + 2.0
+
 clips, used = None, ''
 if os.environ.get('TTS_MODE', 'whole') == 'whole' and len(paras) > 1:
     try:
@@ -98,6 +130,8 @@ if os.environ.get('TTS_MODE', 'whole') == 'whole' and len(paras) > 1:
         c = split_whole(whole, len(paras))
         if c and all(ok_len(cl, p)[0] for cl, p in zip(c, paras)):
             clips = c; print(f'voice: one request for {len(paras)} paragraphs via {used}', flush=True)
+        elif (c2 := split_aligned(whole, paras)) and all(ok_loose(cl, p) for cl, p in zip(c2, paras)):
+            clips = c2; print(f'voice: one request, split by word position, via {used}', flush=True)
         else:
             print('voice: could not split the single take cleanly, falling back to one request per paragraph', flush=True)
     except SystemExit as e:
@@ -105,7 +139,7 @@ if os.environ.get('TTS_MODE', 'whole') == 'whole' and len(paras) > 1:
 if clips is None:
     clips = []
     for n, p in enumerate(paras):
-        if n: time.sleep(6)  # gentle pace: stay under the voice quota
+        if n: time.sleep(15)  # gentle pace: stay under the voice quota
         x, used = speak(p); clips.append(x)
 audio, times, t = [np.zeros(int(LEAD * SR), np.float32)], [], LEAD
 for n, x in enumerate(clips):
