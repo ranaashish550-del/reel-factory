@@ -39,6 +39,7 @@ function z7(t,d){zBg(t);kAB(t,d,{q:'Aap hote toh?',a:['Sab bech kar','NIKLO'],b:
 // 8. comment + tomorrow
 function z8(t,d){zBg(t);zBig('A ya B?',540,620,240,zY,out(seg(t,.05,.35)));kPill(540,760,640,110,'#fff','COMMENT KARO','#111',58,seg(t,.3,.3));const k=out(seg(t,d*.4,.4));if(k>0){c.save();c.globalAlpha=k;c.fillStyle='#0E1426';rr(160,900,760,300,36);c.fill();c.strokeStyle=zR;c.lineWidth=6;rr(160,900,760,300,36);c.stroke();c.fillStyle=zM;c.font='900 40px "DM Sans"';c.textAlign='center';c.fillText('KAL KA EPISODE',540,980);c.fillStyle='#fff';c.font='900 64px "DM Sans"';c.fillText('Aage kya hua?',540,1080);kMgaMark(540,1150,.0,0);c.restore()}}z8.nochip=1;
 function z9(t){kEndMGA(t)}z9.nochip=1;
+window.COVER={l:[["SENSEX", "#fff"], ["-13%", "#FF3B3B", 230], ["EK DIN MEIN", "#FFC21A"]],tag:'CASE 01',bg:['#05080F','#000'],fn:()=>{zBg(0,0,1)}};
 window.SEGS=[
  {x:'Teis March,| do hazaar bees.| Subah nau baj kar pandrah minute.| Aapka poora portfolio r:laal hai.',sh:[[0,z1]]},
  {x:'Ek ghante ke andar,| market r:das r:percent gira.| Trading paintaalees minute ke liye| r:rok di gayi.',sh:[[0,z2]]},
