@@ -13,6 +13,7 @@
 - Education only; RBI/SEBI/FEMA compliance; disclaimers in captions.
 
 ## Long YouTube videos (from 13 Dec 2026)
-- 2 per week per YouTube channel, Wed and Sun. 16:9, 6-8 min, new deep-dive topic.
-- Times: Rupee to Pip 8:00 PM, Nifty Graph 8:30 PM, Tiny Team AI 9:00 PM (old to new account).
+- 1 long video EVERY DAY on each of the 3 YouTube channels (RTP, Nifty Graph, Tiny Team AI).
+- All three at 2:30 PM IST. 16:9, 6-8 min (never under 6:00), new deep-dive topic each day.
+- Buffer: regularVideo, categoryId 27 (RTP, NG) / 28 (TTA). Never another brand's channel.
 - Built from longs/<name>/ (script.txt + ep.json) by workflow make-long.yml; release long-<name>.

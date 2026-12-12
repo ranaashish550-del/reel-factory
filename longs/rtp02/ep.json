@@ -1,0 +1,399 @@
+{
+ "brand": {
+  "name": "Rupee to Pip",
+  "bg1": "#07152A",
+  "bg2": "#030A16",
+  "acc": "#1FD286",
+  "acc2": "#FFB627",
+  "glow": "rgba(31,210,134,.14)"
+ },
+ "title": {
+  "tag": "LEVERAGE KA POORA SACH",
+  "lines": [
+   [
+    "₹1,000 SE",
+    "#FFFFFF",
+    160
+   ],
+   [
+    "₹1 LAKH KA TRADE?",
+    "#FFB627",
+    170
+   ],
+   [
+    "SACH YA JAAL",
+    "#FF4D5E",
+    190
+   ]
+  ],
+  "line": [
+   [
+    0,
+    0.2
+   ],
+   [
+    0.2,
+    0.3
+   ],
+   [
+    0.35,
+    0.15
+   ],
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.62,
+    0.35
+   ],
+   [
+    0.75,
+    0.75
+   ],
+   [
+    1,
+    0.9
+   ]
+  ]
+ },
+ "disclaimer": "For education only. Not financial advice. Trading is risky; use only RBI-authorised platforms.",
+ "scenes": [
+  {
+   "t": "cover"
+  },
+  {
+   "t": "list",
+   "title": "AAJ KI VIDEO",
+   "items": [
+    [
+     "Margin kya hai",
+     "dot"
+    ],
+    [
+     "Leverage kaise kaam karta hai",
+     "dot"
+    ],
+    [
+     "Margin call aur stop out",
+     "no"
+    ],
+    [
+     "Risk control ka formula",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "title": "NO PROMOTION",
+   "text": "Kisi broker ya app ka promotion nahi. Sirf samajh."
+  },
+  {
+   "t": "chapter",
+   "title": "MARGIN"
+  },
+  {
+   "t": "quote",
+   "q": "Margin = security deposit. Poori keemat nahi, sirf ek hissa."
+  },
+  {
+   "t": "vs",
+   "a": [
+    "POORA TRADE",
+    "₹1,00,000"
+   ],
+   "b": [
+    "AAPKA MARGIN",
+    "₹1,000"
+   ]
+  },
+  {
+   "t": "big",
+   "above": "BAAKI PAISA BROKER KA",
+   "v": "₹90,000",
+   "below": "Par nuksaan poora aapka",
+   "count": false
+  },
+  {
+   "t": "chapter",
+   "title": "LEVERAGE"
+  },
+  {
+   "t": "big",
+   "above": "₹1,000 MARGIN, ₹10,000 TRADE",
+   "v": "1:10",
+   "count": false,
+   "below": "Margin ke muqable trade kitna bada"
+  },
+  {
+   "t": "steps",
+   "title": "₹1,000 SE KITNA BADA TRADE",
+   "items": [
+    "1:10 = ₹10,000",
+    "1:100 = ₹1 lakh",
+    "1:500 = ₹5 lakh"
+   ]
+  },
+  {
+   "t": "vs",
+   "a": [
+    "NUKSAAN",
+    "Utna hi bada"
+   ],
+   "b": [
+    "FAAYDA",
+    "Bada"
+   ]
+  },
+  {
+   "t": "big",
+   "above": "MARKET AAPKI TARAF 1%",
+   "v": "+₹1,000",
+   "below": "Paisa double",
+   "col": "#1FD286",
+   "count": false
+  },
+  {
+   "t": "big",
+   "above": "MARKET KHILAAF 1%",
+   "v": "-₹1,000",
+   "below": "Poora paisa saaf",
+   "col": "#FF4D5E",
+   "count": false
+  },
+  {
+   "t": "big",
+   "above": "1:500 PAR SIRF",
+   "v": "0.2%",
+   "below": "Ulti chaal = account khatam",
+   "col": "#FF4D5E"
+  },
+  {
+   "t": "quote",
+   "q": "Leverage ameer nahi banata. Sirf speed badhata hai, dono taraf."
+  },
+  {
+   "t": "quote",
+   "q": "Ek din mein aadha account gaya, toh kya aap shaant rahoge?"
+  },
+  {
+   "t": "chapter",
+   "title": "MARGIN CALL AUR STOP OUT"
+  },
+  {
+   "t": "chart",
+   "title": "NUKSAAN BADHA, PAISA GHATA",
+   "pts": [
+    [
+     "Trade",
+     100.0
+    ],
+    [
+     "",
+     80.0
+    ],
+    [
+     "",
+     55.0
+    ],
+    [
+     "Margin call",
+     35.0,
+     "Aur paisa daalo!",
+     "#FFB627"
+    ]
+   ],
+   "col": "#FF4D5E"
+  },
+  {
+   "t": "warn",
+   "title": "STOP OUT",
+   "text": "Broker khud trade band karta hai, aksar sabse bure daam par."
+  },
+  {
+   "t": "warn",
+   "title": "SABSE BADI GALTI",
+   "text": "Margin call par aur paisa daalna, market palatne ki umeed mein."
+  },
+  {
+   "t": "vs",
+   "a": [
+    "NAYA TRADER",
+    "Margin call ka intezaar"
+   ],
+   "b": [
+    "PROFESSIONAL",
+    "Pehle se tay nuksaan, wahin exit"
+   ]
+  },
+  {
+   "t": "chapter",
+   "title": "INDIA MEIN LEVERAGE"
+  },
+  {
+   "t": "vs",
+   "a": [
+    "VIDESHI APPS",
+    "1:100, 1:500",
+    "RBI ke allowed raaste ke bahar"
+   ],
+   "b": [
+    "NSE / BSE",
+    "Margin exchange tay karta hai",
+    "Leverage kaafi kam"
+   ]
+  },
+  {
+   "t": "quote",
+   "q": "Itna zyada leverage madad nahi, jaal hai."
+  },
+  {
+   "t": "list",
+   "title": "AD DEKHA? PEHLE POOCHO",
+   "items": [
+    [
+     "Platform legal hai?",
+     "ok"
+    ],
+    [
+     "Nuksaan kaun uthayega?",
+     "no"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "title": "PAISA NIKAALNA",
+   "text": "Jamaa karna aasaan, nikaalna mushkil. Shikayat bhi mushkil."
+  },
+  {
+   "t": "chapter",
+   "title": "RISK CONTROL FORMULA"
+  },
+  {
+   "t": "big",
+   "above": "NIYAM 1: EK TRADE MEIN RISK",
+   "v": "1-2%",
+   "below": "₹1 lakh account = max ₹1,000-2,000",
+   "count": false
+  },
+  {
+   "t": "big",
+   "above": "NIYAM 2",
+   "v": "STOP LOSS PEHLE",
+   "below": "Trade lene se pehle, baad mein nahi",
+   "count": false,
+   "sz": 190
+  },
+  {
+   "t": "big",
+   "above": "NIYAM 3",
+   "v": "SIZE = STOP LOSS SE",
+   "below": "Leverage se nahi",
+   "count": false,
+   "sz": 170
+  },
+  {
+   "t": "steps",
+   "title": "EXAMPLE",
+   "items": [
+    "Account ₹1 lakh",
+    "Risk 1% = ₹1,000",
+    "Stop loss ₹100 / unit",
+    "Max 10 unit"
+   ]
+  },
+  {
+   "t": "quote",
+   "q": "Nuksaan pehle se pata. Ek trade account khatam nahi karega."
+  },
+  {
+   "t": "big",
+   "above": "₹10,000 ACCOUNT, 1% RISK",
+   "v": "₹100",
+   "below": "Chhota, par aapko market mein zinda rakhta hai",
+   "count": false
+  },
+  {
+   "t": "warn",
+   "title": "SLIPPAGE",
+   "text": "Badi news ya gap par stop loss exact daam par nahi lagta. Risk thoda kam rakho."
+  },
+  {
+   "t": "list",
+   "title": "SHURUAAT",
+   "items": [
+    [
+     "Demo ya chhota amount",
+     "ok"
+    ],
+    [
+     "Pehle niyam ki aadat",
+     "ok"
+    ],
+    [
+     "Jaldbaazi",
+     "no"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "title": "TRADING DIARY",
+   "items": [
+    "Kyun liya?",
+    "Stop loss kahan?",
+    "Kya seekha?"
+   ]
+  },
+  {
+   "t": "vs",
+   "a": [
+    "BURA",
+    "Bina samjhe, bina plan, bahut zyada leverage"
+   ],
+   "b": [
+    "THEEK",
+    "Samajh kar, plan ke saath, kam leverage"
+   ]
+  },
+  {
+   "t": "list",
+   "title": "RECAP",
+   "items": [
+    [
+     "Margin = deposit",
+     "dot"
+    ],
+    [
+     "Leverage: faayda aur nuksaan dono bade",
+     "no"
+    ],
+    [
+     "Margin call par aur paisa = galti",
+     "no"
+    ],
+    [
+     "Risk sirf 1-2%",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "t": "cta",
+   "title": "Sabse badi galti kya hai?",
+   "next": "Comment karo 👇"
+  },
+  {
+   "t": "cta",
+   "title": "Full leverage wale dost ko bhejo",
+   "next": "Subscribe: Rupee to Pip"
+  },
+  {
+   "t": "warn",
+   "title": "SIRF EDUCATION",
+   "text": "Financial advice nahi. Trading mein risk hai. Sirf RBI authorised platforms."
+  }
+ ]
+}

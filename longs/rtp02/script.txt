@@ -1,0 +1,81 @@
+Sirf ek hazaar rupaye se ek lakh ka trade. Sunne mein jaadu lagta hai. Isi jaadu ka naam hai leverage. Aur isi jaadu ki wajah se sabse zyada log apna poora account saaf karte hain. Aaj iska poora sach.
+
+Is video mein chaar cheezein. Margin kya hai. Leverage kya hai aur yeh kaise kaam karta hai. Margin call aur stop out kya hote hain. Aur aakhir mein, risk ko control karne ka ek seedha formula.
+
+Ek baat pehle. Yeh video kisi broker ya app ko promote nahi karti. Hum sirf samjha rahe hain, taaki aap andhere mein trade na karo.
+
+Pehla hissa. Margin kya hai?
+
+Margin ko ek deposit samjhiye. Jaise ghar kiraye par lete waqt security deposit dete ho. Ghar ki poori keemat nahi dete, bas ek hissa dete ho, taaki maalik ko bharosa rahe.
+
+Trading mein bhi yahi hota hai. Aap poore trade ki keemat nahi dete. Aap sirf ek chhota hissa, yaani margin, rakhte ho. Baaki ka trade broker ki taraf se khula hota hai.
+
+Ek aur example. Agar aap ek lakh ka trade sirf das hazaar margin se lete ho, toh baaki nabbe hazaar broker ki taraf se aata hai. Par nuksaan hua, toh woh poora aapke account se katega, broker ke paise se nahi.
+
+Doosra hissa. Leverage kya hai?
+
+Leverage batata hai ki aapke margin ke muqable trade kitna bada hai. Agar aapne ek hazaar rakhe aur trade das hazaar ka hai, toh leverage ek ke muqable das hai.
+
+Ab yahi ek hazaar, ek ke muqable sau leverage par, ek lakh ka trade ban jaata hai. Aur ek ke muqable paanch sau par, paanch lakh ka trade.
+
+Yahan tak sab achha lagta hai. Ab asli baat. Faayda bhi utna hi bada hota hai, aur nuksaan bhi.
+
+Example dekhiye. Aapne ek lakh ka trade kiya, sirf ek hazaar ke margin par. Market aapki taraf ek percent chala. Ek lakh ka ek percent hota hai ek hazaar. Matlab aapka paisa double.
+
+Ab ulta sochiye. Market aapke khilaaf ek percent chala. Ek hazaar ka nuksaan. Aur aapke paas tha hi ek hazaar. Poora paisa saaf, sirf ek percent ki chaal mein.
+
+Aur paanch sau guna leverage par? Sirf zero point do percent ki ulti chaal kaafi hai. Currency market mein itni chaal kuch hi minute mein ho sakti hai.
+
+Isliye leverage aapko ameer nahi banata. Yeh sirf speed badhata hai, dono taraf. Aur zyadatar naye traders ki gaadi galat taraf tez chalti hai.
+
+Ek sawaal khud se poochiye. Agar ek din mein account ka aadha paisa chala jaye, toh kya aap shaant reh paoge? Agar jawab nahi hai, toh aapka leverage bahut zyada hai.
+
+Teesra hissa. Margin call aur stop out.
+
+Jab aapka trade nuksaan mein jaata hai, toh aapka bacha hua paisa kam hota jaata hai. Ek point par broker kehta hai, aur paisa daalo, warna trade band. Isi ko margin call kehte hain.
+
+Agar aapne paisa nahi daala, aur nuksaan badhta raha, toh broker khud aapka trade band kar deta hai. Ise stop out kehte hain. Aksar yeh sabse bure daam par hota hai.
+
+Sabse khatarnaak galti yahi hai. Margin call aane par log aur paisa daal dete hain, is umeed mein ki market palat jayega. Aur kai baar woh paisa bhi chala jaata hai.
+
+Professional traders margin call aane hi nahi dete. Woh pehle se tay karte hain ki kitna nuksaan sehna hai, aur wahan trade band kar dete hain. Unke liye stop loss koi option nahi, niyam hai.
+
+Chautha hissa. India mein leverage ka sach.
+
+India mein legal raasta hai recognised exchanges, jaise NSE aur BSE, par currency derivatives. Yahan margin exchange tay karta hai, aur leverage videshi apps ke muqable kaafi kam hota hai.
+
+Videshi apps jo sau ya paanch sau guna leverage dete hain, woh RBI ke allowed raaste ke bahar hain. Itna zyada leverage dena aapki madad nahi, aapke liye jaal hai.
+
+Toh agar koi ad bole ki chhote paise se bada trade karo, toh pehle poochiye, yeh platform legal hai ya nahi? Aur itne leverage ka nuksaan kaun uthayega?
+
+Ek aur baat. Kai videshi apps mein paisa jamaa karna aasaan hota hai, par nikaalna mushkil. Aur agar kuch galat hua, toh Indian kanoon ke andar shikayat karna bhi mushkil ho sakta hai.
+
+Paanchwa hissa. Risk control ka seedha formula.
+
+Niyam ek. Ek trade mein apne account ka ek ya do percent se zyada risk mat lijiye. Matlab agar account mein ek lakh hain, toh ek trade mein zyada se zyada ek ya do hazaar ka nuksaan.
+
+Niyam do. Har trade se pehle stop loss tay kijiye. Yani kitna nuksaan hone par aap baahar niklenge. Trade lene ke baad nahi, pehle.
+
+Niyam teen. Trade ka size stop loss se tay kijiye, leverage se nahi. Pehle socho kitna kho sakte ho, phir uske hisaab se size chuno.
+
+Example se samjhiye. Account ek lakh. Risk ek percent, yani ek hazaar. Agar aapka stop loss itna door hai ki ek unit par sau rupaye ka nuksaan hoga, toh aap das unit tak hi le sakte ho.
+
+Is tarah aapka nuksaan pehle se pata hai. Market jo bhi kare, ek trade aapka account khatam nahi karega.
+
+Yeh formula chhote account par bhi kaam karta hai. Das hazaar ka account hai? Ek percent risk yaani sau rupaye. Chhota lagta hai, par yahi aapko agle saal tak market mein zinda rakhta hai.
+
+Aur yaad rakhiye, stop loss bhi har baar exact daam par nahi lagta. Badi news ya market gap par slippage ho sakta hai. Isliye risk thoda kam hi rakhiye.
+
+Aur sabse zaroori, demo ya chhote amount se shuru kijiye. Pehle niyam follow karne ki aadat banaiye, phir size badhaiye. Jaldbaazi market mein sabse mehngi cheez hai.
+
+Ek trading diary bhi rakhiye. Har trade ke baad likhiye, kyun liya, stop loss kahan tha, aur kya seekha. Ek mahine baad aapko apni galtiyan khud dikhne lagengi.
+
+Ab ek seedha sach. Leverage khud bura nahi hai. Bura hai bina samjhe, bina plan ke, bahut zyada leverage lena. Professional traders bhi leverage ko bahut savdhaani se use karte hain.
+
+Toh recap. Margin ek deposit hai. Leverage trade ko bada karta hai, faayda aur nuksaan dono. Margin call par aur paisa daalna aksar galti hai. Aur risk hamesha ek se do percent tak.
+
+Aapke hisaab se, naye trader ke liye sabse badi galti kya hai? Comment mein likhiye.
+
+Agar yeh video kaam ki lagi, toh us dost ko bhejiye jo full leverage par trade karta hai. Aur aise hi saaf baaton ke liye Rupee to Pip ko subscribe kijiye.
+
+Yeh video sirf education ke liye hai. Koi financial advice nahi. Trading mein risk hai, aur sirf RBI authorised platforms ka hi use kijiye.

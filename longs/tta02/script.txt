@@ -1,0 +1,81 @@
+Aapki dukaan par roz wahi sawaal aate hain. Kab tak khule ho? Order kab aayega? Payment kaise karein? Aaj aapko milenge das WhatsApp message templates, jo AI ki madad se bane hain, aur jinhe aap aaj hi copy kar sakte ho.
+
+Is video mein teen hisse hain. Pehla, WhatsApp Business ke woh teen tools jo zyadatar dukaan wale use hi nahi karte. Doosra, das ready templates. Teesra, AI se apne khud ke templates kaise banwayein, bina galti ke.
+
+Ek baat pehle. Yeh templates hamari sample mithai ki dukaan ke liye bane hain. Aap apni dukaan ka naam, timing aur details zaroor badal lena.
+
+Pehla hissa. WhatsApp Business ke teen kaam ke tools.
+
+Tool ek. Greeting message. Jab koi naya customer pehli baar message karta hai, toh usse apne aap ek swagat wala message chala jaata hai.
+
+Tool do. Away message. Jab dukaan band ho, toh customer ko apne aap jawab chala jaata hai ki aap kab wapas milenge. Customer ko lagta hai ki uski baat suni gayi.
+
+Tool teen. Quick replies. Aap kisi bhi lambe message ko ek chhote shortcut se save kar sakte ho. Phir slash type karke turant bhej sakte ho. Roz ke sawaalon ke liye yeh sabse kaam ka hai.
+
+Yeh teeno WhatsApp Business app ki Business tools wali setting mein milte hain. Ek baar set kijiye, aur roz ka time bachaiye.
+
+Inke saath ek aur cheez set kijiye, business profile. Dukaan ka address, timing, aur ek chhota description. Customer ko pehli nazar mein bharosa milta hai.
+
+Doosra hissa. Das ready templates.
+
+Har template ke saath hum batayenge ki use kab bhejna hai. Aap inhe quick replies mein save kar sakte ho, taaki ek click mein bhej sako.
+
+Template ek, swagat. Namaste, Mithaas Sweets mein aapka swagat hai. Aaj kya mangwana chahenge? Menu ke liye M likh kar bhejiye.
+
+Template do, dukaan band. Namaste, abhi dukaan band hai. Hum subah nau baje se raat nau baje tak khule rehte hain. Aapka message mil gaya hai, subah sabse pehle jawab denge.
+
+Template teen, order confirm. Dhanyavaad, aapka order mil gaya hai. Ek kilo kaju katli, total aath sau rupaye. Delivery shaam chhe baje tak. Kuch badalna ho toh bataiye.
+
+Template chaar, delivery update. Aapka order raste mein hai. Delivery partner ka number yeh hai. Agar dus minute se zyada der ho, toh humein zaroor bataiye.
+
+Delivery wala message customer ki sabse badi chinta door karta hai. Woh baar baar call nahi karta, aur aapka time bachta hai.
+
+Template paanch, payment ki yaad. Namaste, aapke pichhle order ka payment abhi baaki hai. Jab suvidha ho, is UPI par bhej dijiye. Pehle hi bhej diya ho toh is message ko ignore kijiye.
+
+Is template mein dhyan dijiye. Na koi dhamki, na koi sharm wali baat. Bas seedhi yaad, aur ignore karne ka option. Isse rishta bhi bachta hai.
+
+Template chhe, review maangna. Aapko hamari mithai kaisi lagi? Agar achhi lagi ho, toh Google par do line ka review likh dijiye. Aapka ek review humein bahut madad karta hai.
+
+Template saat, der ke liye maafi. Maafi chahte hain, aaj order mein der ho gayi. Aapka order bas pandrah minute mein pahunch raha hai. Aapke sabr ke liye dhanyavaad.
+
+Maafi wala message jaldi bhejiye. Customer ke poochne se pehle bata diya, toh gussa aadha ho jaata hai.
+
+Template aath, naya item. Naya aaya hai, kesar wala malai peda. Is hafte dukaan par taste karke dekhiye. Price aur photo ke liye P likh kar bhejiye.
+
+Template nau, tyohaar ki shubhkamnayein. Mithaas Sweets ki taraf se aapko aur aapke parivaar ko Diwali ki dher saari shubhkamnayein. Tyohaar par dukaan subah aath se raat das baje tak khuli rahegi.
+
+Dhyan dijiye, is message mein koi offer nahi likha. Ek test mein AI ne khud se bees percent off jod diya tha. Offer sirf tab likhiye jab aapne khud tay kiya ho.
+
+Template das, purane customer ka shukriya. Aap hamare saath ek saal se jude ho. Aapka dil se shukriya. Agli baar dukaan aayein toh hamari taraf se ek chhota sa sweet box zaroor lijiye.
+
+Yahan bhi, free gift ka vaada tabhi likhiye jab aap sach mein dene wale ho. Vaada todna ek galat review se bhi zyada nuksaan karta hai.
+
+Ek chhota tip. Templates mein customer ka naam jodiye. Namaste Rahul ji, sunne mein bilkul alag lagta hai. Bas naam sahi hona chahiye.
+
+Teesra hissa. AI se apne templates kaise banwayein.
+
+Step ek. AI ko apni dukaan ki poori jaankari dijiye. Naam, kya bechte ho, timing, payment ka tareeka, aur delivery ka area.
+
+Step do. Saaf likhiye kaisa tone chahiye. Jaise, chhota, namr, Hinglish mein, aur emoji kam.
+
+Step teen. Sabse zaroori. Likhiye ki koi offer, discount, ya daam apni taraf se mat jodna. Yeh ek line kaafi galtiyan rok deti hai.
+
+Step chaar. Har template ko bhejne se pehle padhiye. Naam, number, timing, aur har vaada check kijiye.
+
+AI ko ek baar mein saare das templates banane ko keh sakte ho. Phir jo pasand aaye, use apni bhasha mein thoda badal lijiye. Aapki awaaz aapke customer pehchaante hain.
+
+Ek example prompt. Meri mithai ki dukaan ke liye ek chhota WhatsApp message likho jo order confirm kare. Dukaan ka naam Mithaas. Tone namr aur Hinglish. Koi offer ya discount mat likhna.
+
+Ab ek zaroori baat broadcast ke baare mein. WhatsApp Business mein broadcast list ka message sirf unhi logon ko pahunchta hai, jinhone aapka number save kiya ho. Isliye customers se kahiye ki aapka number save karein.
+
+Aur spam mat kijiye. Roz roz offer bhejoge toh log block kar denge. Hafte mein ek ya do kaam ke message kaafi hain.
+
+Aur labels ka use kijiye. Naya customer, payment baaki, order ready. Isse aap ek nazar mein dekh sakte ho ki kisko kya bhejna hai.
+
+Toh recap. Teen tools: greeting, away message aur quick replies. Das templates: swagat se shukriya tak. Aur AI ke liye ek niyam: koi offer apni taraf se nahi.
+
+Inme se kaunsa template aapke sabse zyada kaam aayega? Comment mein number likhiye. Agli video mein usi par aur gehraai se baat karenge.
+
+Agar yeh video kaam ki lagi, toh kisi dukaan wale dost ko bhejiye. Aur Tiny Team AI ko subscribe kijiye.
+
+Yeh templates sample dukaan ke liye hain. Apni dukaan ki details zaroor badaliye, aur AI ka har jawab bhejne se pehle khud check kijiye.

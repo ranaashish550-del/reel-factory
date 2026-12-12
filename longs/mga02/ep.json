@@ -1,0 +1,368 @@
+{
+ "brand": {
+  "name": "Nifty Graph",
+  "bg1": "#0B1020",
+  "bg2": "#05070D",
+  "acc": "#FF3B3B",
+  "acc2": "#FFC21A",
+  "glow": "rgba(255,59,59,.16)"
+ },
+ "title": {
+  "tag": "MARKET GIRA, AB KYA?",
+  "lines": [
+   [
+    "INDIA KE",
+    "#FFFFFF",
+    140
+   ],
+   [
+    "5 BADE MARKET",
+    "#FFC21A",
+    180
+   ],
+   [
+    "SCAM",
+    "#FF3B3B",
+    240
+   ]
+  ]
+ },
+ "disclaimer": "Education only. No stock tips or buy/sell calls. Not investment advice. Jahan faisla final nahi, wahan sirf aarop. Paisa lagane se pehle SEBI-registered adviser se baat karein.",
+ "scenes": [
+  {
+   "t": "cover"
+  },
+  {
+   "t": "list",
+   "title": "HAR SCAM MEIN",
+   "items": [
+    [
+     "Khel kaise chala?",
+     "dot"
+    ],
+    [
+     "Pakda kaise gaya?",
+     "dot"
+    ],
+    [
+     "Aaj ka red flag",
+     "no"
+    ],
+    [
+     "End: 5 red flags checklist",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "title": "AAROP vs FAISLA",
+   "text": "Jahan faisla final nahi hai, wahan sirf aarop ki baat."
+  },
+  {
+   "t": "chapter",
+   "title": "1992: HARSHAD MEHTA"
+  },
+  {
+   "t": "steps",
+   "title": "KHEL KAISE CHALA (AAROP)",
+   "items": [
+    "Banks ke beech securities len den",
+    "System ki kamiyan",
+    "Bank ka paisa share market mein"
+   ]
+  },
+  {
+   "t": "chart",
+   "title": "BIG BULL KE SHARES",
+   "pts": [
+    [
+     "Shuru",
+     20
+    ],
+    [
+     "",
+     45
+    ],
+    [
+     "",
+     70
+    ],
+    [
+     "Peak",
+     100,
+     "Sab peeche bhaage",
+     "#FFC21A"
+    ]
+   ],
+   "col": "#2BD67B"
+  },
+  {
+   "t": "big",
+   "above": "APRIL 1992 KHULASA",
+   "v": "HAZAARON CR",
+   "below": "Banks ka paisa phasa, market bura gira",
+   "count": false
+  },
+  {
+   "t": "steps",
+   "title": "1992 KE BAAD",
+   "items": [
+    "SEBI ko zyada taakat",
+    "Electronic trading ki taraf",
+    "Naye niyam"
+   ]
+  },
+  {
+   "t": "warn",
+   "title": "RED FLAG 1",
+   "text": "Share sirf ek aadmi ke naam par bhaage, asli business wajah na dikhe."
+  },
+  {
+   "t": "chapter",
+   "title": "2001: KETAN PAREKH"
+  },
+  {
+   "t": "quote",
+   "q": "Circular trading: apne hi logon ke beech khareed bech, taaki demand dikhe.",
+   "by": "Aarop"
+  },
+  {
+   "t": "steps",
+   "title": "PAISA KAHAN SE",
+   "items": [
+    "Kuch banks se paisa",
+    "Ek co-operative bank bhi",
+    "Market gira, bank musibat mein"
+   ]
+  },
+  {
+   "t": "quote",
+   "q": "Sab ek share ke peeche bhaagein, toh aakhri wala sabse zyada phasta hai."
+  },
+  {
+   "t": "warn",
+   "title": "RED FLAG 2",
+   "text": "Chhote share mein achanak bahut zyada volume aur tezi, bina khabar ke."
+  },
+  {
+   "t": "chapter",
+   "title": "2009: SATYAM"
+  },
+  {
+   "t": "quote",
+   "q": "Saalon tak accounts mein jhootha cash aur profit.",
+   "by": "Chairman ki chitthi, 7 Jan 2009"
+  },
+  {
+   "t": "big",
+   "above": "USI DIN SHARE",
+   "v": "-78%",
+   "below": "Lagbhag. Jise safe maana, wahi sabse badi galti."
+  },
+  {
+   "t": "quote",
+   "q": "Bada naam safety ki guarantee nahi."
+  },
+  {
+   "t": "list",
+   "title": "SCAM KE BAAD",
+   "items": [
+    [
+     "Accounts par niyam sakht",
+     "ok"
+    ],
+    [
+     "Auditors par niyam sakht",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "title": "RED FLAG 3",
+   "text": "Number bahut achhe, par cash aur kamai ki asli tasveer saaf nahi."
+  },
+  {
+   "t": "chapter",
+   "title": "SAHARA"
+  },
+  {
+   "t": "big",
+   "above": "BOND JAISE INSTRUMENTS SE",
+   "v": "CRORE LOG",
+   "below": "Ne paisa jamaa kiya",
+   "count": false
+  },
+  {
+   "t": "steps",
+   "title": "MAAMLA",
+   "items": [
+    "SEBI: niyamon ke bina paisa",
+    "Supreme Court",
+    "2012: byaaj ke saath lautao"
+   ]
+  },
+  {
+   "t": "quote",
+   "q": "Saalon baad bhi log paisa wapas paane ka intezaar karte rahe."
+  },
+  {
+   "t": "list",
+   "title": "PAISA DAALNE SE PEHLE",
+   "items": [
+    [
+     "Kis regulator ke paas registered?",
+     "dot"
+    ],
+    [
+     "Jawab saaf nahi? Door raho",
+     "no"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "title": "RED FLAG 4",
+   "text": "Bina saaf registration, guaranteed return ka vaada, jaldi paisa jamaa karne ka zor."
+  },
+  {
+   "t": "chapter",
+   "title": "2025: JANE STREET"
+  },
+  {
+   "t": "big",
+   "above": "SEBI INTERIM ORDER, JULY 2025",
+   "v": "₹4,843 CR",
+   "below": "Impound",
+   "count": false
+  },
+  {
+   "t": "vs",
+   "a": [
+    "SEBI KA AAROP",
+    "Expiry ke din Bank Nifty upar neeche",
+    "Options mein faayda"
+   ],
+   "b": [
+    "COMPANY",
+    "Aaropon ko nahi maana",
+    "Interim order, final faisla nahi"
+   ]
+  },
+  {
+   "t": "quote",
+   "q": "Expiry ke din doosri taraf kaun hota hai? Aksar badi machines."
+  },
+  {
+   "t": "big",
+   "above": "SEBI STUDY: F&O MEIN",
+   "v": "ZYADATAR",
+   "below": "Individual traders ko nuksaan",
+   "col": "#FF3B3B",
+   "count": false,
+   "sz": 190
+  },
+  {
+   "t": "warn",
+   "title": "RED FLAG 5",
+   "text": "Plan expiry ke jackpot par tika hai? Sabse mushkil khel."
+  },
+  {
+   "t": "chapter",
+   "title": "PATTERN"
+  },
+  {
+   "t": "quote",
+   "q": "Scam pakda gaya, par tab tak paisa ja chuka tha."
+  },
+  {
+   "t": "list",
+   "title": "5 RED FLAGS CHECKLIST",
+   "items": [
+    [
+     "Daam bina wajah bhaag raha?",
+     "no"
+    ],
+    [
+     "Achanak bahut volume?",
+     "no"
+    ],
+    [
+     "Kamai aur cash saaf?",
+     "ok"
+    ],
+    [
+     "Registration saaf? Guaranteed return?",
+     "no"
+    ],
+    [
+     "Plan jackpot par?",
+     "no"
+    ]
+   ]
+  },
+  {
+   "t": "list",
+   "title": "SAWAAL 1-3",
+   "items": [
+    [
+     "Daam bina asli wajah?",
+     "no"
+    ],
+    [
+     "Volume bina khabar?",
+     "no"
+    ],
+    [
+     "Kamai aur cash saaf?",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "t": "list",
+   "title": "SAWAAL 4-5",
+   "items": [
+    [
+     "Registration saaf? Guaranteed return?",
+     "no"
+    ],
+    [
+     "Mera plan jackpot par?",
+     "no"
+    ]
+   ]
+  },
+  {
+   "t": "quote",
+   "q": "Ruk kar sochna kabhi nuksaan nahi karta."
+  },
+  {
+   "t": "big",
+   "above": "REGISTRATION CHECK",
+   "v": "sebi.gov.in",
+   "below": "Sirf ad ya influencer par bharosa nahi",
+   "count": false,
+   "sz": 190
+  },
+  {
+   "t": "big",
+   "above": "EK AUR AADAT",
+   "v": "DIVERSIFY",
+   "below": "Saara paisa ek jagah nahi",
+   "count": false,
+   "sz": 190
+  },
+  {
+   "t": "cta",
+   "title": "Sabse bada scam kaunsa?",
+   "next": "Comment karo aur Nifty Graph ko subscribe karo"
+  },
+  {
+   "t": "warn",
+   "title": "SIRF EDUCATION",
+   "text": "Koi stock tip ya advice nahi. Jahan faisla final nahi, wahan sirf aarop."
+  }
+ ]
+}

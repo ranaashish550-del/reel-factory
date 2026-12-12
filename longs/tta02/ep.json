@@ -1,0 +1,382 @@
+{
+ "brand": {
+  "name": "Tiny Team AI",
+  "bg1": "#0E1A12",
+  "bg2": "#050B07",
+  "acc": "#2BD67B",
+  "acc2": "#FFC21A",
+  "glow": "rgba(43,214,123,.14)"
+ },
+ "title": {
+  "tag": "COPY KARO, AAJ SE",
+  "lines": [
+   [
+    "WHATSAPP + AI",
+    "#FFFFFF",
+    150
+   ],
+   [
+    "10 MESSAGE",
+    "#2BD67B",
+    200
+   ],
+   [
+    "TEMPLATES",
+    "#FFC21A",
+    180
+   ]
+  ],
+  "line": [
+   [
+    0,
+    0.8
+   ],
+   [
+    0.2,
+    0.7
+   ],
+   [
+    0.4,
+    0.72
+   ],
+   [
+    0.55,
+    0.5
+   ],
+   [
+    0.7,
+    0.52
+   ],
+   [
+    0.85,
+    0.3
+   ],
+   [
+    1,
+    0.2
+   ]
+  ]
+ },
+ "disclaimer": "Templates sample dukaan ke liye. Apni details badaliye. AI ka har jawab bhejne se pehle khud check karein.",
+ "scenes": [
+  {
+   "t": "cover"
+  },
+  {
+   "t": "list",
+   "title": "AAJ KI VIDEO",
+   "items": [
+    [
+     "3 WhatsApp Business tools",
+     "dot"
+    ],
+    [
+     "10 ready templates",
+     "ok"
+    ],
+    [
+     "AI se apne templates, bina galti",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "title": "DHYAN RAHE",
+   "text": "Naam, timing aur details apni dukaan ki daalna."
+  },
+  {
+   "t": "chapter",
+   "title": "3 TOOLS"
+  },
+  {
+   "t": "big",
+   "above": "TOOL 1",
+   "v": "GREETING",
+   "below": "Naye customer ko apne aap swagat",
+   "count": false
+  },
+  {
+   "t": "big",
+   "above": "TOOL 2",
+   "v": "AWAY MESSAGE",
+   "below": "Dukaan band? Apne aap jawab",
+   "count": false,
+   "sz": 200
+  },
+  {
+   "t": "big",
+   "above": "TOOL 3",
+   "v": "QUICK REPLIES",
+   "below": "Slash type karo, message turant",
+   "count": false,
+   "sz": 200
+  },
+  {
+   "t": "steps",
+   "title": "KAHAN MILENGE",
+   "items": [
+    "WhatsApp Business",
+    "Settings",
+    "Business tools"
+   ]
+  },
+  {
+   "t": "list",
+   "title": "BUSINESS PROFILE",
+   "items": [
+    [
+     "Address",
+     "ok"
+    ],
+    [
+     "Timing",
+     "ok"
+    ],
+    [
+     "Chhota description",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "t": "chapter",
+   "title": "10 TEMPLATES"
+  },
+  {
+   "t": "quote",
+   "q": "Har template quick reply mein save karo. Ek click, message gaya."
+  },
+  {
+   "t": "quote",
+   "q": "Namaste, Mithaas Sweets mein swagat hai. Menu ke liye M bhejiye.",
+   "by": "Template 1: Swagat"
+  },
+  {
+   "t": "quote",
+   "q": "Abhi dukaan band hai. Subah 9 se raat 9. Subah sabse pehle jawab denge.",
+   "by": "Template 2: Dukaan band"
+  },
+  {
+   "t": "quote",
+   "q": "Order mil gaya: 1 kg kaju katli, ₹800. Delivery shaam 6 tak.",
+   "by": "Template 3: Order confirm"
+  },
+  {
+   "t": "quote",
+   "q": "Order raste mein hai. 10 min se zyada der ho toh bataiye.",
+   "by": "Template 4: Delivery update"
+  },
+  {
+   "t": "big",
+   "above": "DELIVERY UPDATE KA FAAYDA",
+   "v": "KAM CALLS",
+   "below": "Customer shaant, aapka time bacha",
+   "count": false
+  },
+  {
+   "t": "quote",
+   "q": "Pichhle order ka payment baaki hai. Bhej diya ho toh ignore kijiye.",
+   "by": "Template 5: Payment ki yaad"
+  },
+  {
+   "t": "vs",
+   "a": [
+    "NAHI",
+    "Dhamki",
+    "Sharminda karna"
+   ],
+   "b": [
+    "HAAN",
+    "Seedhi yaad",
+    "Ignore ka option"
+   ]
+  },
+  {
+   "t": "quote",
+   "q": "Mithai kaisi lagi? Google par do line ka review likh dijiye.",
+   "by": "Template 6: Review"
+  },
+  {
+   "t": "quote",
+   "q": "Maafi, aaj der ho gayi. Order 15 minute mein pahunch raha hai.",
+   "by": "Template 7: Maafi"
+  },
+  {
+   "t": "big",
+   "above": "DER HO GAYI?",
+   "v": "PEHLE BATAO",
+   "below": "Poochne se pehle, gussa aadha",
+   "count": false,
+   "sz": 190
+  },
+  {
+   "t": "quote",
+   "q": "Naya aaya: kesar malai peda. Price aur photo ke liye P bhejiye.",
+   "by": "Template 8: Naya item"
+  },
+  {
+   "t": "quote",
+   "q": "Diwali ki dher saari shubhkamnayein. Dukaan subah 8 se raat 10.",
+   "by": "Template 9: Tyohaar"
+  },
+  {
+   "t": "warn",
+   "title": "OFFER SIRF AAP LIKHO",
+   "text": "Ek test mein AI ne khud se 20% OFF jod diya tha."
+  },
+  {
+   "t": "quote",
+   "q": "Ek saal se saath ho, dil se shukriya. Agli baar chhota sweet box hamari taraf se.",
+   "by": "Template 10: Shukriya"
+  },
+  {
+   "t": "warn",
+   "title": "VAADA = SACH",
+   "text": "Free gift tabhi likho jab sach mein doge. Vaada todna sabse mehnga."
+  },
+  {
+   "t": "quote",
+   "q": "Namaste Rahul ji... naam se message apna lagta hai.",
+   "by": "Tip"
+  },
+  {
+   "t": "chapter",
+   "title": "AI SE APNE TEMPLATES"
+  },
+  {
+   "t": "list",
+   "title": "STEP 1: POORI JAANKARI",
+   "items": [
+    [
+     "Naam, kya bechte ho",
+     "dot"
+    ],
+    [
+     "Timing, payment",
+     "dot"
+    ],
+    [
+     "Delivery area",
+     "dot"
+    ]
+   ]
+  },
+  {
+   "t": "big",
+   "above": "STEP 2: TONE",
+   "v": "CHHOTA + NAMR",
+   "below": "Hinglish, emoji kam",
+   "count": false,
+   "sz": 190
+  },
+  {
+   "t": "big",
+   "above": "STEP 3: SABSE ZAROORI",
+   "v": "KOI OFFER NAHI",
+   "below": "Discount ya daam apni taraf se mat jodna",
+   "col": "#FF4D5E",
+   "count": false,
+   "sz": 190
+  },
+  {
+   "t": "list",
+   "title": "STEP 4: BHEJNE SE PEHLE",
+   "items": [
+    [
+     "Naam",
+     "ok"
+    ],
+    [
+     "Number",
+     "ok"
+    ],
+    [
+     "Timing",
+     "ok"
+    ],
+    [
+     "Har vaada",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "title": "EK BAAR MEIN",
+   "items": [
+    "AI se 10 templates",
+    "Pasand chuno",
+    "Apni bhasha mein badlo"
+   ]
+  },
+  {
+   "t": "quote",
+   "q": "Order confirm message likho. Naam Mithaas. Namr, Hinglish. Koi offer mat likhna.",
+   "by": "Example prompt"
+  },
+  {
+   "t": "warn",
+   "title": "BROADCAST",
+   "text": "Message sirf unhe pahunchta hai jinhone aapka number save kiya ho."
+  },
+  {
+   "t": "big",
+   "above": "SPAM NAHI",
+   "v": "HAFTE MEIN 1-2",
+   "below": "Kaam ke message kaafi hain",
+   "count": false
+  },
+  {
+   "t": "list",
+   "title": "LABELS",
+   "items": [
+    [
+     "Naya customer",
+     "dot"
+    ],
+    [
+     "Payment baaki",
+     "no"
+    ],
+    [
+     "Order ready",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "t": "list",
+   "title": "RECAP",
+   "items": [
+    [
+     "3 tools: greeting, away, quick replies",
+     "ok"
+    ],
+    [
+     "10 templates",
+     "ok"
+    ],
+    [
+     "AI niyam: koi offer apni taraf se nahi",
+     "no"
+    ]
+   ]
+  },
+  {
+   "t": "cta",
+   "title": "Kaunsa template sabse kaam ka?",
+   "next": "Comment mein number likho 👇"
+  },
+  {
+   "t": "cta",
+   "title": "Dukaan wale dost ko bhejo",
+   "next": "Subscribe: Tiny Team AI"
+  },
+  {
+   "t": "warn",
+   "title": "DHYAN RAHE",
+   "text": "Sample dukaan ke templates. Apni details badlo, AI ka jawab khud check karo."
+  }
+ ]
+}
