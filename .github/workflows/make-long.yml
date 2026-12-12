@@ -1,0 +1,48 @@
+name: make-long
+# Builds long 16:9 YouTube videos from longs/<name>/ (ep.json + script.txt) and publishes release long-<name>.
+on:
+  workflow_dispatch:
+    inputs:
+      names:
+        description: 'Long video folder names, space separated (e.g. rtp01 mga01)'
+        required: true
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      list: ${{ steps.n.outputs.list }}
+    steps:
+      - id: n
+        run: echo "list=$(python3 -c "import json,sys;print(json.dumps(sys.argv[1:]))" ${{ github.event.inputs.names }})" >> "$GITHUB_OUTPUT"
+  build:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        name: ${{ fromJSON(needs.plan.outputs.list) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q playwright numpy scipy
+          python -m playwright install --with-deps chromium
+          mkdir -p ~/.fonts && cp fonts/* ~/.fonts/ && fc-cache -f
+      - name: Make long video
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: bash longs/make_long.sh "${{ matrix.name }}"
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          n="${{ matrix.name }}"
+          gh release delete "long-$n" -y --cleanup-tag || true
+          gh release create "long-$n" "out/long-$n.mp4" "out/long-$n-thumb.jpg" --title "Long $n" --notes "Built from longs/$n" --target "$GITHUB_SHA"
