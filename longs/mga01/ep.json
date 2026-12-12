@@ -136,6 +136,11 @@
    ]
   },
   {
+   "t": "warn",
+   "title": "RESULT DAY = TEZ UTAAR CHADHAAV",
+   "text": "Aise dino mein jaldbaazi mein bada faisla sabse risky."
+  },
+  {
    "t": "chapter",
    "title": "2008: GLOBAL CRISIS"
   },
@@ -378,6 +383,15 @@
    "t": "quote",
    "q": "Majboori mein mat bechiye.",
    "by": "Is video ka nichod"
+  },
+  {
+   "t": "steps",
+   "title": "AAPKA CRASH PLAN: 3 LINE",
+   "items": [
+    "Emergency fund kitna?",
+    "Udhaar kitna?",
+    "Crash aaya toh kya karunga?"
+   ]
   },
   {
    "t": "cta",
