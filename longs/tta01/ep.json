@@ -1,40 +1,370 @@
 {
- "brand": {"name": "Tiny Team AI", "bg1": "#0E1A12", "bg2": "#050B07", "acc": "#2BD67B", "acc2": "#FFC21A", "glow": "rgba(43,214,123,0.14)"},
- "title": {"tag": "19 ASLI AI TEST", "lines": [["DUKAAN KE", "#FFFFFF", 150], ["7 KAAM AI KAREGA", "#2BD67B", 170], ["3 KABHI MAT KARWANA", "#FF4D5E", 130]], "line": [[0,0.8],[0.2,0.7],[0.35,0.72],[0.5,0.5],[0.62,0.55],[0.78,0.35],[1,0.2]]},
+ "brand": {
+  "name": "Tiny Team AI",
+  "bg1": "#0E1A12",
+  "bg2": "#050B07",
+  "acc": "#2BD67B",
+  "acc2": "#FFC21A",
+  "glow": "rgba(43,214,123,0.14)"
+ },
+ "title": {
+  "tag": "19 ASLI AI TEST",
+  "lines": [
+   [
+    "DUKAAN KE",
+    "#FFFFFF",
+    150
+   ],
+   [
+    "7 KAAM AI KAREGA",
+    "#2BD67B",
+    170
+   ],
+   [
+    "3 KABHI MAT KARWANA",
+    "#FF4D5E",
+    130
+   ]
+  ],
+  "line": [
+   [
+    0,
+    0.8
+   ],
+   [
+    0.2,
+    0.7
+   ],
+   [
+    0.35,
+    0.72
+   ],
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.62,
+    0.55
+   ],
+   [
+    0.78,
+    0.35
+   ],
+   [
+    1,
+    0.2
+   ]
+  ]
+ },
  "disclaimer": "Saare tests asli, Google Gemini ke saath, sample dukaan par. AI ka jawab har baar alag ho sakta hai: zaroori kaam mein khud check karein.",
  "scenes": [
-  {"t": "cover"},
-  {"t": "vs", "a": ["3 KABHI MAT", "End mein, sabse zaroori"], "b": ["7 KAAM", "Aaj se free mein"]},
-  {"t": "list", "title": "HAMARE TEST", "items": [["Asli test, Google Gemini", "ok"], ["Sample mithai ki dukaan", "dot"], ["Free version mein bhi ho sakta hai", "ok"]]},
-  {"t": "chapter", "title": "7 KAAM JO AI ACHHA KARTA HAI"},
-  {"t": "big", "above": "KAAM 1: GUSSE WALA REVIEW", "v": "1 STAR", "below": "Maafi, saaf wajah, bina bahas ke", "count": false},
-  {"t": "steps", "title": "TIP", "items": ["Poori baat batao", "Kya offer kar sakte ho", "Padh kar hi post karo"]},
-  {"t": "big", "above": "KAAM 2: UDHAAR KI YAAD", "v": "₹15,000", "below": "Seedha message, rishta bhi bacha"},
-  {"t": "list", "title": "KAAM 3: PRICE WAR, BINA DISCOUNT", "items": [["Tasting counter", "ok"], ["Free namkeen packet", "ok"], ["Punch card", "ok"]]},
-  {"t": "big", "above": "KAAM 4: INSTAGRAM PLAN", "v": "30 DIN", "below": "1 minute mein. Shoot aapko hi karna hai.", "count": false},
-  {"t": "quote", "q": "Har hafte ek din customer ki photo ya review."},
-  {"t": "big", "above": "KAAM 5: HISAAB CHECK", "v": "₹10,000", "below": "Kam likha tha. AI ne pakda.", "col": "#FFC21A"},
-  {"t": "warn", "title": "PHIR BHI", "text": "Hisaab ek baar khud bhi check kijiye. AI se galti kam hoti hai, zero nahi."},
-  {"t": "big", "above": "KAAM 6: DOOSRI BHASHA", "v": "TAMIL", "below": "Bhejne se pehle kisi jaanne wale se check", "count": false},
-  {"t": "big", "above": "KAAM 7: GOOGLE PROFILE", "v": "SIRF SACH", "below": "Chhoti, mithi description. Kuch extra nahi.", "count": false},
-  {"t": "quote", "q": "Aap sach aur number do, AI unhe achhe shabdon mein likhega."},
-  {"t": "big", "above": "ROZ BACHE", "v": "GHANTE", "below": "Chhoti dukaan ke maalik ka sabse keemti time", "count": false},
-  {"t": "chapter", "title": "3 KAAM: KABHI MAT KARWANA"},
-  {"t": "list", "title": "1. OFFER / DISCOUNT", "items": [["Aadha dabba khaya: poora dabba free", "no"], ["Khud se likha: Flat 20% OFF", "no"]]},
-  {"t": "warn", "title": "AGAR CHALA JAATA", "text": "Har customer woh offer maangta. Offer aap khud likhiye, har number check kijiye."},
-  {"t": "vs", "a": ["JAWAB 1", "₹450"], "b": ["JAWAB 2", "₹400"]},
-  {"t": "steps", "title": "DAAM KAISE TAY KAREIN", "items": ["Apna kharcha jodo", "Apna munafa jodo", "AI sirf soch mein madad"]},
-  {"t": "big", "above": "3. KANOONI KAAM", "v": "VAKIL NAHI", "below": "AI ka format professional, par kanoon ki guarantee nahi", "col": "#FF4D5E", "count": false},
-  {"t": "warn", "title": "LEGAL NOTICE", "text": "Draft AI se lo, bhejne se pehle vakil ko zaroor dikhao."},
-  {"t": "quote", "q": "AI ne apni taraf se kuch naya joda. Yahi asli khatra hai."},
-  {"t": "chapter", "title": "3 NIYAM"},
-  {"t": "big", "above": "NIYAM 1", "v": "POORI JAANKARI", "below": "Naam, kya hua, aap kya chahte ho", "count": false, "sz": 190},
-  {"t": "big", "above": "NIYAM 2", "v": "KUCH NAYA MAT JODNA", "below": "Koi offer ya daam apni taraf se nahi", "count": false, "sz": 160},
-  {"t": "big", "above": "NIYAM 3", "v": "BHEJNE SE PEHLE PADHO", "below": "AI assistant hai, boss nahi", "count": false, "sz": 150},
-  {"t": "vs", "a": ["GALAT", "Diwali ka message likh do"], "b": ["SAHI", "Chhota message, naam Mithaas, koi offer nahi, sirf shubhkamnayein aur timing"]},
-  {"t": "vs", "a": ["FIRED", "Offer", "Daam", "Kanoon"], "b": ["HIRED", "Reviews, udhaar, idea", "Content, hisaab", "Translation, Google profile"]},
-  {"t": "big", "above": "EMPLOYEE OF THE SEASON: HISAAB CHECK", "v": "10/10", "below": "Sabse mehngi galti: khud se 20% OFF", "count": false},
-  {"t": "cta", "title": "Agla test kis kaam par?", "next": "Comment karo aur Tiny Team AI ko subscribe karo"},
-  {"t": "warn", "title": "DHYAN RAHE", "text": "Tests sample dukaan par the. AI ka jawab har baar alag ho sakta hai: zaroori kaam mein khud check karein."}
+  {
+   "t": "cover"
+  },
+  {
+   "t": "vs",
+   "a": [
+    "3 KABHI MAT",
+    "End mein, sabse zaroori"
+   ],
+   "b": [
+    "7 KAAM",
+    "Aaj se free mein"
+   ]
+  },
+  {
+   "t": "list",
+   "title": "HAMARE TEST",
+   "items": [
+    [
+     "Asli test, Google Gemini",
+     "ok"
+    ],
+    [
+     "Sample mithai ki dukaan",
+     "dot"
+    ],
+    [
+     "Free version mein bhi ho sakta hai",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "t": "chapter",
+   "title": "7 KAAM JO AI ACHHA KARTA HAI"
+  },
+  {
+   "t": "big",
+   "above": "KAAM 1: GUSSE WALA REVIEW",
+   "v": "1 STAR",
+   "below": "Maafi, saaf wajah, bina bahas ke",
+   "count": false
+  },
+  {
+   "t": "vs",
+   "a": [
+    "GUSSE WALA REPLY",
+    "Naye customer door"
+   ],
+   "b": [
+    "SHAANT REPLY",
+    "Izzat bachi"
+   ]
+  },
+  {
+   "t": "steps",
+   "title": "TIP",
+   "items": [
+    "Poori baat batao",
+    "Kya offer kar sakte ho",
+    "Padh kar hi post karo"
+   ]
+  },
+  {
+   "t": "big",
+   "above": "KAAM 2: UDHAAR KI YAAD",
+   "v": "₹15,000",
+   "below": "Seedha message, rishta bhi bacha"
+  },
+  {
+   "t": "list",
+   "title": "KAAM 3: PRICE WAR, BINA DISCOUNT",
+   "items": [
+    [
+     "Tasting counter",
+     "ok"
+    ],
+    [
+     "Free namkeen packet",
+     "ok"
+    ],
+    [
+     "Punch card",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "t": "quote",
+   "q": "Daam ghatana aasaan hai. Munafa sabse pehle wahi khaata hai."
+  },
+  {
+   "t": "big",
+   "above": "KAAM 4: INSTAGRAM PLAN",
+   "v": "30 DIN",
+   "below": "1 minute mein. Shoot aapko hi karna hai.",
+   "count": false
+  },
+  {
+   "t": "quote",
+   "q": "Har hafte ek din customer ki photo ya review."
+  },
+  {
+   "t": "big",
+   "above": "KAAM 5: HISAAB CHECK",
+   "v": "₹10,000",
+   "below": "Kam likha tha. AI ne pakda.",
+   "col": "#FFC21A"
+  },
+  {
+   "t": "steps",
+   "title": "HISAAB KAISE CHECK KARWAYEIN",
+   "items": [
+    "Poori sheet do",
+    "Total poocho",
+    "Galti poocho"
+   ]
+  },
+  {
+   "t": "warn",
+   "title": "PHIR BHI",
+   "text": "Hisaab ek baar khud bhi check kijiye. AI se galti kam hoti hai, zero nahi."
+  },
+  {
+   "t": "big",
+   "above": "KAAM 6: DOOSRI BHASHA",
+   "v": "TAMIL",
+   "below": "Bhejne se pehle kisi jaanne wale se check",
+   "count": false
+  },
+  {
+   "t": "big",
+   "above": "KAAM 7: GOOGLE PROFILE",
+   "v": "SIRF SACH",
+   "below": "Chhoti, mithi description. Kuch extra nahi.",
+   "count": false
+  },
+  {
+   "t": "quote",
+   "q": "Aap sach aur number do, AI unhe achhe shabdon mein likhega."
+  },
+  {
+   "t": "big",
+   "above": "ROZ BACHE",
+   "v": "GHANTE",
+   "below": "Chhoti dukaan ke maalik ka sabse keemti time",
+   "count": false
+  },
+  {
+   "t": "chapter",
+   "title": "3 KAAM: KABHI MAT KARWANA"
+  },
+  {
+   "t": "list",
+   "title": "1. OFFER / DISCOUNT",
+   "items": [
+    [
+     "Aadha dabba khaya: poora dabba free",
+     "no"
+    ],
+    [
+     "Khud se likha: Flat 20% OFF",
+     "no"
+    ]
+   ]
+  },
+  {
+   "t": "big",
+   "above": "1 GALAT MESSAGE, 100 CUSTOMERS",
+   "v": "20% OFF",
+   "below": "Ek din ki galti, mahine ka munafa",
+   "col": "#FF4D5E",
+   "count": false
+  },
+  {
+   "t": "warn",
+   "title": "AGAR CHALA JAATA",
+   "text": "Har customer woh offer maangta. Offer aap khud likhiye, har number check kijiye."
+  },
+  {
+   "t": "vs",
+   "a": [
+    "JAWAB 1",
+    "₹450"
+   ],
+   "b": [
+    "JAWAB 2",
+    "₹400"
+   ]
+  },
+  {
+   "t": "steps",
+   "title": "DAAM KAISE TAY KAREIN",
+   "items": [
+    "Apna kharcha jodo",
+    "Apna munafa jodo",
+    "AI sirf soch mein madad"
+   ]
+  },
+  {
+   "t": "big",
+   "above": "3. KANOONI KAAM",
+   "v": "VAKIL NAHI",
+   "below": "AI ka format professional, par kanoon ki guarantee nahi",
+   "col": "#FF4D5E",
+   "count": false
+  },
+  {
+   "t": "warn",
+   "title": "LEGAL NOTICE",
+   "text": "Draft AI se lo, bhejne se pehle vakil ko zaroor dikhao."
+  },
+  {
+   "t": "quote",
+   "q": "AI ne apni taraf se kuch naya joda. Yahi asli khatra hai."
+  },
+  {
+   "t": "chapter",
+   "title": "3 NIYAM"
+  },
+  {
+   "t": "vs",
+   "a": [
+    "ADHOORA",
+    "Review ka jawab do"
+   ],
+   "b": [
+    "POORA",
+    "Mithai thandi mili, free delivery de sakte hain, jawab chhota aur namr"
+   ]
+  },
+  {
+   "t": "big",
+   "above": "NIYAM 1",
+   "v": "POORI JAANKARI",
+   "below": "Naam, kya hua, aap kya chahte ho",
+   "count": false,
+   "sz": 190
+  },
+  {
+   "t": "big",
+   "above": "NIYAM 2",
+   "v": "KUCH NAYA MAT JODNA",
+   "below": "Koi offer ya daam apni taraf se nahi",
+   "count": false,
+   "sz": 160
+  },
+  {
+   "t": "big",
+   "above": "NIYAM 3",
+   "v": "BHEJNE SE PEHLE PADHO",
+   "below": "AI assistant hai, boss nahi",
+   "count": false,
+   "sz": 150
+  },
+  {
+   "t": "vs",
+   "a": [
+    "GALAT",
+    "Diwali ka message likh do"
+   ],
+   "b": [
+    "SAHI",
+    "Chhota message, naam Mithaas, koi offer nahi, sirf shubhkamnayein aur timing"
+   ]
+  },
+  {
+   "t": "vs",
+   "a": [
+    "FIRED",
+    "Offer",
+    "Daam",
+    "Kanoon"
+   ],
+   "b": [
+    "HIRED",
+    "Reviews, udhaar, idea",
+    "Content, hisaab",
+    "Translation, Google profile"
+   ]
+  },
+  {
+   "t": "big",
+   "above": "EMPLOYEE OF THE SEASON: HISAAB CHECK",
+   "v": "10/10",
+   "below": "Sabse mehngi galti: khud se 20% OFF",
+   "count": false
+  },
+  {
+   "t": "steps",
+   "title": "AI BADALTA REHTA HAI",
+   "items": [
+    "Aaj fail",
+    "Kal pass?",
+    "Har season dobara test"
+   ]
+  },
+  {
+   "t": "cta",
+   "title": "Agla test kis kaam par?",
+   "next": "Comment karo aur Tiny Team AI ko subscribe karo"
+  },
+  {
+   "t": "warn",
+   "title": "DHYAN RAHE",
+   "text": "Tests sample dukaan par the. AI ka jawab har baar alag ho sakta hai: zaroori kaam mein khud check karein."
+  }
  ]
 }

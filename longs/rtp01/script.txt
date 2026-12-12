@@ -4,6 +4,8 @@ Is video mein teen cheezein samjhenge. Pehla, India mein forex trading ka kaunsa
 
 Pehle ek baat saaf kar dete hain. Forex trading India mein poori tarah ban nahi hai. Bas iska ek tay raasta hai, aur us raaste ke bahar sab kuch risky hai.
 
+Aur haan, yeh video kisi broker ya app ko promote nahi karti. Hum sirf niyam samjha rahe hain, taaki aap galat jagah paisa na daalo.
+
 Pehla hissa. Legal raasta kya hai?
 
 India mein forex ke niyam FEMA naam ke kanoon se chalte hain, aur inhe RBI dekhta hai. Iske hisaab se ek aam Indian resident sirf recognised Indian exchanges par currency trade kar sakta hai.
@@ -12,7 +14,11 @@ Yeh exchanges hain NSE, BSE aur MSE. Aur trading ek SEBI registered broker ke th
 
 Ab kaunse pairs allowed hain? Rupee wale pairs, jaise USD INR, EUR INR, GBP INR aur JPY INR. Inke alawa teen cross pairs bhi, EUR USD, GBP USD aur USD JPY, par woh bhi sirf in Indian exchanges par.
 
+Ek example se samjhiye. Agar aap USD INR trade karte ho, toh aap andaaza laga rahe ho ki dollar ke muqable rupaya majboot hoga ya kamzor. Yeh sauda exchange par hota hai, aur paisa aapke broker ke paas rehta hai, kisi anjaan account mein nahi.
+
 Toh agar aap kisi Indian exchange par, SEBI registered broker ke through, in pairs mein trade kar rahe ho, toh yeh legal raasta hai. Legal ka matlab safe profit nahi hai. Risk ab bhi poora hai.
+
+Exchange par trading ka ek aur fayda hai. Wahan har sauda record hota hai, aur koi gadbad ho toh aap broker ya exchange se shikayat kar sakte ho. Videshi app ke saath yeh suraksha nahi milti.
 
 Doosra hissa. Illegal raasta kaunsa hai?
 
@@ -20,9 +26,13 @@ Woh saare apps aur websites jo videsh se chalte hain aur aapko seedha forex ya C
 
 Inme aksar bahut zyada leverage hota hai. Ek sau guna, paanch sau guna. Matlab chhoti si galti par poora paisa saaf. Aur yeh apps aapko woh pairs bhi dete hain jo India mein allowed hi nahi hain.
 
+Leverage ko aise samjhiye. Paanch sau guna leverage par, sirf zero point do percent ki ulti chaal aapka poora paisa saaf kar sakti hai. Forex mein itni chaal kuch hi minute mein ho sakti hai.
+
 Ab sabse zaroori baat. Videsh mein margin trading ke liye paisa bhejna LRS ke andar allowed nahi hai. LRS ek scheme hai jisme aap saal mein ek limit tak paisa videsh bhej sakte ho, par forex margin trading uska hissa nahi hai.
 
 RBI ne aise unauthorised platforms ki ek Alert List bhi banayi hai, jo rbi dot org dot in par milti hai. Par dhyan rahe, list mein naam nahi hai, iska matlab yeh nahi ki app safe hai. List poori nahi hoti.
+
+Yeh list samay samay par update hoti hai, aur naye naam judte rehte hain. Isliye koi bhi naya app dikhe, pehle list zaroor check kijiye.
 
 Aur agar koi in raaston se trade karta hai, toh FEMA ke andar karwai ho sakti hai. Saath mein aapka paisa wapas milne ki koi guarantee nahi hoti.
 
@@ -38,6 +48,8 @@ Step chaar. App mein aapka profit badhta dikhta hai. Aapko lagta hai sab sach ha
 
 Step paanch. Jab aap paisa nikalna chahte ho, tab tax, fee ya verification ke naam par aur paisa maanga jaata hai. Aur phir account band.
 
+In sab mein ek pattern hai. Shuru mein jeet dikhayi jaati hai, taaki aap bharosa karo. Asli nuksaan tab hota hai jab aap sabse zyada paisa daal chuke hote ho.
+
 Chautha hissa. Kisi bhi app ko do minute mein kaise check karein?
 
 Sawaal ek. Kya yeh Indian exchange par trade hai, aur kya broker SEBI registered hai? Broker ka registration SEBI ki website par check ho sakta hai.
@@ -48,11 +60,17 @@ Sawaal teen. Kya koi guaranteed ya fixed return ka vaada kar raha hai? Trading m
 
 Sawaal chaar. Kya app RBI ki Alert List mein hai? Agar hai, toh bilkul door. Agar nahi hai, tab bhi baaki teen sawaal zaroor poochiye.
 
+Ek bonus sawaal bhi. Kya app ka customer care sirf WhatsApp ya Telegram par hai? Asli registered broker ka office, website aur official support hota hai.
+
 Agar aap phas gaye ho, toh der mat kijiye. Turant ek nau teen zero par call kijiye, ya cybercrime dot gov dot in par complaint kijiye. Jitni jaldi report, utna achha.
+
+Complaint karte waqt saare screenshot, UPI transaction ID aur chat sambhal kar rakhiye. Inse jaanch mein madad milti hai.
 
 Ab ek seedha sach. Legal raasta bhi aasaan paisa nahi hai. Zyadatar naye traders shuru mein paisa gawate hain. Isliye pehle seekhiye, demo par practice kijiye, aur sirf utna paisa lagaiye jitna khone ki aapki haisiyat ho.
 
 Aur jo bhi kahe ki forex se roz pakki kamai hoti hai, samajh lijiye ki uski kamai aapke deposit se ho rahi hai.
+
+Yaad rakhiye, koi bhi asli platform aapko jaldi deposit karne ke liye dabaav nahi daalta. Jaldbaazi khud ek red flag hai.
 
 Toh recap. Legal raasta: Indian exchange, SEBI registered broker, allowed pairs. Illegal raasta: videshi apps, bahut zyada leverage, aur kisi insaan ke account mein paisa.
 

@@ -34,7 +34,7 @@ cover(s,lt,k){const L=EP.title.lines,hs=L.map(l=>(l[2]||170)*1.06),tot=hs.reduce
  c.save();c.globalAlpha=.35;c.strokeStyle=A;c.lineWidth=14;c.lineJoin='round';c.shadowColor=A;c.shadowBlur=30;c.beginPath();
  const P=EP.title.line||[[0,.25],[.18,.2],[.3,.32],[.42,.28],[.55,.5],[.66,.45],[.8,.78],[1,.9]];P.forEach((q,i)=>{const x=60+q[0]*(W-120),y=140+q[1]*(H-280);i?c.lineTo(x,y):c.moveTo(x,y)});c.stroke();c.restore();
  let y=H/2-tot/2+40;pill(EP.title.tag,W/2,y-70,A,B.bg2,36);
- L.forEach((l,i)=>{const sz=l[2]||170,kk=out(seg(lt,i*.08,.45+i*.08));y+=hs[i];txt(l[0],W/2,y-hs[i]/2+(1-kk)*40,sz,l[1]||TX,{f:HF,a:lt<.01?1:kk,glow:26,maxW:1760})});
+ L.forEach((l,i)=>{const sz=l[2]||170,kk=out(seg(lt,i*.08,.45+i*.08));y+=hs[i];txt(l[0],W/2,y-hs[i]/2,sz,l[1]||TX,{f:HF,glow:26,maxW:1760})});
  pill(B.name.toUpperCase(),W/2,H-80,'rgba(255,255,255,.12)',TX,30)},
 chapter(s,lt,k){const kk=out(seg(lt,0,.6));const num=String(CH.indexOf(s)+1).padStart(2,'0');
  c.save();c.globalAlpha=.12*kk;txt(num,W/2,H/2-30,620,A,{f:HF});c.restore();
