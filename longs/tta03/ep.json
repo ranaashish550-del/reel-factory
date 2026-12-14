@@ -1,0 +1,419 @@
+{
+ "brand": {
+  "name": "Tiny Team AI",
+  "bg1": "#0E1A12",
+  "bg2": "#050B07",
+  "acc": "#2BD67B",
+  "acc2": "#FFC21A",
+  "glow": "rgba(43,214,123,.14)"
+ },
+ "title": {
+  "tag": "EK GHANTE MEIN",
+  "lines": [
+   [
+    "AI SE DUKAAN KA",
+    "#FFFFFF",
+    140
+   ],
+   [
+    "30 DIN KA",
+    "#2BD67B",
+    200
+   ],
+   [
+    "INSTAGRAM PLAN",
+    "#FFC21A",
+    160
+   ]
+  ],
+  "line": [
+   [
+    0,
+    0.8
+   ],
+   [
+    0.2,
+    0.72
+   ],
+   [
+    0.4,
+    0.6
+   ],
+   [
+    0.55,
+    0.55
+   ],
+   [
+    0.7,
+    0.4
+   ],
+   [
+    0.85,
+    0.32
+   ],
+   [
+    1,
+    0.2
+   ]
+  ]
+ },
+ "disclaimer": "Sample dukaan ka example. Apni details badliye. AI ka har jawab post karne se pehle khud check karein.",
+ "scenes": [
+  {
+   "t": "cover"
+  },
+  {
+   "t": "list",
+   "title": "AAJ KI VIDEO",
+   "items": [
+    [
+     "Content ke 4 dabbe",
+     "dot"
+    ],
+    [
+     "AI se 30 din ka plan",
+     "ok"
+    ],
+    [
+     "Captions aur reel ideas",
+     "ok"
+    ],
+    [
+     "3 galtiyan",
+     "no"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "title": "SAMPLE DUKAAN",
+   "text": "Example kapde ki dukaan ka. Apni details daalna."
+  },
+  {
+   "t": "chapter",
+   "title": "4 DABBE"
+  },
+  {
+   "t": "quote",
+   "q": "Problem idea ki nahi, plan ki kami hai."
+  },
+  {
+   "t": "vs",
+   "a": [
+    "MAHINE MEIN 2",
+    "Log bhool jaate hain"
+   ],
+   "b": [
+    "ROZ 1",
+    "Log yaad rakhte hain"
+   ]
+  },
+  {
+   "t": "big",
+   "above": "DABBA 1",
+   "v": "PRODUCT",
+   "below": "Naya stock, best seller, detail",
+   "count": false
+  },
+  {
+   "t": "big",
+   "above": "DABBA 2",
+   "v": "BEHIND THE SCENES",
+   "below": "Dukaan khulna, maal aana, packing",
+   "count": false,
+   "sz": 170
+  },
+  {
+   "t": "big",
+   "above": "DABBA 3",
+   "v": "CUSTOMER",
+   "below": "Sirf ijaazat ke saath, sirf asli",
+   "count": false
+  },
+  {
+   "t": "big",
+   "above": "DABBA 4",
+   "v": "TIPS",
+   "below": "Tips se follow, sirf dekhna nahi",
+   "count": false
+  },
+  {
+   "t": "steps",
+   "title": "HAR HAFTE",
+   "items": [
+    "2 product",
+    "2 andar ki kahani",
+    "1-2 customer",
+    "2 tips"
+   ]
+  },
+  {
+   "t": "big",
+   "above": "TIME KAM?",
+   "v": "HAFTE MEIN 5",
+   "below": "Lagaataar rehna zyada zaroori",
+   "count": false
+  },
+  {
+   "t": "chapter",
+   "title": "30 DIN KA PLAN"
+  },
+  {
+   "t": "list",
+   "title": "STEP 1: JAANKARI",
+   "items": [
+    [
+     "Naam, shehar",
+     "dot"
+    ],
+    [
+     "Kya bechte ho, daam range",
+     "dot"
+    ],
+    [
+     "Customer kaun",
+     "dot"
+    ]
+   ]
+  },
+  {
+   "t": "big",
+   "above": "STEP 2",
+   "v": "TYOHAAR + MAUSAM",
+   "below": "Shaadi season, Diwali, sardi",
+   "count": false,
+   "sz": 170
+  },
+  {
+   "t": "steps",
+   "title": "STEP 3: TABLE",
+   "items": [
+    "Din",
+    "Dabba",
+    "Idea",
+    "Reel ya photo"
+   ]
+  },
+  {
+   "t": "quote",
+   "q": "30 din ka plan banao. 4 dabbe. Table mein. Koi offer ya daam khud se mat likhna.",
+   "by": "Example prompt"
+  },
+  {
+   "t": "big",
+   "above": "PEHLE HAFTE, AB",
+   "v": "1 GHANTA",
+   "below": "Poore mahine ka calendar",
+   "count": false
+  },
+  {
+   "t": "quote",
+   "q": "Jo fit nahi, AI se badalwao. Plan aapka hai."
+  },
+  {
+   "t": "list",
+   "title": "PLAN KO TRACK KARO",
+   "items": [
+    [
+     "Sheet ya notebook",
+     "dot"
+    ],
+    [
+     "Har din tick",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "t": "chapter",
+   "title": "CAPTIONS AUR REELS"
+  },
+  {
+   "t": "list",
+   "title": "3 CAPTION",
+   "items": [
+    [
+     "Chhota",
+     "dot"
+    ],
+    [
+     "Sawaal wala",
+     "dot"
+    ],
+    [
+     "Kahani wala",
+     "dot"
+    ]
+   ]
+  },
+  {
+   "t": "quote",
+   "q": "Pehli line tay karti hai ki log aage padhenge ya nahi."
+  },
+  {
+   "t": "steps",
+   "title": "REEL KE SHOT",
+   "items": [
+    "3s: shutter khula",
+    "5s: naya maal",
+    "5s: close up",
+    "2s: dukaan ka naam"
+   ]
+  },
+  {
+   "t": "big",
+   "above": "REEL KA END",
+   "v": "ADDRESS / DM",
+   "below": "Agla kadam saaf batao",
+   "count": false,
+   "sz": 190
+  },
+  {
+   "t": "vs",
+   "a": [
+    "BADE HASHTAG",
+    "Bheed mein kho jaate ho"
+   ],
+   "b": [
+    "LOCAL HASHTAG",
+    "Shehar ke log dhoondhte hain"
+   ]
+  },
+  {
+   "t": "big",
+   "above": "REEL MEIN",
+   "v": "AAPKI AAWAZ",
+   "below": "Chehra aur awaaz = bharosa",
+   "count": false
+  },
+  {
+   "t": "quote",
+   "q": "AI andaaza deta hai, asli jawab insights mein hai."
+  },
+  {
+   "t": "big",
+   "above": "TIP",
+   "v": "EK DIN SHOOT",
+   "below": "Poore hafte bas post",
+   "count": false
+  },
+  {
+   "t": "steps",
+   "title": "TAIYAAR JAWAB",
+   "items": [
+    "Daam?",
+    "Size?",
+    "Dukaan ka time?"
+   ]
+  },
+  {
+   "t": "big",
+   "above": "TYOHAAR",
+   "v": "1 HAFTA PEHLE",
+   "below": "Log pehle plan karte hain",
+   "count": false
+  },
+  {
+   "t": "chapter",
+   "title": "3 GALTIYAN"
+  },
+  {
+   "t": "warn",
+   "title": "GALTI 1: JHOOTHE REVIEW",
+   "text": "Nakli review dhokha hai. Bharosa hamesha ke liye jaata hai."
+  },
+  {
+   "t": "warn",
+   "title": "GALTI 2: GALAT DAAM",
+   "text": "AI khud se discount likh deta hai. Har daam khud check karo."
+  },
+  {
+   "t": "warn",
+   "title": "GALTI 3: DOOSRON KI PHOTO",
+   "text": "Kisi aur ki photo apni dukaan ki tarah mat dikhao."
+  },
+  {
+   "t": "list",
+   "title": "CUSTOMER POST",
+   "items": [
+    [
+     "Ijaazat pehle",
+     "ok"
+    ],
+    [
+     "Bina pooche photo",
+     "no"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "title": "MAHINE KE END MEIN",
+   "items": [
+    "Top 3 post dekho",
+    "AI ko dikhao",
+    "Agla plan"
+   ]
+  },
+  {
+   "t": "quote",
+   "q": "AI aapka assistant hai, faisla aapka."
+  },
+  {
+   "t": "vs",
+   "a": [
+    "BHAARI ANGREZI",
+    "Log door"
+   ],
+   "b": [
+    "APNI BHASHA",
+    "Log jude"
+   ]
+  },
+  {
+   "t": "big",
+   "above": "PEHLA MAHINA",
+   "v": "BAS SHURU KARO",
+   "below": "Perfect nahi, par aadat banegi",
+   "count": false,
+   "sz": 180
+  },
+  {
+   "t": "list",
+   "title": "RECAP",
+   "items": [
+    [
+     "4 dabbe",
+     "ok"
+    ],
+    [
+     "AI se 30 din ki table",
+     "ok"
+    ],
+    [
+     "Pehli line mazboot",
+     "ok"
+    ],
+    [
+     "Jhooth, galat daam, chori ki photo",
+     "no"
+    ]
+   ]
+  },
+  {
+   "t": "cta",
+   "title": "Aapki dukaan kis cheez ki?",
+   "next": "Comment karo 👇"
+  },
+  {
+   "t": "cta",
+   "title": "Dukaan wale dost ko bhejo",
+   "next": "Subscribe: Tiny Team AI"
+  },
+  {
+   "t": "warn",
+   "title": "DHYAN RAHE",
+   "text": "Sample dukaan. Apni details badlo. AI ka jawab khud check karo."
+  }
+ ]
+}

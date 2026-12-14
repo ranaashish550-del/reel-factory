@@ -1,0 +1,451 @@
+{
+ "brand": {
+  "name": "Nifty Graph",
+  "bg1": "#0B1020",
+  "bg2": "#05070D",
+  "acc": "#FF3B3B",
+  "acc2": "#FFC21A",
+  "glow": "rgba(255,59,59,.16)"
+ },
+ "title": {
+  "tag": "MARKET GIRA, AB KYA?",
+  "lines": [
+   [
+    "MARKET GIRA",
+    "#FFFFFF",
+    170
+   ],
+   [
+    "SIP BAND",
+    "#FFC21A",
+    200
+   ],
+   [
+    "KARUN?",
+    "#FF3B3B",
+    230
+   ]
+  ],
+  "line": [
+   [
+    0,
+    0.2
+   ],
+   [
+    0.2,
+    0.3
+   ],
+   [
+    0.4,
+    0.6
+   ],
+   [
+    0.55,
+    0.8
+   ],
+   [
+    0.7,
+    0.65
+   ],
+   [
+    0.85,
+    0.45
+   ],
+   [
+    1,
+    0.3
+   ]
+  ]
+ },
+ "disclaimer": "Education only. Not investment advice. Mutual fund investments are subject to market risks, read all scheme related documents carefully. Kisi bhi faisle se pehle SEBI-registered adviser se baat karein.",
+ "scenes": [
+  {
+   "t": "cover"
+  },
+  {
+   "t": "list",
+   "title": "AAJ KI VIDEO",
+   "items": [
+    [
+     "SIP kaise kaam karti hai",
+     "dot"
+    ],
+    [
+     "Giravat mein kya hota hai",
+     "dot"
+    ],
+    [
+     "Seedha example",
+     "ok"
+    ],
+    [
+     "Kab rokna theek",
+     "no"
+    ],
+    [
+     "Checklist",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "title": "KOI TIP NAHI",
+   "text": "Kisi fund ki salah nahi. Sirf samajh."
+  },
+  {
+   "t": "chapter",
+   "title": "SIP KAISE KAAM KARTI HAI"
+  },
+  {
+   "t": "steps",
+   "title": "HAR MAHINE",
+   "items": [
+    "₹5,000 tay rakam",
+    "Us din ka NAV",
+    "Utni units"
+   ]
+  },
+  {
+   "t": "vs",
+   "a": [
+    "NAV MEHNGA",
+    "Kam units"
+   ],
+   "b": [
+    "NAV SASTA",
+    "Zyada units"
+   ]
+  },
+  {
+   "t": "quote",
+   "q": "Rupee cost averaging: market ka time pakadne ki zaroorat nahi."
+  },
+  {
+   "t": "quote",
+   "q": "Tankhwah aate hi paisa invest. Kharch hone se pehle."
+  },
+  {
+   "t": "chapter",
+   "title": "GIRAVAT MEIN KYA HOTA HAI"
+  },
+  {
+   "t": "big",
+   "above": "BECHA NAHI?",
+   "v": "KAAGAZI",
+   "below": "Nuksaan abhi sirf screen par",
+   "count": false
+  },
+  {
+   "t": "quote",
+   "q": "Giravat SIP ke liye sale ka mausam hai."
+  },
+  {
+   "t": "big",
+   "above": "LAMBI SIP MEIN",
+   "v": "GIRAVAT = KAMAI",
+   "below": "Sasti units ka bada role",
+   "count": false,
+   "sz": 180
+  },
+  {
+   "t": "chapter",
+   "title": "SEEDHA EXAMPLE"
+  },
+  {
+   "t": "big",
+   "above": "MAHINA 1, NAV ₹100",
+   "v": "50 UNITS",
+   "below": "₹5,000 se",
+   "count": false
+  },
+  {
+   "t": "chart",
+   "title": "NAV GIRA, UNITS BADHI",
+   "pts": [
+    [
+     "M1 ₹100",
+     100.0
+    ],
+    [
+     "M2 ₹80",
+     80.0
+    ],
+    [
+     "M3 ₹50",
+     50.0,
+     "100 units!",
+     "#FFC21A"
+    ]
+   ],
+   "col": "#FF3B3B"
+  },
+  {
+   "t": "chart",
+   "title": "WAPAS WAHIN",
+   "pts": [
+    [
+     "M1",
+     100.0
+    ],
+    [
+     "M2",
+     80.0
+    ],
+    [
+     "M3",
+     50.0
+    ],
+    [
+     "M4",
+     80.0
+    ],
+    [
+     "M5",
+     100.0,
+     "Wapas ₹100",
+     "#2BD67B"
+    ]
+   ],
+   "col": "#2BD67B"
+  },
+  {
+   "t": "steps",
+   "title": "HISAAB",
+   "items": [
+    "Lagaye ₹25,000",
+    "Units 325",
+    "Value @₹100 = ₹32,500"
+   ]
+  },
+  {
+   "t": "big",
+   "above": "NAV WAHI, PAR PAISA",
+   "v": "+30%",
+   "below": "Lagbhag. Sasti units ka kamaal",
+   "col": "#2BD67B"
+  },
+  {
+   "t": "vs",
+   "a": [
+    "SIP BAND KI",
+    "Sasti units chhoot gayi"
+   ],
+   "b": [
+    "SIP CHALU RAKHI",
+    "Sasti units mili"
+   ]
+  },
+  {
+   "t": "warn",
+   "title": "SAMAJHNE KA EXAMPLE",
+   "text": "Asli market itna seedha nahi. Sudhaar ki koi guarantee nahi."
+  },
+  {
+   "t": "chapter",
+   "title": "GALTI KAHAN HOTI HAI"
+  },
+  {
+   "t": "quote",
+   "q": "Upar khushi se shuru, neeche dar se band. Yahi sabse badi galti."
+  },
+  {
+   "t": "big",
+   "above": "SIP SAALON KA KAAM",
+   "v": "ROZ MAT DEKHO",
+   "below": "Har chhoti giravat badi lagegi",
+   "count": false,
+   "sz": 180
+  },
+  {
+   "t": "steps",
+   "title": "KAB DEKHO",
+   "items": [
+    "Mahine mein 1 baar dekho",
+    "Saal mein 1 baar review"
+   ]
+  },
+  {
+   "t": "warn",
+   "title": "EMERGENCY FUND NAHI",
+   "text": "Giravat ke beech kharcha aaya, toh majboori mein bechna padta hai."
+  },
+  {
+   "t": "big",
+   "above": "EMERGENCY FUND",
+   "v": "6 MAHINE",
+   "below": "Ghar ka kharcha, turant nikal sako",
+   "count": false
+  },
+  {
+   "t": "warn",
+   "title": "DAR WALI BAATEIN",
+   "text": "Har giravat par koi kehta hai, market khatam. Planning mat todo."
+  },
+  {
+   "t": "chapter",
+   "title": "KAB ROKNA THEEK"
+  },
+  {
+   "t": "big",
+   "above": "WAJAH 1",
+   "v": "KAMAI RUKI",
+   "below": "Pehle ghar, phir SIP",
+   "count": false
+  },
+  {
+   "t": "big",
+   "above": "WAJAH 2",
+   "v": "LAKSHYA PAAS",
+   "below": "Paisa dheere dheere safe jagah",
+   "count": false
+  },
+  {
+   "t": "big",
+   "above": "WAJAH 3",
+   "v": "FUND KHARAB",
+   "below": "Saalon se peeche, sirf ek giravat nahi",
+   "count": false
+  },
+  {
+   "t": "list",
+   "title": "SIP PAUSE",
+   "items": [
+    [
+     "Kuch mahine ruk jaati hai",
+     "ok"
+    ],
+    [
+     "Band nahi hoti",
+     "ok"
+    ],
+    [
+     "Shartein fund ke hisaab se",
+     "dot"
+    ]
+   ]
+  },
+  {
+   "t": "quote",
+   "q": "Market girna apne aap mein SIP band karne ki wajah nahi."
+  },
+  {
+   "t": "chart",
+   "title": "GIRAVAT KE BAAD",
+   "pts": [
+    [
+     "2008 crash",
+     30.0
+    ],
+    [
+     "",
+     55.0
+    ],
+    [
+     "2020 Covid",
+     50.0
+    ],
+    [
+     "",
+     80.0
+    ],
+    [
+     "Baad mein",
+     100.0,
+     "Naye high",
+     "#2BD67B"
+    ]
+   ],
+   "col": "#2BD67B"
+  },
+  {
+   "t": "warn",
+   "title": "PAST ≠ FUTURE",
+   "text": "Pichhla record future ki guarantee nahi."
+  },
+  {
+   "t": "chapter",
+   "title": "CHECKLIST"
+  },
+  {
+   "t": "list",
+   "title": "SAWAAL 1-3",
+   "items": [
+    [
+     "Kamai chal rahi hai?",
+     "ok"
+    ],
+    [
+     "6 mahine ka emergency fund?",
+     "ok"
+    ],
+    [
+     "Lakshya kitna door?",
+     "dot"
+    ]
+   ]
+  },
+  {
+   "t": "list",
+   "title": "SAWAAL 4-5",
+   "items": [
+    [
+     "Fund ki problem ya market ki?",
+     "dot"
+    ],
+    [
+     "Dar se faisla?",
+     "no"
+    ]
+   ]
+  },
+  {
+   "t": "quote",
+   "q": "Kamai chalu, emergency fund ready, lakshya door? Giravat mauka ho sakti hai."
+  },
+  {
+   "t": "vs",
+   "a": [
+    "SIP BAND",
+    "Sasti units chhoot gayi"
+   ],
+   "b": [
+    "EXTRA PAISA?",
+    "Emergency fund ke baad hi"
+   ]
+  },
+  {
+   "t": "list",
+   "title": "RECAP",
+   "items": [
+    [
+     "Giravat = sasti units",
+     "ok"
+    ],
+    [
+     "Dar se band = mehngi galti",
+     "no"
+    ],
+    [
+     "Band sirf asli wajah se",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "t": "cta",
+   "title": "Kabhi SIP band ki thi?",
+   "next": "Comment karo aur Nifty Graph ko subscribe karo"
+  },
+  {
+   "t": "cta",
+   "title": "Dost ko BHEJO",
+   "next": "Market gira, ab kya? Nifty Graph"
+  },
+  {
+   "t": "warn",
+   "title": "SIRF EDUCATION",
+   "text": "Mutual fund investments are subject to market risks. Read all scheme related documents carefully."
+  }
+ ]
+}

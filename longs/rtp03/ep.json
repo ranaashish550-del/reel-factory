@@ -1,0 +1,425 @@
+{
+ "brand": {
+  "name": "Rupee to Pip",
+  "bg1": "#07152A",
+  "bg2": "#030A16",
+  "acc": "#1FD286",
+  "acc2": "#FFB627",
+  "glow": "rgba(31,210,134,.14)"
+ },
+ "title": {
+  "tag": "USD/INR KA POORA KHEL",
+  "lines": [
+   [
+    "RUPAYA",
+    "#FFFFFF",
+    170
+   ],
+   [
+    "GIRTA KYUN HAI?",
+    "#FFB627",
+    160
+   ],
+   [
+    "6 ASLI WAJAH",
+    "#1FD286",
+    190
+   ]
+  ],
+  "line": [
+   [
+    0,
+    0.75
+   ],
+   [
+    0.2,
+    0.65
+   ],
+   [
+    0.35,
+    0.6
+   ],
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.65,
+    0.4
+   ],
+   [
+    0.8,
+    0.25
+   ],
+   [
+    1,
+    0.15
+   ]
+  ]
+ },
+ "disclaimer": "For education only. Not financial advice. Forex trading is risky; use only RBI-authorised platforms and recognised Indian exchanges.",
+ "scenes": [
+  {
+   "t": "cover"
+  },
+  {
+   "t": "list",
+   "title": "AAJ KI VIDEO",
+   "items": [
+    [
+     "Rupaya ka daam kaise banta hai",
+     "dot"
+    ],
+    [
+     "6 asli wajah",
+     "ok"
+    ],
+    [
+     "RBI ka role",
+     "dot"
+    ],
+    [
+     "End: checklist",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "title": "SIRF SAMAJH",
+   "text": "Koi trade tip nahi. Sirf currency ka daam kaise banta hai."
+  },
+  {
+   "t": "vs",
+   "a": [
+    "NUMBER BADHA",
+    "Rupaya kamzor",
+    "Dollar mehnga"
+   ],
+   "b": [
+    "NUMBER GHATA",
+    "Rupaya majboot",
+    "Dollar sasta"
+   ]
+  },
+  {
+   "t": "quote",
+   "q": "Dollar ki maang zyada, toh dollar mehnga. Poora khel isi line mein."
+  },
+  {
+   "t": "chapter",
+   "title": "CRUDE OIL"
+  },
+  {
+   "t": "steps",
+   "title": "TEL KA RAASTA",
+   "items": [
+    "India tel khareedta hai",
+    "Payment dollar mein",
+    "Dollar ki maang badhi"
+   ]
+  },
+  {
+   "t": "chart",
+   "title": "TEL MEHNGA, RUPAYE PAR DABAAV",
+   "pts": [
+    [
+     "Tel sasta",
+     30.0
+    ],
+    [
+     "",
+     45.0
+    ],
+    [
+     "",
+     65.0
+    ],
+    [
+     "Tel mehnga",
+     90.0,
+     "Zyada dollar chahiye",
+     "#FFB627"
+    ]
+   ],
+   "col": "#FF4D5E"
+  },
+  {
+   "t": "big",
+   "above": "TANAV KI KHABAR",
+   "v": "TEL + RUPAYA",
+   "below": "Dono saath dekhe jaate hain",
+   "count": false,
+   "sz": 190
+  },
+  {
+   "t": "big",
+   "above": "TEL KE BAAD",
+   "v": "SONA",
+   "below": "Import bhi, dollar ki maang bhi",
+   "count": false
+  },
+  {
+   "t": "chapter",
+   "title": "TRADE DEFICIT"
+  },
+  {
+   "t": "vs",
+   "a": [
+    "IMPORT",
+    "Tel, sona, electronics",
+    "Dollar bahar jaata hai"
+   ],
+   "b": [
+    "EXPORT",
+    "Software, dawaiyan, kapde",
+    "Dollar andar aata hai"
+   ]
+  },
+  {
+   "t": "quote",
+   "q": "Bahar jaane wala dollar zyada, toh rupaya dheere dheere kamzor."
+  },
+  {
+   "t": "big",
+   "above": "WORLD BANK KE HISAAB SE",
+   "v": "NO. 1",
+   "below": "Remittance paane wala desh: India",
+   "count": false
+  },
+  {
+   "t": "chapter",
+   "title": "VIDESHI PAISA"
+  },
+  {
+   "t": "steps",
+   "title": "PAISA ANDAR",
+   "items": [
+    "Videshi investor",
+    "Dollar laata hai",
+    "Rupaye mein badalta hai",
+    "Rupaya majboot"
+   ]
+  },
+  {
+   "t": "vs",
+   "a": [
+    "FII KHAREED",
+    "Rupaya majboot"
+   ],
+   "b": [
+    "FII BECHE",
+    "Rupaya kamzor"
+   ]
+  },
+  {
+   "t": "quote",
+   "q": "Tezi se aata, tezi se jaata. Isliye naam hai hot money."
+  },
+  {
+   "t": "chapter",
+   "title": "US BYAAJ DAR"
+  },
+  {
+   "t": "big",
+   "above": "FED RATE BADHA",
+   "v": "DOLLAR MAJBOOT",
+   "below": "Duniya ka paisa dollar ki taraf",
+   "count": false,
+   "sz": 180
+  },
+  {
+   "t": "quote",
+   "q": "Kabhi rupaya India ki wajah se nahi, America ki wajah se girta hai."
+  },
+  {
+   "t": "chapter",
+   "title": "MEHNGAI KA FARK"
+  },
+  {
+   "t": "chart",
+   "title": "LAMBE SAMAY KA TREND",
+   "pts": [
+    [
+     "Pehle",
+     20.0
+    ],
+    [
+     "",
+     40.0
+    ],
+    [
+     "",
+     60.0
+    ],
+    [
+     "Aaj",
+     85.0,
+     "Dheere dheere upar",
+     "#FFB627"
+    ]
+   ],
+   "col": "#FFB627"
+  },
+  {
+   "t": "warn",
+   "title": "GHABRAO MAT",
+   "text": "Lambe samay ka trend achanak nahi badalta. Har giravat par panic nahi."
+  },
+  {
+   "t": "chapter",
+   "title": "RBI KA ROLE"
+  },
+  {
+   "t": "vs",
+   "a": [
+    "RUPAYA TEZI SE GIRA",
+    "RBI dollar bech sakta hai"
+   ],
+   "b": [
+    "RUPAYA TEZI SE CHADHA",
+    "RBI dollar khareed sakta hai"
+   ]
+  },
+  {
+   "t": "quote",
+   "q": "RBI ka kaam daam tay karna nahi, jhatke kam karna hai."
+  },
+  {
+   "t": "big",
+   "above": "BADE FOREX RESERVES",
+   "v": "ZYADA TAAKAT",
+   "below": "Mushkil waqt mein sahara",
+   "count": false,
+   "sz": 180
+  },
+  {
+   "t": "steps",
+   "title": "6 WAJAH",
+   "items": [
+    "Tel",
+    "Trade deficit",
+    "Videshi paisa",
+    "US byaaj",
+    "Mehngai",
+    "RBI"
+   ]
+  },
+  {
+   "t": "vs",
+   "a": [
+    "MEHNGA",
+    "Petrol, phone",
+    "Videsh ki padhai"
+   ],
+   "b": [
+    "FAAYDA",
+    "Exporters",
+    "Remittance paane wale"
+   ]
+  },
+  {
+   "t": "big",
+   "above": "FEES $10,000, DOLLAR ₹1 MEHNGA",
+   "v": "+₹10,000",
+   "below": "Utna zyada kharcha",
+   "col": "#FF4D5E",
+   "count": false
+  },
+  {
+   "t": "vs",
+   "a": [
+    "LEGAL",
+    "NSE / BSE",
+    "USD/INR jaise pairs"
+   ],
+   "b": [
+    "RBI KE RAASTE KE BAHAR",
+    "Videshi apps",
+    "Bhaari leverage"
+   ]
+  },
+  {
+   "t": "warn",
+   "title": "KHABAR PAR TURANT TRADE",
+   "text": "Jab tak aap padhte ho, bade players daam badal chuke hote hain."
+  },
+  {
+   "t": "chapter",
+   "title": "CHECKLIST"
+  },
+  {
+   "t": "list",
+   "title": "SAWAAL 1-3",
+   "items": [
+    [
+     "Tel ka haal?",
+     "dot"
+    ],
+    [
+     "FII khareed ya bech?",
+     "dot"
+    ],
+    [
+     "US byaaj dar?",
+     "dot"
+    ]
+   ]
+  },
+  {
+   "t": "list",
+   "title": "SAWAAL 4-5",
+   "items": [
+    [
+     "RBI ne kya kiya?",
+     "dot"
+    ],
+    [
+     "Ek din ya lamba trend?",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "t": "quote",
+   "q": "Samajhna pehle, trade baad mein."
+  },
+  {
+   "t": "list",
+   "title": "RECAP",
+   "items": [
+    [
+     "Maang aur supply",
+     "dot"
+    ],
+    [
+     "Tel aur import: maang",
+     "no"
+    ],
+    [
+     "FII aur remittance: supply",
+     "ok"
+    ],
+    [
+     "RBI: jhatke kam",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "t": "cta",
+   "title": "Sabse bada asar kiska?",
+   "next": "Comment karo 👇"
+  },
+  {
+   "t": "cta",
+   "title": "Dost ko BHEJO",
+   "next": "Subscribe: Rupee to Pip"
+  },
+  {
+   "t": "warn",
+   "title": "SIRF EDUCATION",
+   "text": "Financial advice nahi. Trading mein risk hai. Sirf RBI authorised platforms."
+  }
+ ]
+}
