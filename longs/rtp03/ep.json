@@ -160,6 +160,15 @@
    "count": false
   },
   {
+   "t": "steps",
+   "title": "TEL KA ASAR",
+   "items": [
+    "Tel mehnga",
+    "Transport mehnga",
+    "Saaman mehnga"
+   ]
+  },
+  {
    "t": "chapter",
    "title": "TRADE DEFICIT"
   },
@@ -231,6 +240,13 @@
   {
    "t": "quote",
    "q": "Kabhi rupaya India ki wajah se nahi, America ki wajah se girta hai."
+  },
+  {
+   "t": "big",
+   "above": "FED MEETING",
+   "v": "EK LINE",
+   "below": "Bhi rupaye ko hila sakti hai",
+   "count": false
   },
   {
    "t": "chapter",
@@ -383,6 +399,11 @@
   {
    "t": "quote",
    "q": "Samajhna pehle, trade baad mein."
+  },
+  {
+   "t": "warn",
+   "title": "GUARANTEE = KHATRA",
+   "text": "Kal rupaya kahan hoga, koi pakka nahi bata sakta."
   },
   {
    "t": "list",
