@@ -95,7 +95,7 @@
   },
   {
    "t": "big",
-   "above": "1.0850 → 1.0851",
+   "above": "1.0850 se 1.0851",
    "v": "1 PIP",
    "below": "Chautha decimal",
    "count": false
@@ -131,7 +131,7 @@
    "title": "1 TICK KA FAAYDA YA NUKSAAN",
    "items": [
     "₹0.0025",
-    "× $1,000",
+    "x $1,000",
     "= ₹2.50 per lot"
    ]
   },
@@ -281,8 +281,8 @@
    "title": "EXAMPLE",
    "items": [
     "40 tick",
-    "× ₹2.50",
-    "× 2 lot",
+    "x ₹2.50",
+    "x 2 lot",
     "= ₹200 + charges"
    ]
   },
@@ -314,7 +314,7 @@
   },
   {
    "t": "quote",
-   "q": "Lot = sehne layak nuksaan ÷ (stop loss tick × ₹2.50)",
+   "q": "Lot = sehne layak nuksaan, bhaag (stop loss tick x ₹2.50)",
    "by": "Formula"
   },
   {
@@ -322,14 +322,14 @@
    "title": "FORMULA EXAMPLE",
    "items": [
     "Nuksaan: ₹1,000",
-    "Per lot: 40 × ₹2.50 = ₹100",
+    "Per lot: 40 x ₹2.50 = ₹100",
     "Max lot = 10"
    ]
   },
   {
    "t": "big",
    "above": "CHARGES KE LIYE JAGAH",
-   "v": "10 → 8-9 LOT",
+   "v": "10 se 8-9 LOT",
    "below": "Thoda kam hi rakho",
    "count": false
   },
@@ -350,7 +350,7 @@
    "title": "KHUD KARO",
    "items": [
     "20 paise = 80 tick",
-    "× ₹2.50 × 5 lot",
+    "x ₹2.50 x 5 lot",
     "= ₹1,000"
    ]
   },

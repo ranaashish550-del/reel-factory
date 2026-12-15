@@ -192,7 +192,7 @@
    "items": [
     "Kul shares",
     "Promoter ke shares hatao",
-    "Bache shares × daam"
+    "Bache shares x daam"
    ]
   },
   {
@@ -226,7 +226,7 @@
   },
   {
    "t": "warn",
-   "title": "NIFTY ≠ AAPKA PORTFOLIO",
+   "title": "NIFTY AAPKA PORTFOLIO NAHI",
    "text": "Nifty gira, aapke shares chadhe. Ya ulta. Dono ho sakta hai."
   },
   {
@@ -332,7 +332,7 @@
   },
   {
    "t": "quote",
-   "q": "Nifty 2% gira ≠ har share 2% gira."
+   "q": "Nifty 2% gira, matlab yeh NAHI ki har share 2% gira."
   },
   {
    "t": "big",
