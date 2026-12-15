@@ -1,0 +1,457 @@
+{
+ "brand": {
+  "name": "Tiny Team AI",
+  "bg1": "#0E1A12",
+  "bg2": "#050B07",
+  "acc": "#2BD67B",
+  "acc2": "#FFC21A",
+  "glow": "rgba(43,214,123,.14)"
+ },
+ "title": {
+  "tag": "FREE HAI, AAJ KARO",
+  "lines": [
+   [
+    "GOOGLE MAPS PAR",
+    "#FFFFFF",
+    140
+   ],
+   [
+    "DUKAAN UPAR",
+    "#2BD67B",
+    190
+   ],
+   [
+    "KAISE DIKHE?",
+    "#FFC21A",
+    170
+   ]
+  ],
+  "line": [
+   [
+    0,
+    0.8
+   ],
+   [
+    0.2,
+    0.7
+   ],
+   [
+    0.4,
+    0.6
+   ],
+   [
+    0.55,
+    0.5
+   ],
+   [
+    0.7,
+    0.4
+   ],
+   [
+    0.85,
+    0.3
+   ],
+   [
+    1,
+    0.2
+   ]
+  ]
+ },
+ "disclaimer": "Sample dukaan ka example. Google ki ranking ki koi guarantee nahi. AI ka har jawab post karne se pehle khud check karein.",
+ "scenes": [
+  {
+   "t": "cover"
+  },
+  {
+   "t": "list",
+   "title": "AAJ KI VIDEO",
+   "items": [
+    [
+     "Business Profile kya hai",
+     "dot"
+    ],
+    [
+     "Profile poora bharo",
+     "ok"
+    ],
+    [
+     "Photos aur posts",
+     "ok"
+    ],
+    [
+     "Reviews ka jawab AI se",
+     "ok"
+    ],
+    [
+     "Galtiyan",
+     "no"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "title": "GUARANTEE NAHI",
+   "text": "Upar dikhne ki guarantee koi nahi deta. Par chances badhte hain. Aur free hai."
+  },
+  {
+   "t": "chapter",
+   "title": "BUSINESS PROFILE"
+  },
+  {
+   "t": "list",
+   "title": "PROFILE MEIN",
+   "items": [
+    [
+     "Naam aur address",
+     "dot"
+    ],
+    [
+     "Timing aur phone",
+     "dot"
+    ],
+    [
+     "Photos",
+     "dot"
+    ],
+    [
+     "Reviews",
+     "dot"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "title": "GOOGLE KE 3 POINT",
+   "items": [
+    "Relevance",
+    "Distance",
+    "Prominence"
+   ]
+  },
+  {
+   "t": "quote",
+   "q": "Doori aapke haath mein nahi. Baaki do hain."
+  },
+  {
+   "t": "steps",
+   "title": "PHONE SE SHURU",
+   "items": [
+    "Google Maps app",
+    "Apni dukaan dhoondho",
+    "Claim this business"
+   ]
+  },
+  {
+   "t": "chapter",
+   "title": "POORA PROFILE"
+  },
+  {
+   "t": "big",
+   "above": "STEP 1",
+   "v": "VERIFY KARO",
+   "below": "Bina verify, poori taakat nahi",
+   "count": false
+  },
+  {
+   "t": "big",
+   "above": "STEP 2",
+   "v": "SAHI CATEGORY",
+   "below": "Sirf 'dukaan' nahi, 'mithai ki dukaan'",
+   "count": false,
+   "sz": 190
+  },
+  {
+   "t": "list",
+   "title": "STEP 3: SAB BHARO",
+   "items": [
+    [
+     "Timing, tyohaar ki timing",
+     "ok"
+    ],
+    [
+     "Phone, WhatsApp",
+     "ok"
+    ],
+    [
+     "Delivery area",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "t": "quote",
+   "q": "Meri mithai ki dukaan ka chhota description likho. Saral bhasha. Koi jhootha daava nahi.",
+   "by": "Example prompt"
+  },
+  {
+   "t": "vs",
+   "a": [
+    "MAT LIKHO",
+    "Shehar ka No.1",
+    "Sabse sasta"
+   ],
+   "b": [
+    "LIKHO",
+    "1995 se",
+    "Desi ghee, ghar jaisa swaad"
+   ]
+  },
+  {
+   "t": "big",
+   "above": "HAR JAGAH",
+   "v": "EK JAISA",
+   "below": "Naam, address, phone",
+   "count": false
+  },
+  {
+   "t": "chapter",
+   "title": "PHOTOS AUR POSTS"
+  },
+  {
+   "t": "list",
+   "title": "KAUN SI PHOTOS",
+   "items": [
+    [
+     "Bahar se dukaan",
+     "ok"
+    ],
+    [
+     "Andar ka counter",
+     "ok"
+    ],
+    [
+     "Best saaman",
+     "ok"
+    ],
+    [
+     "Internet ki photo",
+     "no"
+    ]
+   ]
+  },
+  {
+   "t": "big",
+   "above": "SABSE ZAROORI",
+   "v": "BAHAR KI PHOTO",
+   "below": "Naya customer isi se pehchaanta hai",
+   "count": false,
+   "sz": 190
+  },
+  {
+   "t": "list",
+   "title": "PHOTO TIPS",
+   "items": [
+    [
+     "Din ki roshni",
+     "ok"
+    ],
+    [
+     "Saaf background",
+     "ok"
+    ],
+    [
+     "Dhundhli photo",
+     "no"
+    ]
+   ]
+  },
+  {
+   "t": "big",
+   "above": "HAR HAFTE",
+   "v": "NAYI PHOTOS",
+   "below": "Profile zinda lagti hai",
+   "count": false
+  },
+  {
+   "t": "quote",
+   "q": "Naya aaya: kesar peda. Is hafte dukaan par taste karein.",
+   "by": "Example post"
+  },
+  {
+   "t": "list",
+   "title": "AAM SAWAAL",
+   "items": [
+    [
+     "Parking hai?",
+     "dot"
+    ],
+    [
+     "Home delivery?",
+     "dot"
+    ],
+    [
+     "Order pehle de sakte hain?",
+     "dot"
+    ]
+   ]
+  },
+  {
+   "t": "list",
+   "title": "INSIGHTS",
+   "items": [
+    [
+     "Kitno ne dekha",
+     "dot"
+    ],
+    [
+     "Kitno ne call kiya",
+     "dot"
+    ],
+    [
+     "Kitno ne raasta poocha",
+     "dot"
+    ]
+   ]
+  },
+  {
+   "t": "chapter",
+   "title": "REVIEWS"
+  },
+  {
+   "t": "quote",
+   "q": "Har review ka jawab. Naye log isi se bharosa karte hain."
+  },
+  {
+   "t": "quote",
+   "q": "Dhanyavaad Neha ji! Khushi hui ki aapko kaju katli pasand aayi. Phir aaiye.",
+   "by": "Example jawab"
+  },
+  {
+   "t": "steps",
+   "title": "BURE REVIEW KA JAWAB",
+   "items": [
+    "Maafi",
+    "Galti maano",
+    "Theek karne ka raasta"
+   ]
+  },
+  {
+   "t": "quote",
+   "q": "Maafi, order der se mila. Hum sudhaar rahe hain. Is number par baat kijiye.",
+   "by": "Example jawab"
+  },
+  {
+   "t": "big",
+   "above": "JAWAB KAB DO",
+   "v": "1-2 DIN MEIN",
+   "below": "AI se ek minute ka kaam",
+   "count": false
+  },
+  {
+   "t": "big",
+   "above": "REVIEW KAISE MILEN",
+   "v": "BAS POOCHO",
+   "below": "QR code, par inaam ya chhoot nahi",
+   "count": false
+  },
+  {
+   "t": "quote",
+   "q": "Ek baat teen baar aaye, toh woh review nahi, salah hai."
+  },
+  {
+   "t": "chapter",
+   "title": "GALTIYAN"
+  },
+  {
+   "t": "warn",
+   "title": "GALTI 1: NAKLI REVIEWS",
+   "text": "Google ke niyamon ke khilaaf. Reviews hat sakte hain, profile par asar."
+  },
+  {
+   "t": "warn",
+   "title": "GALTI 2: REVIEW KE BADLE GIFT",
+   "text": "Yeh bhi niyamon ke khilaaf. Bas review maango."
+  },
+  {
+   "t": "warn",
+   "title": "GALTI 3: NAAM MEIN EXTRA",
+   "text": "Naam wahi jo board par likha hai."
+  },
+  {
+   "t": "big",
+   "above": "GALTI 4",
+   "v": "GALAT TIMING",
+   "below": "Band dukaan = bura review",
+   "col": "#FF4D5E",
+   "count": false
+  },
+  {
+   "t": "list",
+   "title": "AI KA JAWAB CHECK",
+   "items": [
+    [
+     "Naam sahi?",
+     "ok"
+    ],
+    [
+     "Daam sahi?",
+     "ok"
+    ],
+    [
+     "Koi jhootha vaada?",
+     "no"
+    ]
+   ]
+  },
+  {
+   "t": "big",
+   "above": "PROFILE KA LINK",
+   "v": "WHATSAPP + INSTA",
+   "below": "Review aur address, ek click mein",
+   "count": false,
+   "sz": 180
+  },
+  {
+   "t": "vs",
+   "a": [
+    "GALAT",
+    "2 dukaan, 1 profile"
+   ],
+   "b": [
+    "SAHI",
+    "Har dukaan ki alag profile"
+   ]
+  },
+  {
+   "t": "list",
+   "title": "RECAP",
+   "items": [
+    [
+     "Verify + poora profile",
+     "ok"
+    ],
+    [
+     "Sahi category",
+     "ok"
+    ],
+    [
+     "Asli photos har hafte",
+     "ok"
+    ],
+    [
+     "Har review ka jawab",
+     "ok"
+    ],
+    [
+     "Nakli review, gift",
+     "no"
+    ]
+   ]
+  },
+  {
+   "t": "cta",
+   "title": "Aapki dukaan Maps par hai?",
+   "next": "Comment karo 👇"
+  },
+  {
+   "t": "cta",
+   "title": "Dukaan wale dost ko bhejo",
+   "next": "Subscribe: Tiny Team AI"
+  },
+  {
+   "t": "warn",
+   "title": "DHYAN RAHE",
+   "text": "Ranking ki guarantee nahi. Google ke niyam official help page par padho."
+  }
+ ]
+}

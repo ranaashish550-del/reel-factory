@@ -1,0 +1,412 @@
+{
+ "brand": {
+  "name": "Nifty Graph",
+  "bg1": "#0B1020",
+  "bg2": "#05070D",
+  "acc": "#FF3B3B",
+  "acc2": "#FFC21A",
+  "glow": "rgba(255,59,59,.16)"
+ },
+ "title": {
+  "tag": "MARKET GIRA, AB KYA?",
+  "lines": [
+   [
+    "NIFTY 50",
+    "#FFFFFF",
+    200
+   ],
+   [
+    "ASAL MEIN HAI",
+    "#FFC21A",
+    160
+   ],
+   [
+    "KYA?",
+    "#FF3B3B",
+    230
+   ]
+  ],
+  "line": [
+   [
+    0,
+    0.7
+   ],
+   [
+    0.2,
+    0.6
+   ],
+   [
+    0.35,
+    0.65
+   ],
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.65,
+    0.5
+   ],
+   [
+    0.8,
+    0.3
+   ],
+   [
+    1,
+    0.2
+   ]
+  ]
+ },
+ "disclaimer": "Education only. Not investment advice. No stock tips or buy/sell calls. Index rules and data: check NSE's official website.",
+ "scenes": [
+  {
+   "t": "cover"
+  },
+  {
+   "t": "list",
+   "title": "AAJ KI VIDEO",
+   "items": [
+    [
+     "Index kya hai",
+     "dot"
+    ],
+    [
+     "Kaun si companies",
+     "dot"
+    ],
+    [
+     "Wazan kaise tay hota hai",
+     "ok"
+    ],
+    [
+     "Andar bahar kaise",
+     "dot"
+    ],
+    [
+     "Aapke liye matlab",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "title": "KOI TIP NAHI",
+   "text": "Kisi share ki salah nahi. Sirf samajh."
+  },
+  {
+   "t": "chapter",
+   "title": "INDEX KYA HAI"
+  },
+  {
+   "t": "quote",
+   "q": "Index = poori class ka average. Ek number mein poore market ka haal."
+  },
+  {
+   "t": "big",
+   "above": "NSE KI BADI COMPANIES",
+   "v": "50",
+   "below": "Milkar banta hai ek number"
+  },
+  {
+   "t": "vs",
+   "a": [
+    "NIFTY 50",
+    "NSE",
+    "50 companies"
+   ],
+   "b": [
+    "SENSEX",
+    "BSE",
+    "30 companies"
+   ]
+  },
+  {
+   "t": "big",
+   "above": "BASE: NOVEMBER 1995",
+   "v": "1,000",
+   "below": "Wahan se shuru hua safar",
+   "count": false
+  },
+  {
+   "t": "big",
+   "above": "MARKET KHULA HAI TOH",
+   "v": "HAR SECOND",
+   "below": "Nifty badalta rehta hai",
+   "count": false
+  },
+  {
+   "t": "chapter",
+   "title": "KAUN SI COMPANIES"
+  },
+  {
+   "t": "list",
+   "title": "SECTORS",
+   "items": [
+    [
+     "Banks aur finance",
+     "dot"
+    ],
+    [
+     "IT",
+     "dot"
+    ],
+    [
+     "Oil and gas",
+     "dot"
+    ],
+    [
+     "FMCG, auto, pharma, metal",
+     "dot"
+    ]
+   ]
+  },
+  {
+   "t": "big",
+   "above": "AAM TAUR PAR SABSE BADA HISSA",
+   "v": "BANKS",
+   "below": "Banks hile toh Nifty hile",
+   "count": false
+  },
+  {
+   "t": "quote",
+   "q": "Ek bada sector bura, toh poore market ki khabar buri."
+  },
+  {
+   "t": "chapter",
+   "title": "WAZAN KAISE"
+  },
+  {
+   "t": "vs",
+   "a": [
+    "BADI COMPANY",
+    "Zyada wazan"
+   ],
+   "b": [
+    "CHHOTI COMPANY",
+    "Kam wazan"
+   ]
+  },
+  {
+   "t": "steps",
+   "title": "FREE FLOAT MARKET VALUE",
+   "items": [
+    "Kul shares",
+    "Promoter ke shares hatao",
+    "Bache shares × daam"
+   ]
+  },
+  {
+   "t": "quote",
+   "q": "Nifty wahi ginta hai jo aap sach mein khareed sakte ho."
+  },
+  {
+   "t": "chart",
+   "title": "TOP 10 KA ASAR",
+   "pts": [
+    [
+     "Top 10 gire",
+     30.0
+    ],
+    [
+     "",
+     45.0
+    ],
+    [
+     "Baaki 40 chadhe",
+     55.0
+    ],
+    [
+     "Nifty phir bhi neeche",
+     40.0,
+     "Bade wazan ka asar",
+     "#FFC21A"
+    ]
+   ],
+   "col": "#FF3B3B"
+  },
+  {
+   "t": "warn",
+   "title": "NIFTY ≠ AAPKA PORTFOLIO",
+   "text": "Nifty gira, aapke shares chadhe. Ya ulta. Dono ho sakta hai."
+  },
+  {
+   "t": "warn",
+   "title": "INDEX MEIN ENTRY",
+   "text": "Index funds ko khareedna padta hai, share hilta hai. Par trade risky."
+  },
+  {
+   "t": "chapter",
+   "title": "ANDAR BAHAR"
+  },
+  {
+   "t": "big",
+   "above": "NSE KI SAMIKSHA",
+   "v": "SAAL MEIN 2 BAAR",
+   "below": "Kamzor bahar, nayi badi andar",
+   "count": false,
+   "sz": 170
+  },
+  {
+   "t": "list",
+   "title": "NIYAM (MOTI BAAT)",
+   "items": [
+    [
+     "Free float market value",
+     "dot"
+    ],
+    [
+     "Kitna trade hota hai",
+     "dot"
+    ],
+    [
+     "NSE par list",
+     "dot"
+    ]
+   ]
+  },
+  {
+   "t": "quote",
+   "q": "Nifty khud ko saaf karta rehta hai. Kamzor bahar, badhti andar."
+  },
+  {
+   "t": "vs",
+   "a": [
+    "PEHLE KA NIFTY",
+    "Kuch purane naam"
+   ],
+   "b": [
+    "AAJ KA NIFTY",
+    "Kai naye naam"
+   ]
+  },
+  {
+   "t": "chapter",
+   "title": "AAPKE LIYE MATLAB"
+  },
+  {
+   "t": "big",
+   "above": "MATLAB 1",
+   "v": "THERMOMETER",
+   "below": "Ek din nahi, lamba trend dekho",
+   "count": false,
+   "sz": 190
+  },
+  {
+   "t": "steps",
+   "title": "INDEX FUND",
+   "items": [
+    "Nifty ki 50 companies",
+    "Usi wazan mein",
+    "Ek hi investment"
+   ]
+  },
+  {
+   "t": "vs",
+   "a": [
+    "ACTIVE FUND",
+    "Manager share chunta hai",
+    "Kharcha aksar zyada"
+   ],
+   "b": [
+    "INDEX FUND",
+    "Index follow karta hai",
+    "Kharcha aksar kam"
+   ]
+  },
+  {
+   "t": "warn",
+   "title": "RISK HAI",
+   "text": "Index fund bhi market ke saath girta hai. Bas ek company ka risk kam."
+  },
+  {
+   "t": "quote",
+   "q": "Seedha raasta ho sakta hai. Par har kisi ke liye nahi. Apni zaroorat dekho."
+  },
+  {
+   "t": "big",
+   "above": "MATLAB 3",
+   "v": "NIFTY SE MILAO",
+   "below": "Saalon se peeche? Socho",
+   "count": false,
+   "sz": 190
+  },
+  {
+   "t": "quote",
+   "q": "Nifty 2% gira ≠ har share 2% gira."
+  },
+  {
+   "t": "big",
+   "above": "ROZ NAHI",
+   "v": "MAHINE MEIN 1",
+   "below": "Lambi tasveer, kam ghabrahat",
+   "count": false
+  },
+  {
+   "t": "chapter",
+   "title": "CHECKLIST"
+  },
+  {
+   "t": "list",
+   "title": "3 SAWAAL",
+   "items": [
+    [
+     "Kaun sa sector?",
+     "dot"
+    ],
+    [
+     "Ek din ya lamba trend?",
+     "dot"
+    ],
+    [
+     "Mere portfolio par asar?",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "t": "quote",
+   "q": "Sawaal samajh mein aaye, toh khabar dara nahi payegi."
+  },
+  {
+   "t": "quote",
+   "q": "Index ek chalti hui list hai, fix tokri nahi."
+  },
+  {
+   "t": "list",
+   "title": "RECAP",
+   "items": [
+    [
+     "50 badi companies",
+     "dot"
+    ],
+    [
+     "Wazan: free float value",
+     "ok"
+    ],
+    [
+     "Saal mein 2 baar samiksha",
+     "dot"
+    ],
+    [
+     "Thermometer, portfolio nahi",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "t": "cta",
+   "title": "Free float pata tha?",
+   "next": "Comment karo aur Nifty Graph ko subscribe karo"
+  },
+  {
+   "t": "cta",
+   "title": "Dost ko BHEJO",
+   "next": "Market gira, ab kya? Nifty Graph"
+  },
+  {
+   "t": "warn",
+   "title": "SIRF EDUCATION",
+   "text": "Koi tip ya advice nahi. Niyam aur data NSE ki website par check karo."
+  }
+ ]
+}

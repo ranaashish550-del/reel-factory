@@ -1,0 +1,395 @@
+{
+ "brand": {
+  "name": "Rupee to Pip",
+  "bg1": "#07152A",
+  "bg2": "#030A16",
+  "acc": "#1FD286",
+  "acc2": "#FFB627",
+  "glow": "rgba(31,210,134,.14)"
+ },
+ "title": {
+  "tag": "FOREX KI ABC",
+  "lines": [
+   [
+    "PIP, LOT, SPREAD",
+    "#FFFFFF",
+    140
+   ],
+   [
+    "NAHI SAMJHE?",
+    "#FFB627",
+    170
+   ],
+   [
+    "TOH TRADE MAT KARO",
+    "#FF4D5E",
+    120
+   ]
+  ],
+  "line": [
+   [
+    0,
+    0.3
+   ],
+   [
+    0.2,
+    0.4
+   ],
+   [
+    0.35,
+    0.35
+   ],
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.65,
+    0.5
+   ],
+   [
+    0.8,
+    0.7
+   ],
+   [
+    1,
+    0.8
+   ]
+  ]
+ },
+ "disclaimer": "For education only. Not financial advice. Currency trading is risky; use only RBI-authorised platforms and recognised Indian exchanges.",
+ "scenes": [
+  {
+   "t": "cover"
+  },
+  {
+   "t": "list",
+   "title": "AAJ KI VIDEO",
+   "items": [
+    [
+     "Pip aur tick",
+     "dot"
+    ],
+    [
+     "Lot size",
+     "dot"
+    ],
+    [
+     "Spread aur charges",
+     "no"
+    ],
+    [
+     "Trade se pehle ka hisaab",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "title": "LEGAL RAASTA",
+   "text": "India mein: NSE / BSE par rupaye wale pairs. Examples USD/INR par."
+  },
+  {
+   "t": "chapter",
+   "title": "PIP AUR TICK"
+  },
+  {
+   "t": "big",
+   "above": "1.0850 → 1.0851",
+   "v": "1 PIP",
+   "below": "Chautha decimal",
+   "count": false
+  },
+  {
+   "t": "big",
+   "above": "USD/INR KA SABSE CHHOTA TICK",
+   "v": "₹0.0025",
+   "below": "Ek paise ka chauthai",
+   "count": false
+  },
+  {
+   "t": "quote",
+   "q": "Chhota tick, bada lot. Asli khel guna mein hai."
+  },
+  {
+   "t": "quote",
+   "q": "Har chhoti candle ke andar daam tick tick hilta hai."
+  },
+  {
+   "t": "chapter",
+   "title": "LOT SIZE"
+  },
+  {
+   "t": "big",
+   "above": "NSE PAR 1 LOT USD/INR",
+   "v": "$1,000",
+   "below": "Kam se kam ek poora lot",
+   "count": false
+  },
+  {
+   "t": "steps",
+   "title": "1 TICK KA FAAYDA YA NUKSAAN",
+   "items": [
+    "₹0.0025",
+    "× $1,000",
+    "= ₹2.50 per lot"
+   ]
+  },
+  {
+   "t": "big",
+   "above": "10 PAISE KI CHAAL, 1 LOT",
+   "v": "₹100",
+   "below": "Faayda ya nuksaan",
+   "count": false
+  },
+  {
+   "t": "vs",
+   "a": [
+    "1 LOT",
+    "10 paise = ₹100"
+   ],
+   "b": [
+    "10 LOT",
+    "10 paise = ₹1,000"
+   ]
+  },
+  {
+   "t": "big",
+   "above": "PEHLA SAWAAL",
+   "v": "1 TICK = KITNA?",
+   "below": "Nahi pata? Andhere mein trade",
+   "count": false,
+   "sz": 180
+  },
+  {
+   "t": "warn",
+   "title": "VIDESHI APPS",
+   "text": "Bada lot + bhaari leverage. Aur RBI ke allowed raaste ke bahar."
+  },
+  {
+   "t": "chapter",
+   "title": "SPREAD AUR CHARGES"
+  },
+  {
+   "t": "vs",
+   "a": [
+    "BECHNE KA DAAM",
+    "83.5025"
+   ],
+   "b": [
+    "KHAREEDNE KA DAAM",
+    "83.5050"
+   ]
+  },
+  {
+   "t": "quote",
+   "q": "Trade lete hi thoda minus. Pehle spread cover hoga, phir faayda."
+  },
+  {
+   "t": "list",
+   "title": "HAR TRADE KE KHARCHE",
+   "items": [
+    [
+     "Spread",
+     "dot"
+    ],
+    [
+     "Brokerage",
+     "dot"
+    ],
+    [
+     "Exchange charges",
+     "dot"
+    ],
+    [
+     "GST, stamp duty",
+     "dot"
+    ]
+   ]
+  },
+  {
+   "t": "chart",
+   "title": "ZYADA TRADE, ZYADA KHARCHA",
+   "pts": [
+    [
+     "1 trade",
+     5.0
+    ],
+    [
+     "5",
+     25.0
+    ],
+    [
+     "10",
+     50.0
+    ],
+    [
+     "20 trade",
+     100.0,
+     "Kharcha badhta gaya",
+     "#FFB627"
+    ]
+   ],
+   "col": "#FF4D5E"
+  },
+  {
+   "t": "steps",
+   "title": "CHHOTA TEST",
+   "items": [
+    "Contract notes kholo",
+    "Saare charges jodo",
+    "Number dekho"
+   ]
+  },
+  {
+   "t": "quote",
+   "q": "Zyada trade ka matlab zyada kamaai nahi. Kai baar sirf zyada kharcha."
+  },
+  {
+   "t": "warn",
+   "title": "SPREAD KAB BADHTA HAI",
+   "text": "Kam trading ke waqt aur badi khabar ke aas paas."
+  },
+  {
+   "t": "big",
+   "above": "CHHUPA KHARCHA",
+   "v": "SLIPPAGE",
+   "below": "Order thoda alag daam par laga",
+   "count": false,
+   "sz": 190
+  },
+  {
+   "t": "warn",
+   "title": "BADI KHABAR",
+   "text": "RBI policy, US jobs data: spread aur slippage dono badh sakte hain."
+  },
+  {
+   "t": "chapter",
+   "title": "TRADE SE PEHLE KA HISAAB"
+  },
+  {
+   "t": "steps",
+   "title": "3 SAWAAL",
+   "items": [
+    "Stop loss kitne tick?",
+    "Kitne lot?",
+    "Kul nuksaan + charges?"
+   ]
+  },
+  {
+   "t": "steps",
+   "title": "EXAMPLE",
+   "items": [
+    "40 tick",
+    "× ₹2.50",
+    "× 2 lot",
+    "= ₹200 + charges"
+   ]
+  },
+  {
+   "t": "big",
+   "above": "₹1 LAKH ACCOUNT MEIN ₹200",
+   "v": "0.2%",
+   "below": "Samajhdaar risk",
+   "col": "#1FD286"
+  },
+  {
+   "t": "big",
+   "above": "20 LOT, SAME STOP LOSS",
+   "v": "₹2,000",
+   "below": "Ek trade mein 2%",
+   "col": "#FF4D5E",
+   "count": false
+  },
+  {
+   "t": "vs",
+   "a": [
+    "GALAT",
+    "Pehle lot, baad mein hisaab"
+   ],
+   "b": [
+    "SAHI",
+    "Pehle nuksaan ka hisaab, phir lot"
+   ]
+  },
+  {
+   "t": "quote",
+   "q": "Lot = sehne layak nuksaan ÷ (stop loss tick × ₹2.50)",
+   "by": "Formula"
+  },
+  {
+   "t": "steps",
+   "title": "FORMULA EXAMPLE",
+   "items": [
+    "Nuksaan: ₹1,000",
+    "Per lot: 40 × ₹2.50 = ₹100",
+    "Max lot = 10"
+   ]
+  },
+  {
+   "t": "big",
+   "above": "CHARGES KE LIYE JAGAH",
+   "v": "10 → 8-9 LOT",
+   "below": "Thoda kam hi rakho",
+   "count": false
+  },
+  {
+   "t": "big",
+   "above": "HAR TRADE SE PEHLE",
+   "v": "NOTEBOOK",
+   "below": "Hisaab likho, aadat banao",
+   "count": false
+  },
+  {
+   "t": "warn",
+   "title": "MARGIN",
+   "text": "Exchange aur broker tay karte hain. Badal bhi sakta hai."
+  },
+  {
+   "t": "steps",
+   "title": "KHUD KARO",
+   "items": [
+    "20 paise = 80 tick",
+    "× ₹2.50 × 5 lot",
+    "= ₹1,000"
+   ]
+  },
+  {
+   "t": "list",
+   "title": "RECAP",
+   "items": [
+    [
+     "1 tick = ₹2.50 / lot",
+     "dot"
+    ],
+    [
+     "Spread + charges = kharcha",
+     "no"
+    ],
+    [
+     "Zyada trade = zyada kharcha",
+     "no"
+    ],
+    [
+     "Lot nuksaan ke hisaab se",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "t": "cta",
+   "title": "₹500 nuksaan, 20 tick stop. Kitne lot?",
+   "next": "Comment karo 👇"
+  },
+  {
+   "t": "cta",
+   "title": "Dost ko BHEJO",
+   "next": "Subscribe: Rupee to Pip"
+  },
+  {
+   "t": "warn",
+   "title": "SIRF EDUCATION",
+   "text": "Financial advice nahi. Lot size aur charges official website par check karo."
+  }
+ ]
+}

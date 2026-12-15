@@ -1,0 +1,81 @@
+Pip, lot, spread, tick. Yeh shabd har forex video mein aate hain, par zyadatar log bina samjhe trade kar lete hain. Aaj in chaar shabdon ko itna aasaan kar denge ki aap khud hisaab laga sako.
+
+Is video mein chaar hisse hain. Pip aur tick kya hai. Lot size kya hota hai. Spread aur charges ka asli kharcha. Aur end mein ek seedha hisaab, jo har trade se pehle karna chahiye.
+
+Ek baat pehle. India mein currency trading ka legal raasta recognised Indian exchanges hain, jaise NSE aur BSE, rupaye wale pairs ke saath. Isliye aaj ke examples USD INR par honge.
+
+Pehla hissa. Pip aur tick.
+
+Pip ka matlab hai daam ki sabse chhoti aam chaal. Videshi pairs jaise EUR USD mein yeh chautha decimal hota hai. Jaise 1.0850 se 1.0851, yaani ek pip.
+
+India ke exchange par USD INR mein isse tick kehte hain. Yahan sabse chhoti chaal hai 0.0025 rupaye, yaani ek paisa bhi nahi, uska ek chauthai.
+
+Sunne mein bahut chhota lagta hai. Par yeh chhota number tab bada ho jaata hai, jab aap ise lot size se guna karte ho.
+
+Ek aur baat tick ke baare mein. Chart par aap jo chhoti chhoti candles dekhte ho, unke andar daam kai baar tick tick karke upar neeche hota hai. Har tick aapke account ko thoda sa hilaata hai.
+
+Doosra hissa. Lot size.
+
+Lot matlab ek contract mein kitni currency hai. NSE par USD INR ka ek lot, ek hazaar dollar ka hota hai. Aap aadha lot nahi le sakte. Kam se kam ek poora lot.
+
+Ab hisaab dekhiye. Ek tick, yaani 0.0025 rupaye, guna ek hazaar dollar. Matlab ek tick ki chaal par ek lot mein dhaai rupaye ka fark.
+
+Agar daam das paise hila, yaani 0.10 rupaye, toh woh chaalees tick hue. Chaalees guna dhaai, matlab ek lot par sau rupaye ka faayda ya nuksaan.
+
+Aur agar aapne das lot liye, toh wahi das paise ki chaal hazaar rupaye ki ho jaati hai. Isliye lot ki ginti hi aapka asli risk tay karti hai.
+
+Isliye trade lene se pehle hamesha poochiye, ek tick par mera kitna faayda ya nuksaan hoga? Jise yeh number nahi pata, woh andhere mein trade kar raha hai.
+
+Ab videshi apps ki baat. Wahan ek standard lot aksar ek lakh units ka hota hai, aur upar se bhaari leverage. Wahan ek pip ki chaal bhi bahut bada nuksaan kar sakti hai. Aur yeh RBI ke allowed raaste ke bahar hai.
+
+Teesra hissa. Spread aur charges.
+
+Spread matlab khareedne aur bechne ke daam ka fark. Jaise kisi waqt khareedne ka daam 83.5050 ho, aur bechne ka 83.5025. Yeh ek tick ka fark hi spread hai.
+
+Iska matlab hai, trade lete hi aap thode minus mein hote ho. Market ko pehle spread jitna aapki taraf chalna padta hai, tab jaakar aap zero par aate ho.
+
+Spread ke alawa aur bhi kharche hote hain. Broker ki brokerage, exchange ke charges, GST, aur stamp duty jaise sarkari charges. Har trade par yeh sab judte hain.
+
+Ek trade mein yeh kharche chhote lagte hain. Par jo log din mein bees trade karte hain, unke liye mahine ke end tak yeh ek badi rakam ban jaati hai.
+
+Ek chhota sa test kijiye. Apne pichhle mahine ke saare trade ki contract notes dekhiye, aur saare charges jod lijiye. Aksar log yeh number dekh kar chaunk jaate hain.
+
+Isliye zyada trade karna zyada kamaai nahi hai. Kai baar zyada trade ka matlab hota hai, broker aur charges ki zyada kamaai.
+
+Spread kab badhta hai? Jab market mein kam log trade kar rahe hon, ya badi khabar aane wali ho. Us waqt khareedne aur bechne ka fark achanak bada ho sakta hai.
+
+Ek aur cheez, slippage. Aapne ek daam par order diya, par order thoda alag daam par laga. Tez market mein yeh aam baat hai, aur yeh bhi ek chhupa kharcha hai.
+
+Aur ek aadat. Badi khabar ke time, jaise RBI policy ya America ka jobs data, naye traders ko trade se door rehna chahiye. Spread aur slippage dono us waqt badh sakte hain.
+
+Chautha hissa. Trade se pehle ka hisaab.
+
+Har trade se pehle teen sawaal. Ek, mera stop loss kitne tick door hai? Do, mere kitne lot hain? Teen, agar stop loss laga, toh kul nuksaan kitna hoga, charges milakar?
+
+Example. Stop loss das paise door hai, yaani chaalees tick. Do lot liye. Toh nuksaan hua chaalees guna dhaai guna do, yaani do sau rupaye, plus charges.
+
+Ab isse apne account se milaiye. Agar account ek lakh ka hai, toh do sau rupaye matlab sirf 0.2 percent risk. Yeh ek samajhdaar trade hai.
+
+Par agar wahi aadmi bees lot le leta, toh nuksaan do hazaar rupaye. Ek trade mein do percent. Aur lagaataar teen galat trade, matlab chhe percent gaya.
+
+Isliye pehle nuksaan ka hisaab, phir lot ki ginti. Ulta nahi. Zyadatar log pehle lot chun lete hain, aur nuksaan ka hisaab baad mein karte hain.
+
+Ek seedha formula yaad rakhiye. Kitne lot lene hain, barabar, jitna nuksaan seh sakte ho, bhaag, stop loss ke tick guna dhaai rupaye.
+
+Example. Aap ek hazaar rupaye ka nuksaan seh sakte ho. Stop loss chaalees tick. Chaalees guna dhaai, yaani sau rupaye per lot. Toh zyada se zyada das lot.
+
+Aur charges ke liye thoda sa margin chhod dijiye. Das ki jagah aath ya nau lot. Yeh chhoti si aadat aapko lambe samay tak bachaati hai.
+
+Yeh hisaab ek notebook mein likhiye. Har trade se pehle. Shuru mein dhima lagega, par kuch hafton mein yeh aapki aadat ban jayegi, aur bina soche ki gayi galtiyan kam hongi.
+
+Ek aur zaroori baat. Exchange par trade karne ke liye margin bhi block hota hai. Margin kitna lagega, yeh exchange aur broker tay karte hain, aur yeh badal bhi sakta hai.
+
+Ek chhota sa samajhne wala sawaal. Agar USD INR ek din mein bees paise hila, aur aapke paas paanch lot the, toh kitna fark pada? Bees paise matlab assi tick. Assi guna dhaai guna paanch, yaani ek hazaar rupaye.
+
+Toh recap. Tick sabse chhoti chaal hai. USD INR par ek tick, ek lot par dhaai rupaye. Spread aur charges har trade ka kharcha hain. Aur lot hamesha nuksaan ke hisaab se chuno.
+
+Ab aapki baari. Agar aap paanch sau rupaye ka nuksaan seh sakte ho, aur stop loss bees tick hai, toh kitne lot? Comment mein jawab likhiye.
+
+Agar yeh video kaam ki lagi, toh us dost ko bhejiye jo bina hisaab ke trade karta hai. Aur Rupee to Pip ko subscribe kijiye.
+
+Yeh video sirf education ke liye hai. Koi financial advice nahi. Lot size aur charges exchange aur broker ke hisaab se badal sakte hain, toh unki official website par zaroor check kijiye. Sirf RBI authorised platforms aur recognised Indian exchanges ka use kijiye.
