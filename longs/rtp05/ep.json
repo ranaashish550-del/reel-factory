@@ -1,0 +1,433 @@
+{
+ "brand": {
+  "name": "Rupee to Pip",
+  "bg1": "#07152A",
+  "bg2": "#030A16",
+  "acc": "#1FD286",
+  "acc2": "#FFB627",
+  "glow": "rgba(31,210,134,.14)"
+ },
+ "title": {
+  "tag": "PAISA BACHAO",
+  "lines": [
+   [
+    "FOREX KE 7 SCAM",
+    "#FFFFFF",
+    150
+   ],
+   [
+    "JO INDIA MEIN",
+    "#FFB627",
+    150
+   ],
+   [
+    "ROZ HOTE HAIN",
+    "#FF4D5E",
+    170
+   ]
+  ],
+  "line": [
+   [
+    0,
+    0.2
+   ],
+   [
+    0.2,
+    0.3
+   ],
+   [
+    0.35,
+    0.25
+   ],
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.65,
+    0.45
+   ],
+   [
+    0.8,
+    0.75
+   ],
+   [
+    1,
+    0.9
+   ]
+  ]
+ },
+ "disclaimer": "For education only. Not financial advice. Check RBI's Alert List before using any forex platform. Report fraud at cybercrime.gov.in or call 1930.",
+ "scenes": [
+  {
+   "t": "cover"
+  },
+  {
+   "t": "list",
+   "title": "AAJ KI VIDEO",
+   "items": [
+    [
+     "Scam kaise shuru hota hai",
+     "dot"
+    ],
+    [
+     "Pehchaan kaise karein",
+     "dot"
+    ],
+    [
+     "Bachne ka tareeka",
+     "ok"
+    ],
+    [
+     "End: checklist",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "t": "big",
+   "above": "RBI KI WEBSITE PAR",
+   "v": "ALERT LIST",
+   "below": "Bina ijaazat wale forex platforms",
+   "count": false
+  },
+  {
+   "t": "chapter",
+   "title": "GUARANTEED RETURN"
+  },
+  {
+   "t": "quote",
+   "q": "Jo pakka return ki guarantee de, woh market nahi, aapka paisa dekh raha hai."
+  },
+  {
+   "t": "list",
+   "title": "PEHCHAAN",
+   "items": [
+    [
+     "Bahut zyada, pakka return",
+     "no"
+    ],
+    [
+     "Risk ki koi baat nahi",
+     "no"
+    ],
+    [
+     "Jaldi karo, sirf aaj",
+     "no"
+    ]
+   ]
+  },
+  {
+   "t": "quote",
+   "q": "Har mahine 20% kamaane wala aapko WhatsApp kyun karega?"
+  },
+  {
+   "t": "chapter",
+   "title": "SIGNAL GROUP"
+  },
+  {
+   "t": "steps",
+   "title": "GROUP KA KHEL",
+   "items": [
+    "Free group, profit screenshots",
+    "VIP fees",
+    "Unka bataya app",
+    "Paisa phas gaya"
+   ]
+  },
+  {
+   "t": "quote",
+   "q": "Unki kamaai trade se nahi, aapki fees se hai."
+  },
+  {
+   "t": "vs",
+   "a": [
+    "GROUP MEIN DIKHTA",
+    "Sirf jeet ke screenshot"
+   ],
+   "b": [
+    "ASLIYAT",
+    "Haar chhupa di jaati hai"
+   ]
+  },
+  {
+   "t": "chapter",
+   "title": "HUM TRADE KARENGE"
+  },
+  {
+   "t": "vs",
+   "a": [
+    "APP MEIN",
+    "Profit dikh raha hai"
+   ],
+   "b": [
+    "ASLIYAT",
+    "Paisa nikal hi nahi raha"
+   ]
+  },
+  {
+   "t": "warn",
+   "title": "APP KA NUMBER",
+   "text": "Nakli app mein profit kuch bhi dikh sakta hai. Asli paisa bank mein aata hai."
+  },
+  {
+   "t": "list",
+   "title": "AUR PEHCHAAN",
+   "items": [
+    [
+     "Naam baar baar badalta",
+     "no"
+    ],
+    [
+     "Customer care sirf WhatsApp",
+     "no"
+    ]
+   ]
+  },
+  {
+   "t": "chapter",
+   "title": "NIKALNE KI FEES"
+  },
+  {
+   "t": "steps",
+   "title": "FEES KA JAAL",
+   "items": [
+    "Nikalna hai?",
+    "Pehle tax bharo",
+    "Phir unlock fees",
+    "Phir aur paisa"
+   ]
+  },
+  {
+   "t": "big",
+   "above": "SABSE BADA RED FLAG",
+   "v": "NIKALNE KE LIYE PAISA DO",
+   "below": "Ruk jaao. Aur paisa mat do",
+   "col": "#FF4D5E",
+   "count": false,
+   "sz": 130
+  },
+  {
+   "t": "chapter",
+   "title": "NAKLI CELEBRITY ADS"
+  },
+  {
+   "t": "warn",
+   "title": "DEEPFAKE",
+   "text": "AI se mashhoor chehre aur awaaz ke nakli video ban sakte hain."
+  },
+  {
+   "t": "list",
+   "title": "PEHCHAAN",
+   "items": [
+    [
+     "Bade vaade",
+     "no"
+    ],
+    [
+     "Ek click par app",
+     "no"
+    ],
+    [
+     "Official account par nahi",
+     "no"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "title": "AD DEKHA?",
+   "items": [
+    "Link mat dabao",
+    "Naam khud search karo",
+    "RBI Alert List check"
+   ]
+  },
+  {
+   "t": "chapter",
+   "title": "DOSTI WALA SCAM"
+  },
+  {
+   "t": "steps",
+   "title": "KAISE CHALTA HAI",
+   "items": [
+    "Nayi dosti",
+    "Bharosa banta hai",
+    "Forex ki baat",
+    "Unka app, aapka paisa"
+   ]
+  },
+  {
+   "t": "quote",
+   "q": "Pehle chhota profit dikhao, phir bada paisa lo. Phir gayab."
+  },
+  {
+   "t": "chapter",
+   "title": "PAISA WAPAS DILAANE WALA"
+  },
+  {
+   "t": "warn",
+   "title": "DOOSRA JHATKA",
+   "text": "Paisa wapas dilaane ke naam par fees maangna aksar naya scam hota hai."
+  },
+  {
+   "t": "quote",
+   "q": "Asli madad sarkari raaste se milti hai, anjaan agent se nahi."
+  },
+  {
+   "t": "warn",
+   "title": "PERSONAL ACCOUNT",
+   "text": "Company ke naam par paisa, par account kisi insaan ka? Bada red flag."
+  },
+  {
+   "t": "list",
+   "title": "7 SCAM",
+   "items": [
+    [
+     "Guaranteed return",
+     "no"
+    ],
+    [
+     "Signal group",
+     "no"
+    ],
+    [
+     "Hum trade karenge",
+     "no"
+    ],
+    [
+     "Nikalne ki fees",
+     "no"
+    ],
+    [
+     "Nakli celebrity ad",
+     "no"
+    ]
+   ]
+  },
+  {
+   "t": "list",
+   "title": "AUR 2",
+   "items": [
+    [
+     "Dosti wala scam",
+     "no"
+    ],
+    [
+     "Paisa wapas dilaane wala",
+     "no"
+    ]
+   ]
+  },
+  {
+   "t": "chapter",
+   "title": "CHECKLIST"
+  },
+  {
+   "t": "list",
+   "title": "SAWAAL 1-3",
+   "items": [
+    [
+     "RBI Alert List mein?",
+     "dot"
+    ],
+    [
+     "Recognised Indian exchange?",
+     "dot"
+    ],
+    [
+     "Pakka return ka vaada?",
+     "no"
+    ]
+   ]
+  },
+  {
+   "t": "list",
+   "title": "SAWAAL 4-5",
+   "items": [
+    [
+     "Jaldi ka dabaav?",
+     "no"
+    ],
+    [
+     "Personal account ya UPI?",
+     "no"
+    ]
+   ]
+  },
+  {
+   "t": "quote",
+   "q": "Ek din rukne se kuch nahi bigadta."
+  },
+  {
+   "t": "steps",
+   "title": "SCAM HO GAYA? TURANT",
+   "items": [
+    "Bank ko call",
+    "1930 par call",
+    "cybercrime.gov.in"
+   ]
+  },
+  {
+   "t": "big",
+   "above": "SCAM HO GAYA?",
+   "v": "JALDI BATAO",
+   "below": "Sharm nahi. Jitni jaldi, utna achha",
+   "count": false
+  },
+  {
+   "t": "quote",
+   "q": "Ghar ke bado ko zaroor bataiye. Unhe sabse zyada nishana banaya jaata hai."
+  },
+  {
+   "t": "vs",
+   "a": [
+    "LEGAL",
+    "Recognised Indian exchange",
+    "Rupaye wale pairs"
+   ],
+   "b": [
+    "SCAM",
+    "Bina ijaazat app",
+    "Pakka return ka vaada"
+   ]
+  },
+  {
+   "t": "list",
+   "title": "RECAP",
+   "items": [
+    [
+     "Pakka return = red flag",
+     "no"
+    ],
+    [
+     "Nikalne ke liye fees = scam",
+     "no"
+    ],
+    [
+     "RBI Alert List check",
+     "ok"
+    ],
+    [
+     "Scam hua? 1930",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "t": "cta",
+   "title": "Aapko kaunsa message aaya?",
+   "next": "Comment karo 👇"
+  },
+  {
+   "t": "cta",
+   "title": "Parivaar ko BHEJO",
+   "next": "Subscribe: Rupee to Pip"
+  },
+  {
+   "t": "warn",
+   "title": "SIRF EDUCATION",
+   "text": "RBI Alert List check karo. Fraud: cybercrime.gov.in ya 1930."
+  }
+ ]
+}

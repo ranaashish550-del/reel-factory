@@ -1,0 +1,426 @@
+{
+ "brand": {
+  "name": "Nifty Graph",
+  "bg1": "#0B1020",
+  "bg2": "#05070D",
+  "acc": "#FF3B3B",
+  "acc2": "#FFC21A",
+  "glow": "rgba(255,59,59,.16)"
+ },
+ "title": {
+  "tag": "MARKET GIRA, AB KYA?",
+  "lines": [
+   [
+    "IPO MEIN PAISA?",
+    "#FFFFFF",
+    160
+   ],
+   [
+    "PEHLE YEH",
+    "#FFC21A",
+    190
+   ],
+   [
+    "7 SAWAAL",
+    "#FF3B3B",
+    210
+   ]
+  ],
+  "line": [
+   [
+    0,
+    0.4
+   ],
+   [
+    0.2,
+    0.8
+   ],
+   [
+    0.35,
+    0.6
+   ],
+   [
+    0.5,
+    0.35
+   ],
+   [
+    0.65,
+    0.45
+   ],
+   [
+    0.8,
+    0.3
+   ],
+   [
+    1,
+    0.25
+   ]
+  ]
+ },
+ "disclaimer": "Education only. Not investment advice. No IPO recommendation. Read the offer document on SEBI's website and talk to a SEBI-registered adviser before investing.",
+ "scenes": [
+  {
+   "t": "cover"
+  },
+  {
+   "t": "list",
+   "title": "AAJ KI VIDEO",
+   "items": [
+    [
+     "IPO kya hai",
+     "dot"
+    ],
+    [
+     "GMP ka sach",
+     "no"
+    ],
+    [
+     "Allotment kaise",
+     "dot"
+    ],
+    [
+     "7 sawaal",
+     "ok"
+    ],
+    [
+     "Checklist",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "title": "KOI TIP NAHI",
+   "text": "Kisi IPO ki salah nahi. Sirf sochne ka tareeka."
+  },
+  {
+   "t": "chapter",
+   "title": "IPO KYA HAI"
+  },
+  {
+   "t": "steps",
+   "title": "IPO",
+   "items": [
+    "Company shares bechti hai",
+    "Aam log khareedte hain",
+    "Exchange par listing"
+   ]
+  },
+  {
+   "t": "big",
+   "above": "SEBI KI WEBSITE PAR",
+   "v": "OFFER DOCUMENT",
+   "below": "Business, kamai, karz, risk",
+   "count": false,
+   "sz": 180
+  },
+  {
+   "t": "list",
+   "title": "KYA PADHO",
+   "items": [
+    [
+     "Business",
+     "dot"
+    ],
+    [
+     "Financials",
+     "dot"
+    ],
+    [
+     "Risk factors",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "t": "chapter",
+   "title": "GMP KA SACH"
+  },
+  {
+   "t": "warn",
+   "title": "GMP OFFICIAL NAHI",
+   "text": "Grey market ka andaaza. Exchange ya SEBI ka number nahi."
+  },
+  {
+   "t": "chart",
+   "title": "GMP UPAR NEECHE",
+   "pts": [
+    [
+     "Din 1",
+     60.0
+    ],
+    [
+     "Din 2",
+     80.0
+    ],
+    [
+     "Din 3",
+     45.0
+    ],
+    [
+     "Listing",
+     30.0,
+     "Andaaze se alag",
+     "#FFC21A"
+    ]
+   ],
+   "col": "#FF3B3B"
+  },
+  {
+   "t": "quote",
+   "q": "GMP bas ummeed ka andaaza hai. Ummeed kabhi bhi badal sakti hai."
+  },
+  {
+   "t": "chapter",
+   "title": "ALLOTMENT"
+  },
+  {
+   "t": "big",
+   "above": "ZYADA APPLICATION",
+   "v": "LOTTERY",
+   "below": "Apply karna = share milne ki guarantee nahi",
+   "count": false
+  },
+  {
+   "t": "warn",
+   "title": "KARZ LEKAR IPO",
+   "text": "Karz se IPO mein paisa lagana khatarnaak hai."
+  },
+  {
+   "t": "big",
+   "above": "SHARE NAHI MILA?",
+   "v": "PAISA WAPAS",
+   "below": "Block hat jaata hai",
+   "count": false
+  },
+  {
+   "t": "chapter",
+   "title": "7 SAWAAL"
+  },
+  {
+   "t": "big",
+   "above": "SAWAAL 1",
+   "v": "BUSINESS KYA HAI?",
+   "below": "Ek line mein samjha sakte ho?",
+   "count": false,
+   "sz": 180
+  },
+  {
+   "t": "vs",
+   "a": [
+    "FRESH ISSUE",
+    "Paisa company ko",
+    "Business badhane ke liye"
+   ],
+   "b": [
+    "OFFER FOR SALE",
+    "Paisa purane maalikon ko",
+    "Woh hissa bech rahe hain"
+   ]
+  },
+  {
+   "t": "quote",
+   "q": "Purane maalik bech rahe hain? Bura nahi hamesha, par sawaal banta hai."
+  },
+  {
+   "t": "chart",
+   "title": "KAMAI KA TREND DEKHO",
+   "pts": [
+    [
+     "Saal 1",
+     40.0
+    ],
+    [
+     "Saal 2",
+     55.0
+    ],
+    [
+     "Saal 3",
+     70.0,
+     "Badh raha hai?",
+     "#2BD67B"
+    ]
+   ],
+   "col": "#2BD67B"
+  },
+  {
+   "t": "big",
+   "above": "SAWAAL 4",
+   "v": "KARZ KITNA?",
+   "below": "Byaaj ka bojh dekho",
+   "count": false
+  },
+  {
+   "t": "vs",
+   "a": [
+    "IS IPO KA DAAM",
+    "Kamai ke muqable kitna?"
+   ],
+   "b": [
+    "DOOSRI COMPANIES",
+    "Usi field mein kitna?"
+   ]
+  },
+  {
+   "t": "quote",
+   "q": "Pehle se list hoti, toh kya isi daam par khareedte?"
+  },
+  {
+   "t": "quote",
+   "q": "Risk factors koi nahi padhta. Par asli sach wahi likha hai."
+  },
+  {
+   "t": "vs",
+   "a": [
+    "LISTING GAIN",
+    "Ek din ka khel",
+    "Nuksaan bhi ho sakta hai"
+   ],
+   "b": [
+    "LAMBA SAMAY",
+    "Business par bharosa",
+    "Saalon ka plan"
+   ]
+  },
+  {
+   "t": "big",
+   "above": "LISTING DAY",
+   "v": "TEZ UTAAR CHADHAAV",
+   "below": "Jaldbaazi mein risk",
+   "col": "#FF4D5E",
+   "count": false
+  },
+  {
+   "t": "warn",
+   "title": "LISTING GAIN GUARANTEE NAHI",
+   "text": "Kai IPO issue price se neeche list hue hain."
+  },
+  {
+   "t": "quote",
+   "q": "Jab sab utsaah mein hon, tab sawaal poochna sabse zaroori."
+  },
+  {
+   "t": "steps",
+   "title": "ANCHOR INVESTORS",
+   "items": [
+    "IPO se pehle shares",
+    "Kuch samay lock in",
+    "Lock in khatam: dabaav ho sakta hai"
+   ]
+  },
+  {
+   "t": "warn",
+   "title": "SME IPO",
+   "text": "Chhoti companies. Risk zyada, bechna bhi mushkil ho sakta hai."
+  },
+  {
+   "t": "steps",
+   "title": "IPO DIARY",
+   "items": [
+    "Kyun apply kiya",
+    "Kya socha",
+    "1 saal baad padho"
+   ]
+  },
+  {
+   "t": "chapter",
+   "title": "CHECKLIST"
+  },
+  {
+   "t": "list",
+   "title": "CHECK 1-3",
+   "items": [
+    [
+     "Business samjha?",
+     "dot"
+    ],
+    [
+     "Fresh issue vs OFS?",
+     "dot"
+    ],
+    [
+     "Kamai aur karz?",
+     "dot"
+    ]
+   ]
+  },
+  {
+   "t": "list",
+   "title": "CHECK 4-5",
+   "items": [
+    [
+     "Daam sahi?",
+     "dot"
+    ],
+    [
+     "Bina GMP ke bhi khareedta?",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "t": "quote",
+   "q": "Bina GMP ke nahi khareedte? Toh aap company nahi, hype khareed rahe ho."
+  },
+  {
+   "t": "big",
+   "above": "PAISA KITNA?",
+   "v": "JITNA SEH SAKO",
+   "below": "Emergency fund pehle",
+   "count": false
+  },
+  {
+   "t": "vs",
+   "a": [
+    "IPO BURA NAHI",
+    "Achhi companies bhi aati hain"
+   ],
+   "b": [
+    "HAR IPO ACHHA NAHI",
+    "Farak pehchaano"
+   ]
+  },
+  {
+   "t": "warn",
+   "title": "PAKKA ALLOTMENT?",
+   "text": "Anjaan link ya message pakka allotment ka vaada kare, toh scam ho sakta hai."
+  },
+  {
+   "t": "list",
+   "title": "RECAP",
+   "items": [
+    [
+     "GMP official nahi",
+     "no"
+    ],
+    [
+     "Allotment = lottery",
+     "dot"
+    ],
+    [
+     "7 sawaal poocho",
+     "ok"
+    ],
+    [
+     "Listing gain guarantee nahi",
+     "no"
+    ]
+   ]
+  },
+  {
+   "t": "cta",
+   "title": "Kabhi sirf GMP dekh kar apply kiya?",
+   "next": "Comment karo aur Nifty Graph ko subscribe karo"
+  },
+  {
+   "t": "cta",
+   "title": "Dost ko BHEJO",
+   "next": "Market gira, ab kya? Nifty Graph"
+  },
+  {
+   "t": "warn",
+   "title": "SIRF EDUCATION",
+   "text": "Koi IPO salah nahi. Offer document padho, SEBI registered adviser se baat karo."
+  }
+ ]
+}

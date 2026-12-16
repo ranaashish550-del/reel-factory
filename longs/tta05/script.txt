@@ -1,0 +1,85 @@
+Raat ko dukaan band, aur phir diary mein hisaab. Kitna becha, kisne udhaar liya, kaunsa maal khatam hone wala hai. Aaj AI ki madad se paanch aisi sheets banana seekhenge, jo yeh kaam das minute mein kar dein.
+
+Is video mein paanch sheets. Roz ki bikri. Udhaar ka hisaab. Stock aur reorder. Kharche. Aur mahine ka munafa. Phir woh niyam jo AI ke saath hisaab mein kabhi mat todna.
+
+Example ke liye hum ek sample kiraana dukaan lenge. Aap Google Sheets ya Excel, koi bhi use kar sakte ho. Dono phone par bhi chalte hain.
+
+Pehli sheet. Roz ki bikri.
+
+Columns simple rakhiye. Tareekh, cash, UPI, card, aur total. AI se kahiye, mere liye yeh sheet banao, aur total ka formula daalo jo cash, UPI aur card ko jode.
+
+Example prompt. Google Sheets mein roz ki bikri ki sheet banao. Columns: tareekh, cash, UPI, card, total. Total mein formula do. Mahine ke end mein kul jod bhi dikhao.
+
+Bas roz raat ko teen number bhariye. Mahine ke end mein aapko pata hoga ki kaunsa din sabse achha gaya, aur UPI kitna badha.
+
+Aur AI se ek aur cheez maangiye. Hafte ke har din ki average bikri. Isse pata chalega ki kaunsa din dheema hai, aur us din aap koi naya item ya chhota offer try kar sakte ho.
+
+Doosri sheet. Udhaar ka hisaab.
+
+Udhaar sabse zyada bhoola jaane wala paisa hai. Columns: customer ka naam, tareekh, kitna diya, kitna wapas aaya, aur baaki. AI se baaki ka formula banwaiye.
+
+Aur ek smart cheez. AI se kahiye, jiska baaki tees din se purana hai, uski line laal rang mein dikhao. Isse ek nazar mein pata chal jayega kisse baat karni hai.
+
+Phir yaad dilaane ke liye AI se ek namr message likhwaiye. Bina dhamki, bina sharminda kiye. Jaise, namaste, aapka itna baaki hai, suvidha ho toh bhej dijiye.
+
+Aur udhaar dene se pehle ek limit tay kijiye. Jaise har customer ka zyada se zyada do hazaar. Sheet mein limit ka column bhi daal sakte ho, taaki pata rahe kaun limit cross kar raha hai.
+
+Teesri sheet. Stock aur reorder.
+
+Columns: saaman ka naam, abhi kitna hai, kam se kam kitna rehna chahiye, aur order karna hai ya nahi. Aakhri column AI ke formula se apne aap bharega.
+
+Formula ka matlab simple hai. Agar abhi wala number kam se kam wale se neeche gaya, toh likho, order karo. Aap AI se seedha yahi bolkar formula banwa sakte ho.
+
+Isse kabhi aisa nahi hoga ki customer aaye aur aap kahein, khatam ho gaya. Aur zaroorat se zyada maal bhi nahi padega.
+
+Ek aur column jod sakte ho, supplier ka naam aur number. Taaki order karna ho toh dhoondhna na pade. Bas yeh sheet aapke phone mein hi rahe.
+
+Chauthi sheet. Kharche.
+
+Kiraaya, bijli, staff ki salary, maal ki khareed, aur chhote mote kharche. Har kharche ki ek line. AI se kahiye, category ke hisaab se mahine ka total dikhao.
+
+Chhote kharche hi sabse chupke se paisa khaate hain. Chai, packing, auto. Ek ek likhiye, mahine ke end mein yeh number aapko chaunka sakta hai.
+
+AI se yeh bhi poochh sakte ho ki mere kharche ka kaunsa hissa pichhle mahine se zyada badha. Bas apni sheet ke total number do, customer ki jaankari nahi.
+
+Paanchvi sheet. Mahine ka munafa.
+
+Yeh sheet baaki sheets se number uthaati hai. Kul bikri, minus maal ki khareed, minus baaki kharche. Jo bacha, woh aapka munafa. AI se kahiye, yeh summary sheet banao jo doosri sheets se jude.
+
+Aur AI se ek chhota chart bhi banwaiye. Har mahine ka munafa ek line mein. Teen chaar mahine baad aapko apni dukaan ki asli tasveer dikhegi.
+
+Kai dukaan wale bikri ko hi kamaai samajh lete hain. Par asli kamaai munafa hai. Bikri badhi, par kharche usse zyada badhe, toh kamaai ghati.
+
+Ek example. Ek mahine bikri ek lakh, maal ki khareed sattar hazaar, kharche bees hazaar. Munafa das hazaar. Agle mahine bikri ek lakh das hazaar, par kharche tees hazaar ho gaye, toh munafa ghat gaya.
+
+Ab woh niyam jo kabhi mat todna.
+
+Niyam ek. Har formula check kijiye. AI kabhi kabhi galat formula de deta hai. Pehle do teen line mein khud jod kar dekhiye ki total sahi aa raha hai.
+
+Niyam do. Customer ki niji jaankari AI ko mat dijiye. Phone number, address, ya udhaar ki poori list AI chat mein paste mat kijiye. Sheet ka dhancha AI se banwaiye, asli data sirf apni sheet mein rakhiye.
+
+Niyam teen. Backup rakhiye. Google Sheets apne aap save hota hai, par mahine mein ek baar ek copy download kar lijiye.
+
+Niyam chaar. Tax aur GST ka faisla AI ke bharose mat lijiye. Sheet hisaab rakhne ke liye hai. GST ya tax ke liye apne CA se baat kijiye.
+
+Shuru mein sheet thodi ajeeb lagegi. Pehle hafte galtiyan bhi hongi. Koi baat nahi. Do hafte ke baad yeh diary se tez aur saaf lagne lagegi.
+
+Ek tip. Sheet ko phone ki home screen par rakhiye. Raat ko dukaan band karte waqt bas do minute. Aadat ban gayi, toh diary ki zaroorat hi nahi.
+
+Aur agar staff hai, toh unhe sirf bikri wali sheet bharne do. Munafa aur udhaar wali sheet sirf aapke paas. Google Sheets mein yeh permission set ho jaati hai.
+
+Aur agar sheet mein kuch samajh na aaye, toh AI se seedha poochiye. Jaise, yeh formula kya kar raha hai, mujhe aasaan bhasha mein samjhao. AI ek dhairyawaan teacher ki tarah samjhaata hai.
+
+Shuruaat ek sheet se kijiye. Sabse pehle roz ki bikri. Ek hafte baad udhaar. Ek saath paanch sheets banaoge, toh shayad ek bhi nahi chalegi.
+
+Yaad rakhiye, sheet sirf number nahi hai. Yeh aapko batati hai ki dukaan mein paisa kahan se aa raha hai aur kahan ja raha hai. Jo naapa jaata hai, wahi sudhaara ja sakta hai.
+
+Ek aur fayda. Jab aapko bank se loan ya supplier se credit chahiye hoga, toh yeh saaf hisaab bahut kaam aayega. Saaf record wali dukaan par log zyada bharosa karte hain.
+
+Toh recap. Paanch sheets: bikri, udhaar, stock, kharche, aur munafa. AI se dhancha aur formula. Aur chaar niyam: formula check, niji jaankari nahi, backup, aur tax ke liye CA.
+
+Aapki dukaan mein sabse zyada sir dard kis hisaab ka hai? Udhaar, stock, ya kharche? Comment mein likhiye.
+
+Agar yeh video kaam ki lagi, toh kisi dukaan wale dost ko bhejiye. Aur Tiny Team AI ko subscribe kijiye.
+
+Yeh example ek sample dukaan ka hai. AI ka har formula aur number khud check kijiye. Customer ki niji jaankari AI ko mat dijiye, aur tax ke liye CA se salah lijiye.

@@ -1,0 +1,421 @@
+{
+ "brand": {
+  "name": "Tiny Team AI",
+  "bg1": "#0E1A12",
+  "bg2": "#050B07",
+  "acc": "#2BD67B",
+  "acc2": "#FFC21A",
+  "glow": "rgba(43,214,123,.14)"
+ },
+ "title": {
+  "tag": "DIARY BAND, AI CHALU",
+  "lines": [
+   [
+    "DUKAAN KA HISAAB",
+    "#FFFFFF",
+    140
+   ],
+   [
+    "AI SE, 5 SHEETS",
+    "#2BD67B",
+    170
+   ],
+   [
+    "10 MINUTE MEIN",
+    "#FFC21A",
+    160
+   ]
+  ],
+  "line": [
+   [
+    0,
+    0.8
+   ],
+   [
+    0.2,
+    0.7
+   ],
+   [
+    0.4,
+    0.65
+   ],
+   [
+    0.55,
+    0.5
+   ],
+   [
+    0.7,
+    0.45
+   ],
+   [
+    0.85,
+    0.3
+   ],
+   [
+    1,
+    0.2
+   ]
+  ]
+ },
+ "disclaimer": "Sample dukaan ka example. AI ka har formula aur number khud check karein. Customer ki niji jaankari AI ko na dein.",
+ "scenes": [
+  {
+   "t": "cover"
+  },
+  {
+   "t": "list",
+   "title": "AAJ KI VIDEO",
+   "items": [
+    [
+     "Roz ki bikri",
+     "dot"
+    ],
+    [
+     "Udhaar",
+     "dot"
+    ],
+    [
+     "Stock aur reorder",
+     "dot"
+    ],
+    [
+     "Kharche",
+     "dot"
+    ],
+    [
+     "Mahine ka munafa",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "title": "SAMPLE DUKAAN",
+   "text": "Sample kiraana dukaan. Google Sheets ya Excel, dono chalenge."
+  },
+  {
+   "t": "chapter",
+   "title": "ROZ KI BIKRI"
+  },
+  {
+   "t": "steps",
+   "title": "COLUMNS",
+   "items": [
+    "Tareekh",
+    "Cash",
+    "UPI",
+    "Card",
+    "Total"
+   ]
+  },
+  {
+   "t": "quote",
+   "q": "Roz ki bikri ki sheet banao. Total ka formula do. Mahine ka kul jod bhi.",
+   "by": "Example prompt"
+  },
+  {
+   "t": "big",
+   "above": "ROZ RAAT KO",
+   "v": "3 NUMBER",
+   "below": "Mahine ka poora haal",
+   "count": false
+  },
+  {
+   "t": "big",
+   "above": "HAFTE KA KAUNSA DIN",
+   "v": "DHEEMA?",
+   "below": "Wahi din naya try karo",
+   "count": false
+  },
+  {
+   "t": "chapter",
+   "title": "UDHAAR"
+  },
+  {
+   "t": "steps",
+   "title": "UDHAAR COLUMNS",
+   "items": [
+    "Naam",
+    "Tareekh",
+    "Diya",
+    "Wapas",
+    "Baaki"
+   ]
+  },
+  {
+   "t": "big",
+   "above": "30 DIN SE PURANA",
+   "v": "LAAL RANG",
+   "below": "Ek nazar mein pata",
+   "col": "#FF4D5E",
+   "count": false
+  },
+  {
+   "t": "quote",
+   "q": "Namaste, aapka itna baaki hai. Suvidha ho toh bhej dijiye.",
+   "by": "Example message"
+  },
+  {
+   "t": "list",
+   "title": "UDHAAR LIMIT",
+   "items": [
+    [
+     "Har customer ki limit",
+     "ok"
+    ],
+    [
+     "Limit cross? Ruk jao",
+     "no"
+    ]
+   ]
+  },
+  {
+   "t": "chapter",
+   "title": "STOCK AUR REORDER"
+  },
+  {
+   "t": "steps",
+   "title": "STOCK COLUMNS",
+   "items": [
+    "Saaman",
+    "Abhi kitna",
+    "Kam se kam",
+    "Order karo?"
+   ]
+  },
+  {
+   "t": "quote",
+   "q": "Agar abhi kitna, kam se kam se neeche ho, toh 'ORDER KARO' likho.",
+   "by": "AI ko bolo"
+  },
+  {
+   "t": "vs",
+   "a": [
+    "PEHLE",
+    "Maal khatam, customer wapas"
+   ],
+   "b": [
+    "AB",
+    "Pehle se order"
+   ]
+  },
+  {
+   "t": "steps",
+   "title": "EXTRA COLUMN",
+   "items": [
+    "Supplier ka naam",
+    "Number",
+    "Ek tap mein order"
+   ]
+  },
+  {
+   "t": "chapter",
+   "title": "KHARCHE"
+  },
+  {
+   "t": "list",
+   "title": "KHARCHE KI CATEGORY",
+   "items": [
+    [
+     "Kiraaya, bijli",
+     "dot"
+    ],
+    [
+     "Staff salary",
+     "dot"
+    ],
+    [
+     "Maal ki khareed",
+     "dot"
+    ],
+    [
+     "Chhote kharche",
+     "dot"
+    ]
+   ]
+  },
+  {
+   "t": "big",
+   "above": "CHUPKE SE PAISA KHAATE HAIN",
+   "v": "CHHOTE KHARCHE",
+   "below": "Ek ek likho",
+   "count": false,
+   "sz": 180
+  },
+  {
+   "t": "quote",
+   "q": "Kaunsa kharcha pichhle mahine se zyada badha?",
+   "by": "AI se poocho"
+  },
+  {
+   "t": "chapter",
+   "title": "MAHINE KA MUNAFA"
+  },
+  {
+   "t": "steps",
+   "title": "MUNAFA",
+   "items": [
+    "Kul bikri",
+    "Minus maal ki khareed",
+    "Minus kharche",
+    "= Munafa"
+   ]
+  },
+  {
+   "t": "chart",
+   "title": "MAHINE KA MUNAFA",
+   "pts": [
+    [
+     "Mahina 1",
+     40.0
+    ],
+    [
+     "Mahina 2",
+     48.0
+    ],
+    [
+     "Mahina 3",
+     45.0
+    ],
+    [
+     "Mahina 4",
+     60.0,
+     "Asli tasveer",
+     "#2BD67B"
+    ]
+   ],
+   "col": "#2BD67B"
+  },
+  {
+   "t": "vs",
+   "a": [
+    "BIKRI",
+    "Galla bhara dikhta hai"
+   ],
+   "b": [
+    "MUNAFA",
+    "Asli kamaai"
+   ]
+  },
+  {
+   "t": "vs",
+   "a": [
+    "MAHINA 1",
+    "Bikri 1 lakh",
+    "Munafa 10 hazaar"
+   ],
+   "b": [
+    "MAHINA 2",
+    "Bikri 1.1 lakh",
+    "Munafa kam"
+   ]
+  },
+  {
+   "t": "chapter",
+   "title": "NIYAM"
+  },
+  {
+   "t": "warn",
+   "title": "NIYAM 1: FORMULA CHECK",
+   "text": "AI galat formula de sakta hai. Do teen line khud jod kar dekho."
+  },
+  {
+   "t": "warn",
+   "title": "NIYAM 2: NIJI JAANKARI",
+   "text": "Customer ka number, address AI chat mein nahi. Sirf dhancha AI se."
+  },
+  {
+   "t": "big",
+   "above": "NIYAM 3",
+   "v": "BACKUP",
+   "below": "Mahine mein ek copy",
+   "count": false
+  },
+  {
+   "t": "warn",
+   "title": "NIYAM 4: TAX",
+   "text": "GST aur tax ke liye CA se baat karo. AI ke bharose nahi."
+  },
+  {
+   "t": "quote",
+   "q": "Pehle hafte galtiyan hongi. Do hafte baad diary se tez."
+  },
+  {
+   "t": "big",
+   "above": "TIP",
+   "v": "2 MINUTE ROZ",
+   "below": "Phone ki home screen par sheet",
+   "count": false
+  },
+  {
+   "t": "vs",
+   "a": [
+    "STAFF",
+    "Sirf bikri sheet"
+   ],
+   "b": [
+    "AAP",
+    "Munafa aur udhaar bhi"
+   ]
+  },
+  {
+   "t": "big",
+   "above": "SAMAJH NA AAYE?",
+   "v": "AI SE POOCHO",
+   "below": "Formula aasaan bhasha mein",
+   "count": false
+  },
+  {
+   "t": "quote",
+   "q": "Ek sheet se shuru karo. Paanch ek saath nahi."
+  },
+  {
+   "t": "quote",
+   "q": "Jo naapa jaata hai, wahi sudhaara ja sakta hai."
+  },
+  {
+   "t": "big",
+   "above": "LOAN YA CREDIT CHAHIYE?",
+   "v": "SAAF HISAAB",
+   "below": "Zyada bharosa milta hai",
+   "count": false
+  },
+  {
+   "t": "list",
+   "title": "RECAP",
+   "items": [
+    [
+     "5 sheets",
+     "ok"
+    ],
+    [
+     "AI se formula",
+     "ok"
+    ],
+    [
+     "Formula check",
+     "ok"
+    ],
+    [
+     "Niji jaankari AI ko nahi",
+     "no"
+    ]
+   ]
+  },
+  {
+   "t": "cta",
+   "title": "Sabse bada sir dard kaunsa hisaab?",
+   "next": "Comment karo 👇"
+  },
+  {
+   "t": "cta",
+   "title": "Dukaan wale dost ko bhejo",
+   "next": "Subscribe: Tiny Team AI"
+  },
+  {
+   "t": "warn",
+   "title": "DHYAN RAHE",
+   "text": "Formula khud check karo. Niji jaankari nahi. Tax ke liye CA."
+  }
+ ]
+}
