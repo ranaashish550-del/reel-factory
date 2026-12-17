@@ -1,0 +1,460 @@
+{
+ "brand": {
+  "name": "Rupee to Pip",
+  "bg1": "#07152A",
+  "bg2": "#030A16",
+  "acc": "#1FD286",
+  "acc2": "#FFB627",
+  "glow": "rgba(31,210,134,.14)"
+ },
+ "title": {
+  "tag": "TRADING KA DIMAAG",
+  "lines": [
+   [
+    "DEMO MEIN HERO",
+    "#1FD286",
+    160
+   ],
+   [
+    "LIVE MEIN",
+    "#FFFFFF",
+    170
+   ],
+   [
+    "ZERO?",
+    "#FF4D5E",
+    230
+   ]
+  ],
+  "line": [
+   [
+    0,
+    0.15
+   ],
+   [
+    0.2,
+    0.3
+   ],
+   [
+    0.35,
+    0.5
+   ],
+   [
+    0.5,
+    0.65
+   ],
+   [
+    0.62,
+    0.5
+   ],
+   [
+    0.75,
+    0.8
+   ],
+   [
+    1,
+    0.95
+   ]
+  ]
+ },
+ "disclaimer": "For education only. Not financial advice. Trading is risky; use only RBI-authorised platforms and recognised Indian exchanges.",
+ "scenes": [
+  {
+   "t": "cover"
+  },
+  {
+   "t": "list",
+   "title": "AAJ KI VIDEO",
+   "items": [
+    [
+     "Demo vs live",
+     "dot"
+    ],
+    [
+     "6 dimaagi jaal",
+     "no"
+    ],
+    [
+     "Har jaal ka niyam",
+     "ok"
+    ],
+    [
+     "End: roz ki checklist",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "title": "SIRF SAMAJH",
+   "text": "Koi trade tip nahi. Nuksaan ki badi wajah aksar hamara dimaag."
+  },
+  {
+   "t": "chapter",
+   "title": "DEMO VS LIVE"
+  },
+  {
+   "t": "vs",
+   "a": [
+    "DEMO",
+    "Nakli paisa",
+    "Shaant dimaag"
+   ],
+   "b": [
+    "LIVE",
+    "Asli paisa",
+    "Dar aur laalach"
+   ]
+  },
+  {
+   "t": "quote",
+   "q": "Strategy nahi badli. Aap badal gaye."
+  },
+  {
+   "t": "big",
+   "above": "DIMAAG KA SACH",
+   "v": "NUKSAAN KA DARD",
+   "below": "Faayde ki khushi se zyada lagta hai",
+   "col": "#FF4D5E",
+   "count": false,
+   "sz": 170
+  },
+  {
+   "t": "chapter",
+   "title": "JAAL 1: NUKSAAN CHALNE DENA"
+  },
+  {
+   "t": "chart",
+   "title": "STOP LOSS HATAYA",
+   "pts": [
+    [
+     "Entry",
+     70.0
+    ],
+    [
+     "Stop loss yahan tha",
+     55.0,
+     "Yahan nikalna tha",
+     "#FFB627"
+    ],
+    [
+     "",
+     40.0
+    ],
+    [
+     "Ab",
+     20.0
+    ]
+   ],
+   "col": "#FF4D5E"
+  },
+  {
+   "t": "big",
+   "above": "NIYAM 1",
+   "v": "STOP LOSS KABHI DOOR NAHI",
+   "below": "Paas la sakte ho, door nahi",
+   "count": false,
+   "sz": 130
+  },
+  {
+   "t": "chapter",
+   "title": "JAAL 2: FAAYDA JALDI KAATNA"
+  },
+  {
+   "t": "vs",
+   "a": [
+    "NUKSAAN",
+    "Bada hone diya"
+   ],
+   "b": [
+    "FAAYDA",
+    "Jaldi kaat diya"
+   ]
+  },
+  {
+   "t": "big",
+   "above": "NIYAM 2",
+   "v": "TARGET PEHLE SE",
+   "below": "Dar se nahi, plan se nikalo",
+   "count": false
+  },
+  {
+   "t": "steps",
+   "title": "HISAAB",
+   "items": [
+    "7 jeet x ₹50 = ₹350",
+    "3 haar x ₹100 = ₹300",
+    "Faayda sirf ₹50",
+    "Charges ke baad? Minus"
+   ]
+  },
+  {
+   "t": "chapter",
+   "title": "JAAL 3: REVENGE TRADING"
+  },
+  {
+   "t": "steps",
+   "title": "REVENGE KI CHAIN",
+   "items": [
+    "Nuksaan",
+    "Gussa",
+    "Bada trade",
+    "Bada nuksaan"
+   ]
+  },
+  {
+   "t": "big",
+   "above": "NIYAM 3",
+   "v": "2 NUKSAAN = BAS",
+   "below": "Aaj ke liye screen band",
+   "col": "#FF4D5E",
+   "count": false
+  },
+  {
+   "t": "big",
+   "above": "TIP",
+   "v": "RUK JA",
+   "below": "Phone par likha ho",
+   "count": false
+  },
+  {
+   "t": "chapter",
+   "title": "JAAL 4: OVERTRADING"
+  },
+  {
+   "t": "chart",
+   "title": "ZYADA TRADE, ZYADA KHARCHA",
+   "pts": [
+    [
+     "2 trade",
+     10.0
+    ],
+    [
+     "5",
+     25.0
+    ],
+    [
+     "10",
+     50.0
+    ],
+    [
+     "20 trade",
+     100.0,
+     "Kharcha aur galti",
+     "#FFB627"
+    ]
+   ],
+   "col": "#FF4D5E"
+  },
+  {
+   "t": "big",
+   "above": "NIYAM 4",
+   "v": "DIN MEIN MAX 3",
+   "below": "Intezaar bhi trading hai",
+   "count": false
+  },
+  {
+   "t": "chapter",
+   "title": "JAAL 5: OVER CONFIDENCE"
+  },
+  {
+   "t": "quote",
+   "q": "Teen jeet ke baad dugna trade. Wahi ek trade sab le jaata hai."
+  },
+  {
+   "t": "big",
+   "above": "NIYAM 5",
+   "v": "JEET KE BAAD BHI SAME SIZE",
+   "below": "Mahino ka record, ek din ka nahi",
+   "count": false,
+   "sz": 130
+  },
+  {
+   "t": "vs",
+   "a": [
+    "3 HAAR KE BAAD",
+    "Strategy badal di"
+   ],
+   "b": [
+    "SAHI TAREEKA",
+    "50+ trade ka data, phir faisla"
+   ]
+  },
+  {
+   "t": "chapter",
+   "title": "JAAL 6: DOOSRON KE PEECHE"
+  },
+  {
+   "t": "vs",
+   "a": [
+    "DOOSRON KA TIP",
+    "Kyun liya? Pata nahi",
+    "Seekh: zero"
+   ],
+   "b": [
+    "APNA PLAN",
+    "Kyun liya? Likha hai",
+    "Seekh: har trade se"
+   ]
+  },
+  {
+   "t": "big",
+   "above": "NIYAM 6",
+   "v": "WAJAH LIKHO",
+   "below": "Nahi likh sakte? Trade nahi",
+   "count": false
+  },
+  {
+   "t": "list",
+   "title": "6 JAAL",
+   "items": [
+    [
+     "Nuksaan chalne dena",
+     "no"
+    ],
+    [
+     "Faayda jaldi kaatna",
+     "no"
+    ],
+    [
+     "Revenge trading",
+     "no"
+    ],
+    [
+     "Overtrading",
+     "no"
+    ],
+    [
+     "Over confidence",
+     "no"
+    ]
+   ]
+  },
+  {
+   "t": "quote",
+   "q": "Sab ek saath theek mat karo. Ek ek karke."
+  },
+  {
+   "t": "warn",
+   "title": "GHAR KA KHARCHA",
+   "text": "Shuruaat mein trading ko kamaai ka zariya mat banao. Dar aur laalach badhte hain."
+  },
+  {
+   "t": "steps",
+   "title": "DEMO SE LIVE",
+   "items": [
+    "Demo mein test",
+    "Sabse chhota live size",
+    "Aadat banao",
+    "Phir dheere size"
+   ]
+  },
+  {
+   "t": "list",
+   "title": "DIARY MEIN",
+   "items": [
+    [
+     "Trade ki wajah",
+     "dot"
+    ],
+    [
+     "Entry, exit",
+     "dot"
+    ],
+    [
+     "Kaisa mehsoos hua?",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "t": "chapter",
+   "title": "ROZ KI CHECKLIST"
+  },
+  {
+   "t": "list",
+   "title": "TRADE SE PEHLE",
+   "items": [
+    [
+     "Shaant hoon?",
+     "ok"
+    ],
+    [
+     "Wajah likhi hai?",
+     "ok"
+    ],
+    [
+     "Stop loss aur target tay?",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "t": "quote",
+   "q": "Kabhi kabhi sabse achha trade wahi hai jo liya hi nahi."
+  },
+  {
+   "t": "big",
+   "above": "ACHHE TRADER BHI HAARTE HAIN",
+   "v": "CHHOTA NUKSAAN",
+   "below": "Fark plan mein hai",
+   "col": "#1FD286",
+   "count": false
+  },
+  {
+   "t": "warn",
+   "title": "LEGAL RAASTA",
+   "text": "Recognised Indian exchanges. Bhaari leverage har jaal ko bada karta hai."
+  },
+  {
+   "t": "quote",
+   "q": "Achha trader bure din par kam haarta hai. Yahi pehchaan hai."
+  },
+  {
+   "t": "steps",
+   "title": "10 TRADE KA EXPERIMENT",
+   "items": [
+    "Sirf ek niyam",
+    "Stop loss kabhi door nahi",
+    "10 trade baad hisaab"
+   ]
+  },
+  {
+   "t": "list",
+   "title": "RECAP",
+   "items": [
+    [
+     "Stop loss kabhi door nahi",
+     "ok"
+    ],
+    [
+     "2 nuksaan = bas",
+     "ok"
+    ],
+    [
+     "Din mein max 3 trade",
+     "ok"
+    ],
+    [
+     "Wajah likho",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "t": "cta",
+   "title": "Aapka jaal kaunsa? 1 se 6",
+   "next": "Comment karo 👇"
+  },
+  {
+   "t": "cta",
+   "title": "Demo hero dost ko BHEJO",
+   "next": "Subscribe: Rupee to Pip"
+  },
+  {
+   "t": "warn",
+   "title": "SIRF EDUCATION",
+   "text": "Financial advice nahi. Trading mein risk hai. Sirf RBI authorised platforms."
+  }
+ ]
+}

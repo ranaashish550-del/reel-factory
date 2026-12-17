@@ -1,0 +1,412 @@
+{
+ "brand": {
+  "name": "Nifty Graph",
+  "bg1": "#0B1020",
+  "bg2": "#05070D",
+  "acc": "#FF3B3B",
+  "acc2": "#FFC21A",
+  "glow": "rgba(255,59,59,.16)"
+ },
+ "title": {
+  "tag": "SEBI KI STUDY",
+  "lines": [
+   [
+    "F&O MEIN",
+    "#FFFFFF",
+    170
+   ],
+   [
+    "100 MEIN SE 93",
+    "#FFC21A",
+    170
+   ],
+   [
+    "KYUN HAARE?",
+    "#FF3B3B",
+    200
+   ]
+  ],
+  "line": [
+   [
+    0,
+    0.2
+   ],
+   [
+    0.2,
+    0.35
+   ],
+   [
+    0.35,
+    0.3
+   ],
+   [
+    0.5,
+    0.55
+   ],
+   [
+    0.65,
+    0.6
+   ],
+   [
+    0.8,
+    0.8
+   ],
+   [
+    1,
+    0.9
+   ]
+  ]
+ },
+ "disclaimer": "Education only. Not investment advice. No stock tips or buy/sell calls. Data: SEBI study (Sep 2024) on FY22 to FY24. F&O trading is high risk.",
+ "scenes": [
+  {
+   "t": "cover"
+  },
+  {
+   "t": "list",
+   "title": "AAJ KI VIDEO",
+   "items": [
+    [
+     "SEBI ki study",
+     "dot"
+    ],
+    [
+     "Log kyun haarte hain",
+     "no"
+    ],
+    [
+     "Chhupa kharcha",
+     "no"
+    ],
+    [
+     "5 sawaal",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "title": "SIRF SAMAJH",
+   "text": "Na rokna, na karwana. Bas asli number."
+  },
+  {
+   "t": "chapter",
+   "title": "SEBI KI STUDY"
+  },
+  {
+   "t": "big",
+   "above": "SEBI STUDY, FY22 SE FY24",
+   "v": "1 CRORE+",
+   "below": "Individual F&O traders",
+   "count": false
+  },
+  {
+   "t": "big",
+   "above": "NUKSAAN MEIN",
+   "v": "93%",
+   "below": "Sau mein se sirf 7 faayde mein",
+   "col": "#FF3B3B"
+  },
+  {
+   "t": "big",
+   "above": "AVERAGE NUKSAAN",
+   "v": "₹2 LAKH",
+   "below": "Lagbhag, kharche milakar",
+   "col": "#FF3B3B",
+   "count": false
+  },
+  {
+   "t": "big",
+   "above": "TEEN SAAL KA KUL NUKSAAN",
+   "v": "₹1.8 LAKH CR+",
+   "below": "Individual traders ka",
+   "col": "#FF3B3B",
+   "count": false,
+   "sz": 180
+  },
+  {
+   "t": "quote",
+   "q": "Do saal lagaataar nuksaan. Phir bhi 75% se zyada log trading karte rahe.",
+   "by": "SEBI study"
+  },
+  {
+   "t": "quote",
+   "q": "Ek bura saal nahi. Teen saal ka pattern."
+  },
+  {
+   "t": "chapter",
+   "title": "KYUN HAARTE HAIN"
+  },
+  {
+   "t": "vs",
+   "a": [
+    "AAP",
+    "Phone, thoda time, jazbaat"
+   ],
+   "b": [
+    "DOOSRI TARAF",
+    "Badi firms, machines, data"
+   ]
+  },
+  {
+   "t": "chart",
+   "title": "OPTION KI VALUE, EXPIRY TAK",
+   "pts": [
+    [
+     "Aaj",
+     100.0
+    ],
+    [
+     "",
+     80.0
+    ],
+    [
+     "",
+     55.0
+    ],
+    [
+     "Expiry",
+     15.0,
+     "Time ne khaaya",
+     "#FFC21A"
+    ]
+   ],
+   "col": "#FF3B3B"
+  },
+  {
+   "t": "steps",
+   "title": "TEENO CHAHIYE",
+   "items": [
+    "Sahi disha",
+    "Sahi samay",
+    "Kaafi tezi"
+   ]
+  },
+  {
+   "t": "big",
+   "above": "SASTA DIKHA, PAR EXPIRY PAR",
+   "v": "ZERO",
+   "below": "Kai options ka yahi haal",
+   "col": "#FF4D5E",
+   "count": false
+  },
+  {
+   "t": "quote",
+   "q": "Itna sa hi toh hai. Yahi soch roz daanv lagwati hai."
+  },
+  {
+   "t": "vs",
+   "a": [
+    "DIKHTA HAI",
+    "Ek jackpot screenshot"
+   ],
+   "b": [
+    "CHHUPTA HAI",
+    "Nau haarne wale"
+   ]
+  },
+  {
+   "t": "steps",
+   "title": "NUKSAAN KI CHAIN",
+   "items": [
+    "Chhota nuksaan",
+    "Bada trade",
+    "Bada nuksaan",
+    "Aur bada trade"
+   ]
+  },
+  {
+   "t": "chapter",
+   "title": "CHHUPA KHARCHA"
+  },
+  {
+   "t": "list",
+   "title": "HAR TRADE PAR",
+   "items": [
+    [
+     "Brokerage",
+     "dot"
+    ],
+    [
+     "Exchange charges",
+     "dot"
+    ],
+    [
+     "GST, stamp duty",
+     "dot"
+    ],
+    [
+     "Taxes",
+     "dot"
+    ]
+   ]
+  },
+  {
+   "t": "big",
+   "above": "FY24, PER TRADER, SIRF KHARCHA",
+   "v": "₹26,000",
+   "below": "Lagbhag, average",
+   "count": false
+  },
+  {
+   "t": "quote",
+   "q": "Na faayda, na nuksaan? Phir bhi kharche ki wajah se minus."
+  },
+  {
+   "t": "big",
+   "above": "CHHUPA KHARCHA",
+   "v": "SLIPPAGE",
+   "below": "Soche daam se kharab daam",
+   "count": false
+  },
+  {
+   "t": "big",
+   "above": "FY24 MEIN 30 SE KAM UMAR",
+   "v": "43%",
+   "below": "Lagbhag, traders ka hissa"
+  },
+  {
+   "t": "warn",
+   "title": "PEHLI BACHAT",
+   "text": "Pehla bada nuksaan aksar zindagi bhar ka dar ban jaata hai."
+  },
+  {
+   "t": "warn",
+   "title": "NIYAM SAKHT HUE",
+   "text": "SEBI ne F&O ke kuch niyam sakht kiye. Maksad: bina soche risk kam ho."
+  },
+  {
+   "t": "chapter",
+   "title": "KYA F&O BURA HAI?"
+  },
+  {
+   "t": "vs",
+   "a": [
+    "HEDGING",
+    "Portfolio ko bachana",
+    "Tool ki tarah"
+   ],
+   "b": [
+    "JACKPOT",
+    "Jaldi ameer banna",
+    "Juye ki tarah"
+   ]
+  },
+  {
+   "t": "quote",
+   "q": "Chaaku se sabzi bhi katti hai, haath bhi. Farq haath mein hai."
+  },
+  {
+   "t": "chapter",
+   "title": "5 SAWAAL"
+  },
+  {
+   "t": "big",
+   "above": "SAWAAL 1",
+   "v": "TIME DECAY SAMJHA?",
+   "below": "Nahi? Pehle seekho",
+   "count": false,
+   "sz": 170
+  },
+  {
+   "t": "big",
+   "above": "SAWAAL 2",
+   "v": "POORA DOOBE TOH?",
+   "below": "Zindagi normal chalegi?",
+   "count": false,
+   "sz": 180
+  },
+  {
+   "t": "steps",
+   "title": "SAWAAL 3: PLAN",
+   "items": [
+    "Entry",
+    "Exit",
+    "Max nuksaan"
+   ]
+  },
+  {
+   "t": "big",
+   "above": "SAWAAL 4",
+   "v": "HISAAB RAKHTE HO?",
+   "below": "Bina hisaab, andhera",
+   "count": false,
+   "sz": 180
+  },
+  {
+   "t": "quote",
+   "q": "Teen mahine lagaataar nuksaan? Rukne ka faisla pehle se lo."
+  },
+  {
+   "t": "big",
+   "above": "EK BHI JAWAB NAHI?",
+   "v": "ABHI NAHI",
+   "below": "Yahi samajhdaari hai",
+   "col": "#2BD67B",
+   "count": false
+  },
+  {
+   "t": "steps",
+   "title": "SEEKHNA HAI?",
+   "items": [
+    "Paper trading",
+    "Bahut chhota amount",
+    "Har trade likho",
+    "3 mahine ka data"
+   ]
+  },
+  {
+   "t": "warn",
+   "title": "PAKKA FORMULA?",
+   "text": "Sau mein se 93 haare. Pakka formula bechne wale se door."
+  },
+  {
+   "t": "vs",
+   "a": [
+    "F&O JACKPOT",
+    "Tez, risky, zyadatar nuksaan"
+   ],
+   "b": [
+    "LAMBA SAMAY",
+    "Dheema, phir bhi risk, par samajh ke saath"
+   ]
+  },
+  {
+   "t": "list",
+   "title": "RECAP",
+   "items": [
+    [
+     "93% nuksaan mein",
+     "no"
+    ],
+    [
+     "Avg ₹2 lakh nuksaan",
+     "no"
+    ],
+    [
+     "Time decay + kharcha",
+     "no"
+    ],
+    [
+     "5 sawaal pehle",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "t": "cta",
+   "title": "F&O mein paisa gawaaya?",
+   "next": "Comment karo aur Nifty Graph ko subscribe karo"
+  },
+  {
+   "t": "cta",
+   "title": "Jackpot wale dost ko BHEJO",
+   "next": "Market gira, ab kya? Nifty Graph"
+  },
+  {
+   "t": "warn",
+   "title": "SIRF EDUCATION",
+   "text": "Aankde SEBI study (Sep 2024) se. F&O high risk. Koi advice nahi."
+  }
+ ]
+}

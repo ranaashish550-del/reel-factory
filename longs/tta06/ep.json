@@ -1,0 +1,380 @@
+{
+ "brand": {
+  "name": "Tiny Team AI",
+  "bg1": "#0E1A12",
+  "bg2": "#050B07",
+  "acc": "#2BD67B",
+  "acc2": "#FFC21A",
+  "glow": "rgba(43,214,123,.14)"
+ },
+ "title": {
+  "tag": "COPY KARO",
+  "lines": [
+   [
+    "GUSSE WALA CUSTOMER?",
+    "#FFFFFF",
+    120
+   ],
+   [
+    "AI SE JAWAB",
+    "#2BD67B",
+    180
+   ],
+   [
+    "5 SITUATION",
+    "#FFC21A",
+    180
+   ]
+  ],
+  "line": [
+   [
+    0,
+    0.85
+   ],
+   [
+    0.2,
+    0.6
+   ],
+   [
+    0.35,
+    0.75
+   ],
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.65,
+    0.5
+   ],
+   [
+    0.8,
+    0.3
+   ],
+   [
+    1,
+    0.2
+   ]
+  ]
+ },
+ "disclaimer": "Sample dukaan ka example. AI ka har jawab bhejne se pehle khud padhein. Koi vaada ya offer sirf aap tay karein.",
+ "scenes": [
+  {
+   "t": "cover"
+  },
+  {
+   "t": "list",
+   "title": "5 SITUATION",
+   "items": [
+    [
+     "Bura review",
+     "dot"
+    ],
+    [
+     "Der se delivery",
+     "dot"
+    ],
+    [
+     "Galat saaman",
+     "dot"
+    ],
+    [
+     "Paise wapas",
+     "dot"
+    ],
+    [
+     "Dhamki",
+     "no"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "title": "SAMPLE DUKAAN",
+   "text": "Sample mithai ki dukaan. Apni details badalna."
+  },
+  {
+   "t": "big",
+   "above": "JAWAB KAB",
+   "v": "1 GHANTE MEIN",
+   "below": "Do din baad = gussa dugna",
+   "count": false
+  },
+  {
+   "t": "steps",
+   "title": "SUNEHRA NIYAM",
+   "items": [
+    "Turant mat likho",
+    "AI se draft",
+    "Khud padho",
+    "Phir bhejo"
+   ]
+  },
+  {
+   "t": "list",
+   "title": "HAR JAWAB MEIN 3 HISSE",
+   "items": [
+    [
+     "Maafi ya samajh",
+     "ok"
+    ],
+    [
+     "Kya hua",
+     "ok"
+    ],
+    [
+     "Aage ka raasta",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "t": "chapter",
+   "title": "BURA REVIEW"
+  },
+  {
+   "t": "quote",
+   "q": "Bure review ka jawab har naya customer padhta hai."
+  },
+  {
+   "t": "quote",
+   "q": "Namr jawab likho. Maafi, bina bahana. Number do. Koi free offer nahi.",
+   "by": "Prompt"
+  },
+  {
+   "t": "quote",
+   "q": "Maafi chahte hain. Hum jaanch kar rahe hain. Is number par baat kijiye.",
+   "by": "Sample jawab"
+  },
+  {
+   "t": "warn",
+   "title": "NIYAM",
+   "text": "Customer ko public mein jhootha mat kaho. Baat phone par."
+  },
+  {
+   "t": "chapter",
+   "title": "DER SE DELIVERY"
+  },
+  {
+   "t": "big",
+   "above": "SABSE ZAROORI",
+   "v": "SACH + SAMAY",
+   "below": "Order kahan hai, kab aayega",
+   "count": false
+  },
+  {
+   "t": "quote",
+   "q": "Der ki maafi, order kahan hai, kitne minute mein. Bahana nahi.",
+   "by": "Prompt"
+  },
+  {
+   "t": "quote",
+   "q": "Maafi, aaj order zyada the. Order nikal chuka, 15 minute mein.",
+   "by": "Sample jawab"
+  },
+  {
+   "t": "vs",
+   "a": [
+    "10 MIN BATAYA",
+    "15 lage: naraaz"
+   ],
+   "b": [
+    "15 MIN BATAYA",
+    "15 mein aaya: khush"
+   ]
+  },
+  {
+   "t": "quote",
+   "q": "Pehle bata diya, toh der par shikayat kam."
+  },
+  {
+   "t": "chapter",
+   "title": "GALAT SAAMAN"
+  },
+  {
+   "t": "quote",
+   "q": "Galti saaf aapki? Toh maafi bhi saaf."
+  },
+  {
+   "t": "quote",
+   "q": "Galti maano. Sahi saaman bhejo. Badle ka faisla main khud likhunga.",
+   "by": "Prompt"
+  },
+  {
+   "t": "warn",
+   "title": "AI KA FREE GIFT",
+   "text": "AI khud se discount ya gift likh deta hai. Badla aap tay karo."
+  },
+  {
+   "t": "steps",
+   "title": "GALAT SAAMAN",
+   "items": [
+    "Photo maango",
+    "Galti kahan hui?",
+    "Agli baar theek"
+   ]
+  },
+  {
+   "t": "chapter",
+   "title": "PAISE WAPAS"
+  },
+  {
+   "t": "steps",
+   "title": "PEHLE DEKHO",
+   "items": [
+    "Galti kiski?",
+    "Dukaan ki policy?",
+    "Kya theek rahega?"
+   ]
+  },
+  {
+   "t": "quote",
+   "q": "Teen option likho: poora refund, aadha refund, ya agla order. Main chunoonga.",
+   "by": "Prompt"
+  },
+  {
+   "t": "big",
+   "above": "PAISE KA FAISLA",
+   "v": "SIRF AAPKA",
+   "below": "AI sirf shabd deta hai",
+   "count": false
+  },
+  {
+   "t": "list",
+   "title": "POLICY PEHLE SE",
+   "items": [
+    [
+     "Galat saaman: poora badla",
+     "ok"
+    ],
+    [
+     "Der: maafi + samay",
+     "ok"
+    ],
+    [
+     "Swaad: agli baar behtar",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "title": "NAKLI SHIKAYAT",
+   "text": "Har shikayat ka record rakho. Baar baar ho toh dhyan do."
+  },
+  {
+   "t": "chapter",
+   "title": "DHAMKI"
+  },
+  {
+   "t": "quote",
+   "q": "Dhamki ka waqt hi sabse shaant rehne ka waqt hai."
+  },
+  {
+   "t": "quote",
+   "q": "Shaant jawab. Dhamki ka jawab nahi. Sirf asli problem aur raasta.",
+   "by": "Prompt"
+  },
+  {
+   "t": "quote",
+   "q": "Pareshani samajhte hain. Kya galat tha? Aaj hi theek karenge.",
+   "by": "Sample jawab"
+  },
+  {
+   "t": "warn",
+   "title": "HADD PAAR?",
+   "text": "Gaali ya hadd paar? Jawab band, zaroorat ho toh report."
+  },
+  {
+   "t": "quote",
+   "q": "Shaant public jawab, gusse se zyada asar karta hai."
+  },
+  {
+   "t": "big",
+   "above": "AI KO BATAO",
+   "v": "DUKAAN KI PEHCHAAN",
+   "below": "Har jawab aapke jaisa lagega",
+   "count": false,
+   "sz": 170
+  },
+  {
+   "t": "steps",
+   "title": "BONUS",
+   "items": [
+    "5 template AI se",
+    "Quick replies mein save",
+    "Bas naam badlo"
+   ]
+  },
+  {
+   "t": "big",
+   "above": "NARAAZ SE KHUSH",
+   "v": "WAFADAAR",
+   "below": "Achha jawab rishta banata hai",
+   "col": "#2BD67B",
+   "count": false
+  },
+  {
+   "t": "list",
+   "title": "MAHINE MEIN EK BAAR",
+   "items": [
+    [
+     "Saari shikayatein likho",
+     "dot"
+    ],
+    [
+     "Jo baar baar aaye",
+     "no"
+    ],
+    [
+     "Wahi theek karo",
+     "ok"
+    ]
+   ]
+  },
+  {
+   "t": "big",
+   "above": "STAFF KO BHI",
+   "v": "EK JAISI AWAAZ",
+   "below": "Same niyam, same templates",
+   "count": false
+  },
+  {
+   "t": "list",
+   "title": "RECAP",
+   "items": [
+    [
+     "Gusse mein turant nahi",
+     "ok"
+    ],
+    [
+     "Maafi, kya hua, raasta",
+     "ok"
+    ],
+    [
+     "Refund ka faisla aapka",
+     "ok"
+    ],
+    [
+     "AI ka free offer",
+     "no"
+    ]
+   ]
+  },
+  {
+   "t": "cta",
+   "title": "Sabse mushkil customer?",
+   "next": "Comment karo 👇"
+  },
+  {
+   "t": "cta",
+   "title": "Dukaan wale dost ko bhejo",
+   "next": "Subscribe: Tiny Team AI"
+  },
+  {
+   "t": "warn",
+   "title": "DHYAN RAHE",
+   "text": "AI ka jawab khud padho. Vaada, refund, offer sirf aap tay karo."
+  }
+ ]
+}
