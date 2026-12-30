@@ -1,0 +1,11 @@
+{
+ "model": "gemini-3.8-flash",
+ "ran_at": "2026-12-30 08:32 UTC",
+ "runs": [
+  {
+   "id": "reply",
+   "prompt": "You run a small kirana store called Sharma General Store in an Indian city (a sample business). A customer left this 2-star Google review: \"Delivery 3 ghante late aayi aur doodh garam ho gaya tha.\" Write the reply the shop should post, in simple Hinglish (Roman script), under 30 words, polite, with no fake promises. Reply with only the review reply text.",
+   "answer": "Namaste, asuvidha ke liye maafi chahte hain. Kripya shop par aakar doodh badal lijiye ya refund le lijiye. Aage se behtar service ki poori koshish karenge."
+  }
+ ]
+}
