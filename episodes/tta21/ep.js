@@ -5,7 +5,7 @@ window.COVER={l:[["2 STAR", "#FFB020"], ["REVIEW?", "#fff"], ["AI SE REPLY", "#F
 function u21_0(t,d){tHook(t,d,TH,["2 STAR", "REVIEW AAYA"],"Delivery late, doodh garam. Gusse mein reply karoge?")}
 function u21_1(t,d){tPrompt(t,d,TH,"AI ko kaam (Gemini)",["Dukaan: Sharma General Store", "Review: 2 star, delivery late", "Reply: Hinglish, 30 shabd", "Koi jhootha vaada nahi"])}
 function u21_2(t,d){tAnswer(t,d,TH,"Gemini ka reply","Namaste, asuvidha ke liye maafi chahte hain. Kripya shop par aakar doodh badal lijiye ya refund le lijiye. Aage se behtar service ki poori koshish karenge.",50)}
-function u21_3(t,d){tVerdict(t,d,TH,true,"9/10","Maafi + solution, koi jhootha vaada nahi")}
+function u21_3(t,d){tVerdict(t,d,TH,true,"9","Maafi + solution, koi jhootha vaada nahi")}
 function u21_4(t,d){tTwist(t,d,TH,"AAPKA FAISLA","Refund dena hai ya nahi, ye aap decide karo. AI nahi.","#FFB020")}
 function u21_5(t,d){tTools(t,d,TH,["Google Business Profile", "Gemini", "ChatGPT"])}
 function u21_6(t,d){kSend(t,d,TH,"Jise reviews ka reply bhaari lagta hai")}u21_6.nochip=1;
