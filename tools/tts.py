@@ -20,10 +20,12 @@ VOICE = os.environ.get('TTS_VOICE', 'Charon')
 STYLE = ('Confident young Indian male storyteller with a natural Indian accent, speaking fluent Hinglish like a '
          'smart friend sharing a secret. Fast and conversational, suspense before reveals, serious on warnings, warm at the end.')
 # Optional per-episode override (e.g. Kids Mania): episodes/<id>/voice.json {"voice": "...", "style": "..."}
+MAXW = 0.55
 _vj = os.path.join(os.path.dirname(SRC), 'voice.json')
 if os.path.exists(_vj):
     _v = json.load(open(_vj, encoding='utf-8'))
     VOICE = _v.get('voice', VOICE); STYLE = _v.get('style', STYLE)
+    MAXW = float(_v.get('max_per_word', 0.55))
 SR, GAP, LEAD = 24000, 0.42, 0.10
 
 paras = [p.strip().replace('\n', ' ') for p in open(SRC, encoding='utf-8').read().split('\n\n') if p.strip()]
@@ -53,7 +55,7 @@ def trim(x, th=0.012):
 def ok_len(x, text):
     words = len(text.split())
     d = len(x) / SR
-    return words * 0.17 <= d <= words * 0.55 + 1.5, d
+    return words * 0.17 <= d <= words * MAXW + 2.0, d
 
 def speak(text):
     err = None
