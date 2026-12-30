@@ -19,6 +19,11 @@ MODELS = [m for m in os.environ.get('TTS_MODELS', 'gemini-3.8-flash-tts,gemini-2
 VOICE = os.environ.get('TTS_VOICE', 'Charon')
 STYLE = ('Confident young Indian male storyteller with a natural Indian accent, speaking fluent Hinglish like a '
          'smart friend sharing a secret. Fast and conversational, suspense before reveals, serious on warnings, warm at the end.')
+# Optional per-episode override (e.g. Kids Mania): episodes/<id>/voice.json {"voice": "...", "style": "..."}
+_vj = os.path.join(os.path.dirname(SRC), 'voice.json')
+if os.path.exists(_vj):
+    _v = json.load(open(_vj, encoding='utf-8'))
+    VOICE = _v.get('voice', VOICE); STYLE = _v.get('style', STYLE)
 SR, GAP, LEAD = 24000, 0.42, 0.10
 
 paras = [p.strip().replace('\n', ' ') for p in open(SRC, encoding='utf-8').read().split('\n\n') if p.strip()]
