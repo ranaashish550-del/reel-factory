@@ -58,3 +58,4 @@ Old field `scheduled` (Buffer era) is ignored.
 30 Dec 2026: Episode 21 (RTP) scheduled on the RupeetoPip Facebook page for 30 Dec 17:00 via Meta Business Suite.
 
 - tta21 FB (Tinyteamai) + YT (TinyTeamAI) scheduled 30 Dec 17:00. YouTube may show a 'still checking' notice; press Got it and the schedule still saves.
+- km01 YT (KidsEntertainment, made for kids) 30 Dec 17:00; km02 YT 31 Dec 11:00.
