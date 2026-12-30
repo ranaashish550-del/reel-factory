@@ -10,7 +10,7 @@ Never post one brand's video on another brand's channel.
 |---|---|---|---|---|
 | Rupee to Pip | episodes/NN (21, 22, …) | RupeetoPip | connect in Meta Business Suite first | Rupee to Pip |
 | Nifty Graph | episodes/mgaNN | NiftyGraph | connect in Meta Business Suite first | Nifty Graph |
-| Tiny Team AI | episodes/ttaNN | Tinyteamai | connect in Meta Business Suite first | Tiny Team AI |
+| Tiny Team AI | episodes/ttaNN | Tinyteamai | Instagram later | Tiny Team AI |
 
 ## Pipeline
 1. **Daily maker (cloud, 05:30 IST, laptop off):** writes the next day's episodes so that each brand has at
@@ -32,7 +32,7 @@ Old field `scheduled` (Buffer era) is ignored.
    `B = int((3.5*8*1024*1024/duration - 100000)/1000)` kbps; two-pass libx264 720x1280, `-preset slow`, AAC 96k, `+faststart`.
 2. Open the composer directly for the page (no profile switch needed):
    RupeetoPip `https://business.facebook.com/latest/reels_composer?asset_id=1503697556157849`,
-   NiftyGraph `...?asset_id=1554608121064853`, Tinyteamai: open the composer once while acting as Tinyteamai and note its asset_id here.
+   NiftyGraph `...?asset_id=1554608121064853`, Tinyteamai `...?asset_id=1547427941788129` (switch Facebook to the Tinyteamai profile first). YouTube TinyTeamAI channel id UC1ue6Ezp9sh52SQjliJ2QRg.
    Check "Post to" shows the right page (and its Instagram, once connected; tick both).
 3. The "Add video" button opens a native picker. Before clicking it, run this in the page so the file box stays
    in the page instead: patch `HTMLInputElement.prototype.click` (and `showPicker`) so that for `type=file` it
@@ -56,3 +56,5 @@ Old field `scheduled` (Buffer era) is ignored.
 30 Dec 2026: mga21 (S2 Case 01) FB + YT 30 Dec 17:00; Ep 22 FB + YT 31 Dec 11:00. Meta date: click the date box and pick the day in the calendar.
 30 Dec 2026: Episode 21 also scheduled on the RupeetoPip YouTube channel for 30 Dec 17:00.
 30 Dec 2026: Episode 21 (RTP) scheduled on the RupeetoPip Facebook page for 30 Dec 17:00 via Meta Business Suite.
+
+- tta21 FB (Tinyteamai) + YT (TinyTeamAI) scheduled 30 Dec 17:00. YouTube may show a 'still checking' notice; press Got it and the schedule still saves.
