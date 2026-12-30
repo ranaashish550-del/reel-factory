@@ -1,10 +1,7 @@
 # Standing rules from Ashish (never forget)
 
-- Morning order goes old account to new: Rupee to Pip 7:30, Nifty Graph 8:30, Tiny Team AI 9:30.
-- Every channel posts TWICE a day: one in the morning, one in the evening. Never leave a morning or evening slot empty.
-  - Rupee to Pip: 7:30 AM and 7:30 PM
-  - Nifty Graph: 8:30 AM and 5:30 PM (Instagram + Facebook; YouTube once connected)
-  - Tiny Team AI: 9:30 AM and 6:30 PM
+- From 30 Dec 2026: every channel posts TWICE a day at 11:00 AM and 5:00 PM IST (all three brands).
+  Buffer is no longer used: see AUTOPOST.md (Meta Business Suite + YouTube Studio).
 - Episodes go out in order. Never post one brand's video on another brand's channel.
 - Ask permission before starting any new request.
 - Same Hinglish, Gemini voice Charon, plain voice (no style). No "shh"/whoosh sounds. Every video looks different.
