@@ -1,0 +1,9 @@
+{
+ "job": "Season 2 Job 01: reply to an angry Google review",
+ "prompts": [
+  {
+   "id": "reply",
+   "prompt": "You run a small kirana store called Sharma General Store in an Indian city (a sample business). A customer left this 2-star Google review: \"Delivery 3 ghante late aayi aur doodh garam ho gaya tha.\" Write the reply the shop should post, in simple Hinglish (Roman script), under 30 words, polite, with no fake promises. Reply with only the review reply text."
+  }
+ ]
+}
