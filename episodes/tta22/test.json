@@ -1,0 +1,9 @@
+{
+ "job": "Season 2 Job 02: WhatsApp Business catalog descriptions",
+ "prompts": [
+  {
+   "id": "catalog",
+   "prompt": "You run a small saree shop called Meera Saree Centre in an Indian city (a sample business). Write WhatsApp Business catalog descriptions for these 3 products, in simple Hinglish (Roman script), max 15 words each, no fake claims, keep the price exactly as given: 1) Cotton saree, blue, Rs 799. 2) Silk saree, red with golden border, Rs 2,499. 3) Kids lehenga, pink, age 4-6, Rs 1,199. Reply with only 3 lines, one per product, in the format: Name - description - price."
+  }
+ ]
+}
