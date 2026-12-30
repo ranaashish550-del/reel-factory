@@ -40,9 +40,16 @@ Old field `scheduled` (Buffer era) is ignored.
 5. Scheduling options → Schedule → set date, hours (focus the "hours" spinbutton, ArrowUp/ArrowDown) and
    minutes (type). Confirm with the aria values, then click Schedule. A "Reel scheduled" box confirms.
 
-## YouTube Studio
-Switch to the brand's channel, Create → Upload → same captured file-input trick → title = meta.title,
-description = meta.caption, "No, it's not made for kids", Visibility → Schedule at the slot.
+## YouTube Studio (tested 30 Dec 2026)
+1. studio.youtube.com → avatar (top right) → Switch account → pick the brand's channel (RupeetoPip, Niftygraph,
+   TinyTeamAI; KidsEntertainment is Kids Mania, never use it for these brands).
+2. Upload icon (top right) → the dialog has a hidden file-input already (no trick needed) → file_upload the shrunk mp4.
+3. Title box: select all, type meta.title (keep "#shorts"). Description box: meta.caption.
+   Scroll to "No, it's not made for kids" and select it.
+4. Click the "Visibility" tab directly → expand "Schedule" → date: click the date, type into "Enter date" like
+   "Dec 30, 2026" + Enter → time: click the time box and pick the option from the list ("11:00 AM" / "5:00 PM").
+   Time zone default is GMT+0530. Click Schedule; a "Video scheduled" box confirms with the exact date and time.
 
 ## Tested
+30 Dec 2026: Episode 21 also scheduled on the RupeetoPip YouTube channel for 30 Dec 17:00.
 30 Dec 2026: Episode 21 (RTP) scheduled on the RupeetoPip Facebook page for 30 Dec 17:00 via Meta Business Suite.
