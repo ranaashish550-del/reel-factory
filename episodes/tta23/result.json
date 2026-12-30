@@ -1,0 +1,11 @@
+{
+ "model": "gemini-3.8-flash",
+ "ran_at": "2026-12-30 23:46 UTC",
+ "runs": [
+  {
+   "id": "poster",
+   "prompt": "You run a small sweet shop called Gupta Mithai Bhandar in an Indian city (a sample business). Write the text for a Makar Sankranti offer poster in simple Hinglish (Roman script). The offer is exactly: 10% off on til laddoo and gajak on orders above Rs 500, valid 13 to 15 January only. Give a headline (max 6 words), 2 short lines, and a last line with the dates. Do not add any other discount or free gift. Reply with only the poster text, 4 lines.",
+   "answer": "Makar Sankranti Special Meetha Offer!\nTil laddoo aur gajak par 10% discount.\nRs 500 se zyada ke orders par laagu.\nOffer valid sirf 13 se 15 January tak!"
+  }
+ ]
+}
