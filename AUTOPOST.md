@@ -30,7 +30,9 @@ Old field `scheduled` (Buffer era) is ignored.
 ## How to schedule a reel in Meta Business Suite (Chrome)
 1. Download the release mp4 and shrink it below 3.8 MB (Chrome upload limit for the agent):
    `B = int((3.5*8*1024*1024/duration - 100000)/1000)` kbps; two-pass libx264 720x1280, `-preset slow`, AAC 96k, `+faststart`.
-2. Switch Facebook to act as that brand's page, open `https://business.facebook.com/latest/reels_composer`.
+2. Open the composer directly for the page (no profile switch needed):
+   RupeetoPip `https://business.facebook.com/latest/reels_composer?asset_id=1503697556157849`,
+   NiftyGraph `...?asset_id=1554608121064853`, Tinyteamai: open the composer once while acting as Tinyteamai and note its asset_id here.
    Check "Post to" shows the right page (and its Instagram, once connected; tick both).
 3. The "Add video" button opens a native picker. Before clicking it, run this in the page so the file box stays
    in the page instead: patch `HTMLInputElement.prototype.click` (and `showPicker`) so that for `type=file` it
@@ -41,7 +43,7 @@ Old field `scheduled` (Buffer era) is ignored.
    minutes (type). Confirm with the aria values, then click Schedule. A "Reel scheduled" box confirms.
 
 ## YouTube Studio (tested 30 Dec 2026)
-1. studio.youtube.com → avatar (top right) → Switch account → pick the brand's channel (RupeetoPip, Niftygraph,
+1. Never open a channel URL directly (gives 'no permission'). studio.youtube.com → avatar (top right) → Switch account → pick the brand's channel (RupeetoPip, Niftygraph,
    TinyTeamAI; KidsEntertainment is Kids Mania, never use it for these brands).
 2. Upload icon (top right) → the dialog has a hidden file-input already (no trick needed) → file_upload the shrunk mp4.
 3. Title box: select all, type meta.title (keep "#shorts"). Description box: meta.caption.
@@ -51,5 +53,6 @@ Old field `scheduled` (Buffer era) is ignored.
    Time zone default is GMT+0530. Click Schedule; a "Video scheduled" box confirms with the exact date and time.
 
 ## Tested
+30 Dec 2026: mga21 (S2 Case 01) FB + YT 30 Dec 17:00; Ep 22 FB + YT 31 Dec 11:00. Meta date: click the date box and pick the day in the calendar.
 30 Dec 2026: Episode 21 also scheduled on the RupeetoPip YouTube channel for 30 Dec 17:00.
 30 Dec 2026: Episode 21 (RTP) scheduled on the RupeetoPip Facebook page for 30 Dec 17:00 via Meta Business Suite.
