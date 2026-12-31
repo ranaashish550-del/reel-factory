@@ -1,0 +1,9 @@
+{
+ "job": "Season 2 Job 04: supplier price comparison",
+ "prompts": [
+  {
+   "id": "compare",
+   "prompt": "You run a small kirana shop called Sharma General Store in an Indian city (a sample business). Three suppliers quoted for 25 kg of basmati rice: Supplier A Rs 2,250 with free delivery; Supplier B Rs 2,150 plus Rs 150 delivery; Supplier C Rs 2,100 plus Rs 200 delivery, payment in advance only. Compare the total cost for each supplier and say which is cheapest in total. Do not invent any other facts. Reply in simple Hinglish (Roman script), maximum 4 short lines: one line per supplier with the total, then one line with the cheapest."
+  }
+ ]
+}
