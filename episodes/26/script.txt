@@ -1,0 +1,11 @@
+USD-INR future ka ek lot kitne ka? Margin kaun tay karta hai?
+
+NSE pe ek lot, ek hazaar dollar. Maano rate nabbe rupaye, toh ek lot nabbe hazaar ka.
+
+Poora paisa nahi lagta. Initial margin exchange SPAN se tay karta hai, roz badal sakta hai.
+
+Upar se extreme loss margin, position value ka ek percent.
+
+Aur roz mark to market. Loss hua, toh paisa roz account se katega.
+
+Margin NSE ki site pe khud check karo. Us dost ko bhejo, jo future shuru karna chahta hai.

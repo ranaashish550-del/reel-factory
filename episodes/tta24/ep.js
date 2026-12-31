@@ -1,0 +1,22 @@
+// Tiny Team AI SEASON 2 · Job 04: supplier price comparison (basmati, 25 kg). Real Gemini answer: episodes/tta24/result.json.
+window.WIPEC=["#5A3A1B","#F4C95D"];window.CHIP="S2 · JOB 04 · Supplier compare";window.TRANS=["left","circle","bars","flash"];window.TSEED=24;
+function u24_sack(x,y,s,lab,col){c.save();c.translate(x,y);c.scale(s,s);c.fillStyle=col;c.beginPath();c.moveTo(-90,-110);c.quadraticCurveTo(0,-140,90,-110);c.lineTo(110,90);c.quadraticCurveTo(0,130,-110,90);c.closePath();c.fill();c.strokeStyle='rgba(90,58,27,.6)';c.lineWidth=8;c.beginPath();c.moveTo(-70,-125);c.lineTo(70,-125);c.stroke();c.fillStyle='#5A3A1B';c.font='900 70px "DM Sans"';c.textAlign='center';c.textBaseline='middle';c.fillText(lab,0,10);c.restore()}
+const u24_TH={bg:t=>{const g=c.createLinearGradient(0,0,0,H);g.addColorStop(0,'#6B4522');g.addColorStop(1,'#2A1A0B');c.fillStyle=g;c.fillRect(0,0,W,H);c.strokeStyle='rgba(244,201,93,.10)';c.lineWidth=6;for(let y=380;y<H;y+=260){c.beginPath();c.moveTo(0,y);c.lineTo(W,y);c.stroke()}c.globalAlpha=.16;u24_sack(150,1700+Math.sin(t)*6,1,'',"#F4C95D");u24_sack(930,1720-Math.sin(t)*6,.9,'',"#F4C95D");c.globalAlpha=1},card:"#FFF7E3",cardInk:"#4A2E12",ink:"#fff",acc:"#F4C95D",font:"Anton",big:140,pillInk:'#2A1A0B'};
+window.COVER={l:[["SABSE SASTA", "#F4C95D", 190], ["SUPPLIER?", "#fff", 190], ["AI NE HISAAB LAGAYA", "#FF8C5A", 90]],tag:"S2 · JOB 04",bg:["#6B4522",'#000'],fn:()=>u24_TH.bg(0)};
+function u24_0(t,d){tHook(t,d,u24_TH,["SABSE SASTA","SUPPLIER?"],"Kya AI delivery charge bhool gaya?");['A','B','C'].forEach((L,i)=>{const k=out(seg(t,.3+i*.12,.35));if(k>0)u24_sack(270+i*270,1150,.9*k,L,'#FFF7E3')})}
+function u24_1(t,d){u24_TH.bg(t);c.save();c.textAlign='center';c.fillStyle='#F4C95D';c.font='100px Anton';c.globalAlpha=out(seg(t,0,.3));c.fillText('25 KG BASMATI',540,440);c.restore();[['A','₹2,250','free delivery'],['B','₹2,150','+ ₹150 delivery'],['C','₹2,100','+ ₹200 · advance only']].forEach((r,i)=>{const k=out(seg(t,.2+i*d*.22,.3));if(k<=0)return;const y=530+i*250;c.save();c.globalAlpha=k;c.translate((1-k)*-90,0);c.fillStyle='#FFF7E3';rr(110,y,860,210,30);c.fill();c.fillStyle='#F4C95D';c.beginPath();c.arc(210,y+105,70,0,7);c.fill();c.fillStyle='#4A2E12';c.font='900 80px "DM Sans"';c.textAlign='center';c.textBaseline='middle';c.fillText(r[0],210,y+108);c.textAlign='left';c.font='110px Anton';c.fillText(r[1],320,y+90);c.font='900 40px "DM Sans"';c.fillStyle='#8A5A2B';c.fillText(r[2],325,y+165);c.restore()})}
+function u24_2(t,d){tAnswer(t,d,u24_TH,"Gemini ka jawab","Supplier A: Total Rs 2,250 (free delivery).\nSupplier B: Rs 2,150 + Rs 150 delivery = Total Rs 2,300.\nSupplier C: Rs 2,100 + Rs 200 delivery = Total Rs 2,300.\nSabse sasta Supplier A hai.",42)}
+function u24_2b(t,d){u24_2(t+30,d+30)}
+function u24_3(t,d){tVerdict(t,d,u24_TH,true,"9","Teeno total sahi, sabse sasta A")}
+function u24_4(t,d){u24_TH.bg(t);const H0=760;[['A',2250,'#2BD67B'],['B',2300,'#FFF7E3'],['C',2300,'#FF8C5A']].forEach((r,i)=>{const k=out(seg(t,.1+i*.15,.45)),h=(r[1]-1900)/400*H0*.55*k,x=200+i*270;c.fillStyle=r[2];rr(x-90,1100-h,180,h,20);c.fill();c.fillStyle='#fff';c.font='900 60px "DM Sans"';c.textAlign='center';c.fillText(r[0],x,1170);c.globalAlpha=k;c.font='60px Anton';c.fillText('₹'+r[1].toLocaleString('en-IN'),x,1080-h);c.globalAlpha=1});c.save();c.textAlign='center';c.font='90px Anton';c.fillStyle='#F4C95D';c.globalAlpha=out(seg(t,0,.3));c.fillText('RATE NAHI, TOTAL DEKHO',540,440,960);c.restore();if(t>d*.55)kStamp('ADVANCE SHART?','#FF8C5A',t-d*.55,540,1290,90,-.05)}
+function u24_5(t,d){tTools(t,d,u24_TH,["Google Sheets","Gemini","ChatGPT"])}
+function u24_6(t,d){kSend(t,d,u24_TH,"Jo sirf rate dekhta hai")}u24_6.nochip=1;
+function u24_e(t){kEndTTA(t)}u24_e.nochip=1;
+window.SEGS=[
+ {x:"Sabse sasta supplier kaun?| AI se poochha.| Delivery charge bhool gaya?",sh:[[0,u24_0]]},
+ {x:"Pachchees kilo basmati.| A,| baais sau pachaas,| free delivery.| B,| ikkees sau pachaas,| plus delivery.| C,| ikkees sau,| plus delivery.",sh:[[0,u24_1]]},
+ {x:"Gemini ka jawab dekho.",sh:[[0,u24_2]]},
+ {x:"A,| baais sau pachaas.| B aur C,| teis sau.| Sabse sasta A.| Hired,| das mein se nau.",sh:[[0,u24_2b],[.5,u24_3]]},
+ {x:"Sabse kam rate C ka,| par total mein pachaas mehnga.| Advance ki shart| AI ne nahi batayi.",sh:[[0,u24_4]]},
+ {x:"Is kaam ke tools.| Google Sheets,| Gemini,| aur ChatGPT.",sh:[[0,u24_5]]},
+ {x:"Us dukaandaar dost ko bhejo,| jo sirf rate dekhta hai.",sh:[[0,u24_6],[1.05,u24_e]]}];

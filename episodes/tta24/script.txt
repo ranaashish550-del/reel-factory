@@ -1,0 +1,13 @@
+Sabse sasta supplier kaun? AI se poochha. Delivery charge bhool gaya?
+
+Pachchees kilo basmati. A, baais sau pachaas, free delivery. B, ikkees sau pachaas, plus delivery. C, ikkees sau, plus delivery.
+
+Gemini ka jawab dekho.
+
+A, baais sau pachaas. B aur C, teis sau. Sabse sasta A. Hired, das mein se nau.
+
+Sabse kam rate C ka, par total mein pachaas mehnga. Advance ki shart AI ne nahi batayi.
+
+Is kaam ke tools. Google Sheets, Gemini, aur ChatGPT.
+
+Us dukaandaar dost ko bhejo, jo sirf rate dekhta hai.
