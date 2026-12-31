@@ -1,0 +1,11 @@
+{
+ "model": "gemini-3.8-flash",
+ "ran_at": "2026-12-31 23:45 UTC",
+ "runs": [
+  {
+   "id": "roster",
+   "prompt": "You run a small cafe called Chai Point Corner in an Indian city (a sample business). Make a shift roster for Monday to Wednesday for 3 staff: Ravi, Pooja, Imran. There are two shifts each day: Morning 8am-2pm and Evening 2pm-8pm. Each shift needs exactly 1 person. Rules: Pooja cannot work evenings; nobody works both shifts on the same day; Ravi is off on Tuesday. Reply in simple Hinglish (Roman script), only 3 lines, one per day, in the format: Day - Morning: name, Evening: name.",
+   "answer": "Monday - Morning: Pooja, Evening: Ravi\nTuesday - Morning: Pooja, Evening: Imran\nWednesday - Morning: Imran, Evening: Ravi"
+  }
+ ]
+}
