@@ -10,9 +10,9 @@ function w22_4(t,d){mBig(t,d,w22_TH,"SABAK","PANIC ≠ PLAN","education hai, adv
 function w22_5(t,d){w22_TH.bg(t);kAB(t,d,{q:'Aap hote toh?',a:["Usi din","BECH DETE"],b:["Plan","DEKHTE"],ca:"#FF3B3B",cb:'#2BD67B'})}
 function w22_e(t){kEndMGA(t)}w22_e.nochip=1;
 window.SEGS=[
- {x:"Case two.| Unnees October,| unnees sau sattasi.| Sirf ek din.| Market baais percent saaf.",sh:[[0,w22_0]]},
- {x:"Dow Jones| paanch sau aath point gira.| Ek din ka sabse bada percent girna,| aaj tak.",sh:[[0,w22_1]]},
- {x:"Computer auto sell kar rahe the.| Price gira,| aur selling.| Darr ne darr ko badhaya.",sh:[[0,w22_2]]},
- {x:"Phir Federal Reserve bola,| paisa milega.| Do saal se kam mein,| market purane high ke upar.",sh:[[0,w22_3]]},
- {x:"Sabak.| Panic mein bada faisla mat lo.| Ye education hai,| advice nahi.",sh:[[0,w22_4]]},
- {x:"Aap hote toh?| A.| Usi din bech dete.| B.| Plan dekhte.| Comment karo,| aur bhejo us dost ko| jo har girawat pe ghabraata hai.",sh:[[0,w22_5],[1.05,w22_e]]}];
+ {x:"Case two.| Saal unnees sau sattasi.| Ek din mein| market baais percent saaf.",sh:[[0,w22_0]]},
+ {x:"Dow Jones,| minus paanch sau aath point.| Ek din ka sabse bada girna.",sh:[[0,w22_1]]},
+ {x:"Computer auto sell kar rahe the.| Darr ne darr ko badhaya.",sh:[[0,w22_2]]},
+ {x:"Phir Federal Reserve bola,| paisa milega.| Do saal mein market wapas upar.",sh:[[0,w22_3]]},
+ {x:"Sabak.| Panic mein faisla mat lo.| Ye education hai,| advice nahi.",sh:[[0,w22_4]]},
+ {x:"Aap hote toh?| A,| bech dete.| B,| plan dekhte.| Comment karo,| aur us dost ko bhejo| jo girawat pe ghabraata hai.",sh:[[0,w22_5],[1.05,w22_e]]}];

@@ -12,9 +12,9 @@ function w23_4(t,d){mBig(t,d,w23_TH,"SABAK","\"SIRF BADHEGA\"","sabse mehnga vis
 function w23_5(t,d){w23_TH.bg(t);c.fillStyle='rgba(0,0,0,.55)';c.fillRect(0,0,W,H);kAB(t,d,{q:'Aap hote toh?',a:["Bas","INTEZAAR"],b:["Pehle hi","RISK SAMAJHTE"],ca:"#BC002D",cb:'#2BD67B'})}
 function w23_e(t){kEndMGA(t)}w23_e.nochip=1;
 window.SEGS=[
- {x:"Case three.| Japan.| Ek market,| jo chauntees saal| purane high tak nahi pahuncha.",sh:[[0,w23_0]]},
- {x:"Unnees sau nawasi.| Zameen aur share aasmaan par.| Nikkei,| aadtees hazaar nau sau pandrah.",sh:[[0,w23_1]]},
+ {x:"Case three.| Japan.| Chauntees saal tak| purana high nahi aaya.",sh:[[0,w23_0]]},
+ {x:"Saal unnees sau nawasi.| Zameen aur share aasmaan par.| Nikkei,| lagbhag untaalees hazaar.",sh:[[0,w23_1]]},
  {x:"Phir bubble phoota.| Do hazaar nau tak| lagbhag bayaasi percent neeche.",sh:[[0,w23_2]]},
  {x:"Record toota| February do hazaar chaubees mein.| Chauntees saal baad.",sh:[[0,w23_3]]},
- {x:"Sabak.| Ye maan lena ki daam sirf badhenge,| sabse mehnga vishwas hai.| Ye education hai,| advice nahi.",sh:[[0,w23_4]]},
- {x:"Aap hote toh?| A.| Intezaar karte.| B.| Pehle risk samajhte.| Comment karo,| aur bhejo us dost ko| jo kehta hai market lamba nahi girta.",sh:[[0,w23_5],[1.05,w23_e]]}];
+ {x:"Sabak.| Daam sirf badhenge,| ye sabse mehnga vishwas hai.| Education hai,| advice nahi.",sh:[[0,w23_4]]},
+ {x:"Aap hote toh?| A,| intezaar karte.| B,| pehle risk samajhte.| Comment karo,| aur us dost ko bhejo| jo kehta hai market lamba nahi girta.",sh:[[0,w23_5],[1.05,w23_e]]}];

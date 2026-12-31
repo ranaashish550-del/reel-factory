@@ -12,10 +12,10 @@ function u22_5(t,d){tTools(t,d,u22_TH,["WhatsApp Business","Gemini","ChatGPT"])}
 function u22_6(t,d){kSend(t,d,u22_TH,"Jiska WhatsApp catalog abhi khaali hai")}u22_6.nochip=1;
 function u22_e(t){kEndTTA(t)}u22_e.nochip=1;
 window.SEGS=[
- {x:"Teen kapde,| teen description,| WhatsApp catalog ke liye.| AI se likhwaya,| toh kaisa aaya?",sh:[[0,u22_0]]},
+ {x:"WhatsApp catalog ke teen description.| AI se likhwaye,| kaise aaye?",sh:[[0,u22_0]]},
  {x:"Kaam diya Gemini ko.| Pandrah shabd,| daam bilkul wahi,| aur koi jhootha daava nahi.",sh:[[0,u22_1]]},
  {x:"Gemini ka jawab dekho.| Teen line,| teen product.",sh:[[0,u22_2]]},
  {x:"Teeno daam bilkul sahi,| chhota aur saaf.| Hired.| Das mein se aath.",sh:[[0,u22_3]]},
- {x:"Par AI ne likha,| saree soft aur comfortable hai.| Usne saree dekhi hi nahi.| Ye khud check karo.",sh:[[0,u22_4]]},
+ {x:"Par AI ne likha,| saree soft hai.| Usne saree dekhi hi nahi!",sh:[[0,u22_4]]},
  {x:"Is kaam ke tools.| WhatsApp Business,| Gemini,| aur ChatGPT.",sh:[[0,u22_5]]},
  {x:"Us dukaan wale dost ko bhejo,| jiska WhatsApp catalog khaali hai.",sh:[[0,u22_6],[1.05,u22_e]]}];
