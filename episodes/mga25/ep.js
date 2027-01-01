@@ -13,9 +13,9 @@ function w25_4(t,d){mBig(t,d,w25_TH,"SABAK","KAHANI NAHI, KAMAAI","kahani nahi, 
 function w25_5(t,d){w25_TH.bg(t);c.fillStyle='rgba(0,0,0,.5)';c.fillRect(0,0,W,H);kAB(t,d,{q:'Aap hote toh?',a:["Trend ke","PEECHE"],b:["Pehle","BUSINESS"],ca:"#FF4D6D",cb:'#39FF88'})}
 function w25_e(t){kEndMGA(t)}w25_e.nochip=1;
 window.SEGS=[
- {x:"Case five.| Naam mein dot com,| aur share upar.| Phir kya hua?",sh:[[0,w25_0]]},
+ {x:"Case five.| Naam mein dot com,| share upar!",sh:[[0,w25_0]]},
  {x:"Das March do hazaar.| Nasdaq,| paanch hazaar arthaalees ke record par.",sh:[[0,w25_1]]},
  {x:"Phir bubble phoota.| Do hazaar do tak,| athattar percent r:neeche.",sh:[[0,w25_2]]},
  {x:"Record wapas aaya| April do hazaar pandrah mein.| Pandrah saal baad.",sh:[[0,w25_3]]},
  {x:"Sabak.| Kahani nahi,| kamaai dekho.| Education hai,| advice nahi.",sh:[[0,w25_4]]},
- {x:"Aap hote toh?| A,| trend ke peeche bhaagte.| B,| pehle business samajhte.| Comment karo,| aur trend ke deewane dost ko bhejo.",sh:[[0,w25_5],[1.05,w25_e]]}];
+ {x:"Aap hote toh?| A,| trend ke peeche.| B,| pehle business.| Comment karo,| aur trend wale dost ko bhejo.",sh:[[0,w25_5],[1.05,w25_e]]}];
